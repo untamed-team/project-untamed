@@ -916,7 +916,7 @@ class Battle::AI
 
     # try to trigger fervor
     if user.hasActiveAbility?(:FERVOR) && (move.pbContactMove?(user) && !move.multiHitMove?) &&
-       !battle.wasUserAbilityActivated?(user)
+       !@battle.wasUserAbilityActivated?(user)
       realDamage *= 1.1 if @battle.field.effects[PBEffects::TrickRoom] == 0
       aspeed = pbRoughStat(user,:SPEED,skill)
       ospeed = pbRoughStat(target,:SPEED,skill)
