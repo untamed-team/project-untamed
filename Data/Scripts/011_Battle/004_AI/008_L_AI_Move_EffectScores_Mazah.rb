@@ -2363,7 +2363,8 @@ class Battle::AI
           canTarget = @battle.pbMoveCanTarget?(user.index, target.index, targetSpec)
           next unless canTarget
           next if pbCheckMoveImmunity(1, move, user, target, 100)
-          damage = pbRoughDamage(move, user, target, 100)
+          baseDmg = pbMoveBaseDamage(move, user, target, 100)
+          damage = pbRoughDamage(move, user, target, 100, baseDmg)
           damagesForTargets[target.index] = damage
         end
         perMoveDamages[moveIdx] = { :move => move, :dmg => damagesForTargets }
