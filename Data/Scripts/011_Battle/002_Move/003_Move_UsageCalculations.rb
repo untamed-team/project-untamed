@@ -225,9 +225,9 @@ class Battle::Move
   def pbBaseDamageMultiplier(damageMult, user, target); return damageMult; end
   def pbModifyDamage(damageMult, user, target);         return damageMult; end
 
-  def pbGetAttackStats(user, target)
-    if (user.hasActiveAbility?(:CRYSTALJAW) && @battle.choices[user.index][2].bitingMove?) || #by low
-       specialMove?
+  def pbGetAttackStats(user, target, move = nil)
+    move = @battle.choices[user.index][2] if move.nil?
+    if (user.hasActiveAbility?(:CRYSTALJAW) && move.bitingMove?) || specialMove? #by low
       return user.spatk, user.stages[:SPECIAL_ATTACK]
     end
     return user.attack, user.stages[:ATTACK]

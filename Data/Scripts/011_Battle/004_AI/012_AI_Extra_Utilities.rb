@@ -605,7 +605,7 @@ class Battle::AI
                  user.effects[PBEffects::LaserFocus] > 0
         # DemICE: taking into account 100% crit rate.
         stageMul, stageDiv = @battle.pbGetStatMath
-        vatk, atkStage = move.pbGetAttackStats(user,target)
+        vatk, atkStage = move.pbGetAttackStats(user,target,move)
         vdef, defStage = move.pbGetDefenseStats(user,target)
         atkmult = 1.0*stageMul[atkStage]/stageDiv[atkStage]
         defmult = 1.0*stageMul[defStage]/stageDiv[defStage]
