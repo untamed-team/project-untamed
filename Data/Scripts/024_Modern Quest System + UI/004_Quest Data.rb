@@ -112,7 +112,7 @@ module QuestModule
     :Location2 => "Hacienda Fields",
     :Location3 => "Route 1",
     :QuestDescription => "Find the stolen CropMaster plans.",
-    :RewardString => "Adventure!",
+    :RewardString => "nil",
   }
   Quest4 = {
     :ID => "4",
@@ -283,6 +283,18 @@ module QuestModule
     :Location6 => "Calojarro",
     :RewardString => "Eevee",
     :ReadyAtStart => true,
+  }
+  Quest15 = {
+    :ID => "15",
+    :Name => "Junkyard Goodies",
+    :QuestDescription => "Find 5 car parts in good condition.",
+    :ReadyAtStart => false,
+    :QuestGiver => "Mercedes",
+    :QuestGiverSprite => "NPC Mercedes",
+    :QuestGiverDescSprite => "MERCEDES",
+    :RewardString => "nil",
+    :Stage1 => "Find 5 car parts in good condition: #{!$game_variables.nil? ? $game_variables[52] : 0}/5",
+    :Location1 => "Route 6",
   }
   # Here's the simplest example of a single-stage quest with everything specified
 #  Quest1 = {
