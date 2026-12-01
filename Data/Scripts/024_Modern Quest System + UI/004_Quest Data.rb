@@ -294,7 +294,9 @@ module QuestModule
     :QuestGiverDescSprite => "MERCEDES",
     :RewardString => "nil",
     :Stage1 => "Find 5 car parts in good condition: #{!$game_variables.nil? ? $game_variables[52] : 0}/5",
+    :Stage2 => "Return to Mercedes.",
     :Location1 => "Route 6",
+    :Location2 => "Route 6",
   }
   # Here's the simplest example of a single-stage quest with everything specified
 #  Quest1 = {
