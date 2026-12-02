@@ -1,0 +1,4 @@
+Name       = Moved Event Expanded
+Version    = 1.1
+Essentials = 20.1,21.1,22
+Credits    = wrigty12

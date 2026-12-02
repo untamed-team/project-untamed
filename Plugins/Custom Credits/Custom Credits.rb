@@ -248,6 +248,12 @@ TheFallenRoyal
 VanillaSunshine
 VentesTheFloof
 
+Fonts:
+DamiDesigns
+Maruno
+Most Wanted
+Pokemon Essentials
+
 UI & Misc.:
 aball
 Adam B.
@@ -300,6 +306,7 @@ Materia Music Publishing
 Merry
 Pint Sized Kiwi
 Pokémon Clover
+pfranzen
 Purple Hat of Awesome
 ReMX
 Rhythm Break
@@ -640,6 +647,11 @@ DiegoWT
 Rose
 Vendily
 
+Beach Water Bubble Effect:
+FohlenETech
+KleinStudio
+WolfPP
+
 Berry Pots:
 Caruban
 DerxwnaKapsyla
@@ -664,13 +676,16 @@ DiegoWT
 DPPT Gender Selector Scene:
 A.Somersault
 
+Easy Debug Terminal
+ENLS
+
+Easy Mouse System:
+Luka S.J.
+
 Easy Text Skip:
 Amethyst
 ENLS
 Kurotsune
-
-Easy Mouse System:
-Luka S.J.
 
 Enhanced UI:
 BlueEye007
@@ -704,6 +719,9 @@ Vendily
 Venom12
 zingzags
 
+Full Odds Tracker:
+Delphilly
+
 Item Find:
 Boonzeet
 
@@ -714,8 +732,13 @@ LostSoulsDev
 PurpleZaffre
 
 Luka's Scripting Utilities:
+Luka S.J.
 
 Marin's Enhanced Staircases
+Marin
+
+Marin's Footprints:
+Jony
 Marin
 
 Marin's Map Exporter:
@@ -748,6 +771,9 @@ SpaceWestern
 ThatWelshOne_
 Ulithium_Dragon
 Vendily
+
+Moved Event Expanded:
+wrigty12
 
 Multi Exp Panel:
 Swdfm
@@ -848,6 +874,10 @@ Arcky
 Ulithium_Dragon
 wrigty12
 
+TDW Debug List Search
+KRLW890
+wrigty12
+
 Temporal Chains' Wardrobe:
 DarrylBD99
 StarWolff
@@ -864,6 +894,9 @@ DemICE
 
 Tweaks to Essentials:
 Derxwna Kapsyla
+
+Type Match-up UI:
+ThatWelshOne_
 
 Video with Using Gif:
 bo4p5687
@@ -947,7 +980,7 @@ And lastly, our thanks to
 
 
 
-YOU
+YOU for your interest and keeping us going!
 {INSERTS_PLUGIN_CREDITS_DO_NOT_REMOVE}
 END
 # Stop Editing
