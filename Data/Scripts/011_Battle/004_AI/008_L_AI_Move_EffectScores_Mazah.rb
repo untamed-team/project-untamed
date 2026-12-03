@@ -946,7 +946,7 @@ class Battle::AI
     return 1 if move.powderMove? && !target.affectedByPowder?
     return 1 if move.id == :DARKVOID && !user.isSpecies?(:DARKRAI)
     
-    miniscore*=0.2 if target.hasActiveAbility?(:GUTS) && !(status == :SLEEP && target.pbHasMoveFunction?("UseRandomUserMoveIfAsleep"))
+    miniscore*=0.2 if target.hasActiveAbility?(:GUTS) && (status != :SLEEP || target.pbHasMoveFunction?("UseRandomUserMoveIfAsleep"))
     miniscore*=0.3 if target.hasActiveAbility?(:NATURALCURE) && !target.trappedInBattle?
     miniscore*=0.1 if target.hasActiveAbility?(:QUICKFEET) && status == :PARALYSIS
     miniscore*=0.5 if target.hasActiveAbility?(:MARVELSCALE)
@@ -960,7 +960,7 @@ class Battle::AI
     # trust me this works *and* makes sense
     facade = false
     facade = true if target.pbHasMoveFunction?("DoublePowerIfUserPoisonedBurnedParalyzed") && 
-                    !(status == :SLEEP && target.pbHasMoveFunction?("UseRandomUserMoveIfAsleep"))
+                    (status != :SLEEP || target.pbHasMoveFunction?("UseRandomUserMoveIfAsleep"))
     facade = true if target.pbHasMoveFunction?("HealUserFullyAndFallAsleep") && status != :SLEEP
     facade = false if status == :PARALYSIS && !target.hasActiveAbility?(:QUICKFEET)
     miniscore*=0.3 if facade

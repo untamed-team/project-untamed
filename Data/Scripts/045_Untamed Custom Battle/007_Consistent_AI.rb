@@ -549,14 +549,12 @@ class Battle::AI
           partnerMove = partnerAction[2]
           if partnerMove
             # move conflicts (very rarely do i expect this to actually matter)
+            overlap = [:STEALTHROCK, :SPIKES, :TOXICSPIKES, :STICKYWEB,
+                       :REFLECT, :LIGHTSCREEN, :AURORAVEIL,
+                       :SUNNYDAY, :RAINDANCE, :SANDSTORM, :HAIL, 
+                       :GRASSYTERRAIN, :ELECTRICTERRAIN, :MISTYTERRAIN, :PSYCHICTERRAIN]
             if partnerMove.id == move.id && move.statusMove?
-              overlap = [:STEALTHROCK, :SPIKES, :TOXICSPIKES, :STICKYWEB,
-                         :REFLECT, :LIGHTSCREEN, :AURORAVEIL,
-                         :SUNNYDAY, :RAINDANCE, :SANDSTORM, :HAIL, 
-                         :GRASSYTERRAIN, :ELECTRICTERRAIN, :MISTYTERRAIN, :PSYCHICTERRAIN]
-              if overlap.include?(move.id)
-                score *= 0.2
-              end
+              score *= 0.2 if overlap.include?(move.id)
             end
             if (partnerMove.id == :REFLECT && move.id == :LIGHTSCREEN) ||
                (partnerMove.id == :LIGHTSCREEN && move.id == :REFLECT)
