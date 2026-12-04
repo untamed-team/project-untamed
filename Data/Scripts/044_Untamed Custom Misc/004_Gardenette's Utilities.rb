@@ -3243,3 +3243,17 @@ class Game_Event < Game_Character
     culling_event_update
   end
 end
+
+#===============================================================================
+# Unpackd Tilesets
+#===============================================================================
+module Compiler
+  module_function
+
+  def unpackdTilesets
+    Console.echo_warn "Unpacking Tilesets"
+    #use unpackd.exe to extract tilesets.rxdata into YAML files when running the game
+    root_folder = RTP.getPath('.', "Game.ini")
+    system("start #{root_folder}\\unpackd.exe --extract --files tilesets")
+  end #def unpackdTilesets
+end #module Compiler

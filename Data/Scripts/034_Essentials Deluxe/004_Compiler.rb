@@ -839,6 +839,9 @@ module Compiler
   
   def main
     return if !$DEBUG
+    #added by Gardenette
+    self.unpackdTilesets
+
     begin
       dataFiles = [
         "abilities.dat",
