@@ -3262,6 +3262,8 @@ module Compiler
       system("start #{root_folder}\\unpackd.exe --extract --files tilesets")
     when "mac"
         #run unpackd for Mac
+        Console.echo_warn "Unpacking Tilesets"
+        system("start wine #{root_folder}\\unpackd.exe --extract --files tilesets")
     when "linux"
       print "report to main developer: OS is Linux"
     when "unknown"
