@@ -642,6 +642,14 @@ BlueEye007
 Lucidious89
 Poq
 
+Essentials-Unpackd:
+Aaron Patterson
+Andrew Kesterson
+Howard "SiCrane" Jeng
+Maruno
+ra101
+Rachel Wall
+
 Evolve from Party:
 eriedaberrie
 IndianAnimator
@@ -1229,3 +1237,8 @@ Version    = 1.1.0
 Essentials = 21.1
 Website    = https://reliccastle.com/resources/667/
 Credits    = ThatWelshOne_
+
+Name       = Essentials-Unpackd:
+Essentials = 20.1
+Website    = https://eeveeexpo.com/resources/1130/
+Credits    = Aaron Patterson, Andrew Kesterson, Howard "SiCrane" Jeng, Maruno, ra101, Rachel Wall
