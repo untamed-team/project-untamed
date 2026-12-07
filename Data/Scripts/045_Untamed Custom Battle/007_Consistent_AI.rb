@@ -1067,12 +1067,19 @@ class Battle::AI
         end
       end
       if targetWillMove?(target)
-        if !target.effects[PBEffects::DestinyBond] && target.hp == target.totalhp && 
-           move.pbContactMove?(user) && user.affectedByContactEffect?
-          aspeed = pbRoughStat(user,:SPEED,skill)
-          ospeed = pbRoughStat(target,:SPEED,skill)
-          fasterDBond = ((aspeed<ospeed) ^ (@battle.field.effects[PBEffects::TrickRoom]>0)) || priorityAI(target, @battle.choices[target.index][2])>0
-          if (@battle.choices[target.index][2].function == "AttackerFaintsIfUserFaints" && fasterDBond)
+        targetMove = @battle.choices[target.index][2]
+        aspeed = pbRoughStat(user,:SPEED,skill)
+        ospeed = pbRoughStat(target,:SPEED,skill)
+        thatprio = priorityAI(target, targetMove)
+        thisprio = priorityAI(user, move)
+        fasterDBond = (((aspeed<ospeed) ^ (@battle.field.effects[PBEffects::TrickRoom]>0)) || thatprio>0)
+        if target.effects[PBEffects::DestinyBond]
+          if !fasterDBond || thisprio>thatprio
+            echoln "aborting calculations due to destiny bond still being active (and #{user.name} moving first), #{move.name} score = 0" if $AIGENERALLOG
+            return 0
+          end
+        else
+          if (targetMove.function == "AttackerFaintsIfUserFaints" && fasterDBond)
             echoln "aborting calculations due to destiny bond, #{move.name} score = 0" if $AIGENERALLOG
             return 0
           end
