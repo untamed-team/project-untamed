@@ -1072,9 +1072,9 @@ class Battle::AI
         ospeed = pbRoughStat(target,:SPEED,skill)
         thatprio = priorityAI(target, targetMove)
         thisprio = priorityAI(user, move)
-        fasterDBond = (((aspeed<ospeed) ^ (@battle.field.effects[PBEffects::TrickRoom]>0)) || thatprio>0)
+        fasterDBond = ((thatprio>thisprio) || (thatprio == thisprio && ((aspeed<ospeed) ^ (@battle.field.effects[PBEffects::TrickRoom]>0))))
         if target.effects[PBEffects::DestinyBond]
-          if !fasterDBond || thisprio>thatprio
+          if !fasterDBond
             echoln "aborting calculations due to destiny bond still being active (and #{user.name} moving first), #{move.name} score = 0" if $AIGENERALLOG
             return 0
           end
