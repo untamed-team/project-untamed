@@ -4067,17 +4067,21 @@ class Battle::AI
       end
     #---------------------------------------------------------------------------
     when "RaiseUserMainStats1" # Ancient Power
-      miniscore=100
-      miniscore*=2 
-      miniscore*=2 if user.hasActiveAbility?(:SIMPLE)
-      miniscore-=100
-      addEffect = move.pbAdditionalEffectChance(user, target)
-      miniscore*=(addEffect/100.0) if addEffect != 100
-      miniscore = 1 if user.hasActiveAbility?(:SHEERFORCE)
-      miniscore+=100
-      miniscore/=100.0   
-      miniscore = ( 1.0 / miniscore ) - 0.5 if user.hasActiveAbility?(:CONTRARY)
-      score*=miniscore
+      if user.pbCanRaiseStatBySource?(:ATTACK, move)  || user.pbCanRaiseStatBySource?(:SPECIAL_ATTACK, move)  ||
+         user.pbCanRaiseStatBySource?(:DEFENSE, move) || user.pbCanRaiseStatBySource?(:SPECIAL_DEFENSE, move) ||
+         user.pbCanRaiseStatBySource?(:SPEED, move)
+        miniscore=100
+        miniscore*=2 
+        miniscore*=2 if user.hasActiveAbility?(:SIMPLE)
+        miniscore-=100
+        addEffect = move.pbAdditionalEffectChance(user, target)
+        miniscore*=(addEffect/100.0) if addEffect != 100
+        miniscore = 1 if user.hasActiveAbility?(:SHEERFORCE)
+        miniscore+=100
+        miniscore/=100.0   
+        miniscore = ( 1.0 / miniscore ) - 0.5 if user.hasActiveAbility?(:CONTRARY)
+        score*=miniscore
+      end
     #---------------------------------------------------------------------------
     when "RaiseUserMainStats1LoseThirdOfTotalHP" # Clangorous Soul
       if (user.hp <= user.totalhp / 2)
