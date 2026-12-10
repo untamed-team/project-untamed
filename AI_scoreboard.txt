@@ -1544,3 +1544,1549 @@ Move Belch has the final score 0 | Time: 18.963 ms
 Move First Impression has the final score 0 | Time: 19.824 ms
 Move Nightmare has the final score 0 | Time: 13.18 ms
 Move Eerie Impulse has the final score 0 | Time: 24.673 ms
+-----------------------------------------------------------------------
+           High Score Board for Garbodor
+-----------------------------------------------------------------------
+Move Fake Out has the final score 2408 | Time: 57.613 ms
+Move Magnet Rise has the final score 747 | Time: 25.925 ms
+Move Bulk Up has the final score 716 | Time: 47.582 ms
+Move Coil has the final score 693 | Time: 40.504 ms
+Move Quiver Dance has the final score 688 | Time: 39.944 ms
+Move Gravity has the final score 533 | Time: 47.619 ms
+Move Cotton Guard has the final score 421 | Time: 38.383 ms
+Move Defend Order has the final score 414 | Time: 38.04 ms
+Move Hone Claws has the final score 411 | Time: 77.155 ms
+Move Iron Defense has the final score 401 | Time: 52.843 ms
+Move Calm Mind has the final score 398 | Time: 36.795 ms
+Move Shift Gear has the final score 391 | Time: 49.001 ms
+Move Stuff Cheeks has the final score 318 | Time: 34.928 ms
+Move Stockpile has the final score 315 | Time: 35.286 ms
+Move Spore has the final score 314 | Time: 37.92 ms
+Move Dragon Dance has the final score 311 | Time: 34.936 ms
+Move Sleep Powder has the final score 310 | Time: 47.133 ms
+Move Reflect has the final score 310 | Time: 28.277 ms
+Move Grass Whistle has the final score 310 | Time: 33.782 ms
+Move Hypnosis has the final score 310 | Time: 38.082 ms
+Move Lovely Kiss has the final score 310 | Time: 33.652 ms
+Move Sing has the final score 310 | Time: 32.919 ms
+Move Tail Glow has the final score 308 | Time: 35.91 ms
+Move Geomancy has the final score 302 | Time: 32.586 ms
+Move Nasty Plot has the final score 298 | Time: 76.624 ms
+Move Cosmic Power has the final score 276 | Time: 41.74 ms
+Move No Retreat has the final score 271 | Time: 34.147 ms
+Move Assist has the final score 271 | Time: 5119.761 ms
+Move Diamond Storm has the final score 270 | Time: 53.877 ms
+Move Barrier has the final score 267 | Time: 47.17 ms
+Move Acid Armor has the final score 267 | Time: 49.861 ms
+Move Grassy Terrain has the final score 237 | Time: 47.014 ms
+Move Me First has the final score 230 | Time: 69.922 ms
+Move Tailwind has the final score 229 | Time: 66.759 ms
+Move Coaching has the final score 226 | Time: 34.587 ms
+Move Wicked Blow has the final score 226 | Time: 52.065 ms
+Move Surging Strikes has the final score 226 | Time: 48.568 ms
+Move Baby-Doll Eyes has the final score 219 | Time: 36.244 ms
+Move Yawn has the final score 213 | Time: 33.857 ms
+Move Power-Up Punch has the final score 211 | Time: 62.98 ms
+Move Charge Beam has the final score 211 | Time: 59.092 ms
+Move Fiery Dance has the final score 211 | Time: 78.623 ms
+Move Will-O-Wisp has the final score 204 | Time: 61.407 ms
+Move Swords Dance has the final score 199 | Time: 39.051 ms
+Move Metronome has the final score 199 | Time: 406.313 ms
+Move Skull Bash has the final score 194 | Time: 45.469 ms
+Move Misty Terrain has the final score 194 | Time: 51.944 ms
+Move Acupressure has the final score 190 | Time: 37.709 ms
+Move Sunny Day has the final score 188 | Time: 59.569 ms
+Move Psychic Terrain has the final score 187 | Time: 49.46 ms
+Move Detect has the final score 179 | Time: 17.079 ms
+Move Protect has the final score 179 | Time: 20.32 ms
+Move Stealth Rock has the final score 179 | Time: 24.825 ms
+Move Meteor Beam has the final score 179 | Time: 48.765 ms
+Move Precipice Blades has the final score 174 | Time: 48.505 ms
+Move Flame Charge has the final score 173 | Time: 91.971 ms
+Move Belly Drum has the final score 172 | Time: 31.994 ms
+Move Taunt has the final score 171 | Time: 21.482 ms
+Move Nature's Madness has the final score 170 | Time: 25.434 ms
+Move Toxic Spikes has the final score 170 | Time: 20.96 ms
+Move Super Fang has the final score 170 | Time: 25.751 ms
+Move Spikes has the final score 170 | Time: 28.926 ms
+Move Guard Split has the final score 166 | Time: 22.535 ms
+Move Power Split has the final score 166 | Time: 21.914 ms
+Move Rage has the final score 166 | Time: 52.15 ms
+Move Clangorous Soul has the final score 165 | Time: 41.267 ms
+Move Double Iron Bash has the final score 164 | Time: 57.522 ms
+Move Magnitude has the final score 164 | Time: 44.789 ms
+Move Bonemerang has the final score 161 | Time: 62.826 ms
+Move Confuse Ray has the final score 159 | Time: 66.054 ms
+Move Photon Geyser has the final score 158 | Time: 41.294 ms
+Move Golden Splash has the final score 158 | Time: 38.951 ms
+Move Earthquake has the final score 158 | Time: 61.946 ms
+Move Feather Dance has the final score 156 | Time: 35.896 ms
+Move Sacred Fire has the final score 153 | Time: 52.031 ms
+Move Bone Rush has the final score 152 | Time: 43.358 ms
+Move Sticky Web has the final score 152 | Time: 26.043 ms
+Move Thousand Arrows has the final score 150 | Time: 52.63 ms
+Move Land's Wrath has the final score 150 | Time: 48.988 ms
+Move Amnesia has the final score 149 | Time: 45.187 ms
+Move Withdraw has the final score 148 | Time: 46.576 ms
+Move Drill Run has the final score 148 | Time: 52.84 ms
+Move High Horsepower has the final score 146 | Time: 58.346 ms
+Move Charm has the final score 146 | Time: 32.219 ms
+Move Psychic Fangs has the final score 146 | Time: 38.137 ms
+Move Zen Headbutt has the final score 146 | Time: 46.184 ms
+Move Scale Shot has the final score 145 | Time: 59.367 ms
+Move Parting Shot has the final score 144 | Time: 2248.932 ms
+Move Crush Grip has the final score 143 | Time: 38.781 ms
+Move Simple Beam has the final score 142 | Time: 43.987 ms
+Move Gastro Acid has the final score 142 | Time: 40.33 ms
+Move Worry Seed has the final score 142 | Time: 40.604 ms
+Move Light Screen has the final score 142 | Time: 30.678 ms
+Move Virus Inject has the final score 142 | Time: 25.067 ms
+Move Psycho Cut has the final score 140 | Time: 49.686 ms
+Move Meteor Mash has the final score 140 | Time: 57.09 ms
+Move Trump Card has the final score 139 | Time: 47.432 ms
+Move Stomping Tantrum has the final score 138 | Time: 43.381 ms
+Move Frost Breath has the final score 138 | Time: 38.427 ms
+Move Aqua Ring has the final score 136 | Time: 27.745 ms
+Move Role Play has the final score 136 | Time: 64.418 ms
+Move Heart Stamp has the final score 135 | Time: 57.396 ms
+Move Fishious Rend has the final score 135 | Time: 58.827 ms
+Move Bolt Beak has the final score 135 | Time: 50.493 ms
+Move Rollout has the final score 134 | Time: 46.492 ms
+Move Ice Ball has the final score 134 | Time: 51.766 ms
+Move Storm Throw has the final score 133 | Time: 38.891 ms
+Move Queso Blast has the final score 133 | Time: 40.671 ms
+Move Synchronoise has the final score 133 | Time: 50.501 ms
+Move Bone Club has the final score 132 | Time: 47.635 ms
+Move Nuzzle has the final score 130 | Time: 66.338 ms
+Move Triple Axel has the final score 130 | Time: 38.73 ms
+Move Ingrain has the final score 130 | Time: 27.977 ms
+Move Destiny Bond has the final score 130 | Time: 20.919 ms
+Move Sand Tomb has the final score 129 | Time: 50.542 ms
+Move Bulldoze has the final score 128 | Time: 49.004 ms
+Move Bolt Strike has the final score 128 | Time: 68.858 ms
+Move Counter has the final score 128 | Time: 34.788 ms
+Move Chatter has the final score 127 | Time: 76.394 ms
+Move Present has the final score 127 | Time: 44.753 ms
+Move Pyro Ball has the final score 125 | Time: 51.921 ms
+Move Stun Spore has the final score 125 | Time: 56.351 ms
+Move Glare has the final score 125 | Time: 57.176 ms
+Move Thunder Wave has the final score 125 | Time: 51.388 ms
+Move Beat Up has the final score 125 | Time: 40.742 ms
+Move Teeter Dance has the final score 124 | Time: 51.063 ms
+Move Thunder Cage has the final score 124 | Time: 41.574 ms
+Move Swagger has the final score 124 | Time: 49.791 ms
+Move Flare Blitz has the final score 124 | Time: 49.662 ms
+Move Entertainment has the final score 124 | Time: 67.52 ms
+Move Skill Swap has the final score 124 | Time: 62.222 ms
+Move Psystrike has the final score 124 | Time: 41.684 ms
+Move Crabhammer has the final score 123 | Time: 73.717 ms
+Move Sweet Kiss has the final score 123 | Time: 47.702 ms
+Move Aeroblast has the final score 123 | Time: 50.175 ms
+Move V-create has the final score 123 | Time: 66.417 ms
+Move Play Nice has the final score 122 | Time: 32.751 ms
+Move Blaze Kick has the final score 122 | Time: 68.907 ms
+Move Clamp has the final score 122 | Time: 56.869 ms
+Move Growl has the final score 122 | Time: 37.594 ms
+Move Volt Tackle has the final score 120 | Time: 48.2 ms
+Move Earth Power has the final score 120 | Time: 53.857 ms
+Move Psychic has the final score 120 | Time: 50.132 ms
+Move Icicle Crash has the final score 120 | Time: 48.394 ms
+Move Dragon Darts has the final score 120 | Time: 39.467 ms
+Move Rebalancing has the final score 120 | Time: 40.974 ms
+Move Dragon Rush has the final score 119 | Time: 45.286 ms
+Move Core Enforcer has the final score 119 | Time: 64.899 ms
+Move Glacial Lance has the final score 119 | Time: 64.126 ms
+Move Behemoth Blade has the final score 119 | Time: 57.641 ms
+Move Sunsteel Strike has the final score 119 | Time: 42.703 ms
+Move Fire Spin has the final score 119 | Time: 59.771 ms
+Move Behemoth Bash has the final score 119 | Time: 42.523 ms
+Move Rock Climb has the final score 119 | Time: 68.287 ms
+Move Freezing Glare has the final score 119 | Time: 45.222 ms
+Move Head Charge has the final score 119 | Time: 44.47 ms
+Move Return has the final score 119 | Time: 37.752 ms
+Move Whirlpool has the final score 119 | Time: 49.917 ms
+Move Frustration has the final score 119 | Time: 36.495 ms
+Move Ow The Edge has the final score 119 | Time: 40.926 ms
+Move Double-Edge has the final score 119 | Time: 41.999 ms
+Move Steam Eruption has the final score 119 | Time: 60.99 ms
+Move Brave Bird has the final score 119 | Time: 71.873 ms
+Move Strength has the final score 119 | Time: 48.281 ms
+Move Fusion Bolt has the final score 119 | Time: 41.486 ms
+Move Head Smash has the final score 119 | Time: 42.222 ms
+Move Plasma Fists has the final score 119 | Time: 37.413 ms
+Move Multi-Attack has the final score 119 | Time: 42.576 ms
+Move Bind has the final score 118 | Time: 48.13 ms
+Move Wrap has the final score 118 | Time: 51.399 ms
+Move Iron Head has the final score 118 | Time: 42.865 ms
+Move Snap Trap has the final score 118 | Time: 47.756 ms
+Move Extrasensory has the final score 118 | Time: 46.719 ms
+Move Shadow Force has the final score 117 | Time: 49.31 ms
+Move Jolt Kick has the final score 117 | Time: 67.805 ms
+Move Foul Play has the final score 117 | Time: 38.936 ms
+Move Body Slam has the final score 116 | Time: 66.731 ms
+Move Psycrush has the final score 116 | Time: 41.111 ms
+Move Mud Sport has the final score 116 | Time: 69.328 ms
+Move Infestation has the final score 116 | Time: 44.659 ms
+Move Wild Charge has the final score 116 | Time: 67.626 ms
+Move Gear Grind has the final score 116 | Time: 45.115 ms
+Move Psyshock has the final score 116 | Time: 47.562 ms
+Move Hyperspace Hole has the final score 116 | Time: 39.286 ms
+Move Thousand Folds has the final score 115 | Time: 53.369 ms
+Move Icicle Spear has the final score 115 | Time: 36.822 ms
+Move Rock Blast has the final score 115 | Time: 44.896 ms
+Move Tail Slap has the final score 115 | Time: 48.745 ms
+Move Leech Seed has the final score 115 | Time: 20.789 ms
+Move Waterfall has the final score 115 | Time: 54.699 ms
+Move Iron Tail has the final score 115 | Time: 45.126 ms
+Move Dragon Hammer has the final score 115 | Time: 44.731 ms
+Move Aqua Tail has the final score 115 | Time: 56.679 ms
+Move Frost Kick has the final score 115 | Time: 49.053 ms
+Move Psybeam has the final score 114 | Time: 97.332 ms
+Move Liquidation has the final score 113 | Time: 63.716 ms
+Move Dragon Energy has the final score 113 | Time: 36.297 ms
+Move Darkest Lariat has the final score 113 | Time: 50.945 ms
+Move Zing Zap has the final score 113 | Time: 70.606 ms
+Move Dragon Claw has the final score 113 | Time: 46.181 ms
+Move Shadow Bone has the final score 113 | Time: 69.922 ms
+Move Hyper Fang has the final score 113 | Time: 50.407 ms
+Move Water Spout has the final score 113 | Time: 56.276 ms
+Move Eruption has the final score 113 | Time: 46.177 ms
+Move Teatime has the final score 113 | Time: 21.121 ms
+Move Baton Pass has the final score 113 | Time: 2131.469 ms
+Move Mist Ball has the final score 112 | Time: 49.236 ms
+Move Night Shade has the final score 112 | Time: 29.788 ms
+Move Seismic Toss has the final score 112 | Time: 32.28 ms
+Move Think Fast has the final score 112 | Time: 56.082 ms
+Move Psywave has the final score 112 | Time: 28.278 ms
+Move Scorching Sands has the final score 112 | Time: 41.057 ms
+Move Stone Edge has the final score 112 | Time: 40.444 ms
+Move Luster Purge has the final score 112 | Time: 47.866 ms
+Move Dual Chop has the final score 112 | Time: 44.209 ms
+Move Drill Peck has the final score 111 | Time: 54.513 ms
+Move Searing Shot has the final score 111 | Time: 52.456 ms
+Move Extreme Speed has the final score 111 | Time: 52.117 ms
+Move Mega Punch has the final score 111 | Time: 41.92 ms
+Move Slam has the final score 111 | Time: 44.016 ms
+Move Poltergeist has the final score 111 | Time: 49.979 ms
+Move Fire Lash has the final score 111 | Time: 67.16 ms
+Move Boomburst has the final score 111 | Time: 41.673 ms
+Move Freeze Shock has the final score 111 | Time: 96.643 ms
+Move Crunch has the final score 111 | Time: 44.799 ms
+Move Throat Chop has the final score 111 | Time: 51.198 ms
+Move False Surrender has the final score 111 | Time: 44.705 ms
+Move Frigid Maw has the final score 111 | Time: 43.411 ms
+Move Bounce has the final score 110 | Time: 57.076 ms
+Move Night Slash has the final score 110 | Time: 46.915 ms
+Move Slash has the final score 110 | Time: 44.303 ms
+Move Mud Bomb has the final score 110 | Time: 51.789 ms
+Move Shadow Claw has the final score 110 | Time: 54.807 ms
+Move Lava Plume has the final score 109 | Time: 63.015 ms
+Move Excite has the final score 109 | Time: 36.638 ms
+Move Sucker Punch has the final score 109 | Time: 73.523 ms
+Move Phantom Force has the final score 109 | Time: 51.359 ms
+Move Mat Block has the final score 109 | Time: 14.992 ms
+Move Wring Out has the final score 109 | Time: 43.61 ms
+Move Breaking Swipe has the final score 108 | Time: 47.078 ms
+Move Sky Attack has the final score 108 | Time: 154.196 ms
+Move Screech has the final score 108 | Time: 26.593 ms
+Move Fake Tears has the final score 108 | Time: 27.328 ms
+Move Steel Wing has the final score 108 | Time: 56.725 ms
+Move Mega Kick has the final score 108 | Time: 44.197 ms
+Move Psycho Boost has the final score 107 | Time: 68.068 ms
+Move Nature Power has the final score 107 | Time: 95.389 ms
+Move Magma Storm has the final score 107 | Time: 56.016 ms
+Move Take Down has the final score 107 | Time: 39.229 ms
+Move Endure has the final score 107 | Time: 41.333 ms
+Move Fire Fang has the final score 107 | Time: 180.758 ms
+Move Tri Attack has the final score 107 | Time: 59.249 ms
+Move Outrage has the final score 106 | Time: 40.281 ms
+Move Transform has the final score 106 | Time: 22.572 ms
+Move Fly has the final score 105 | Time: 43.841 ms
+Move Electric Terrain has the final score 104 | Time: 35.366 ms
+Move Mist has the final score 104 | Time: 23.961 ms
+Move Wonder Room has the final score 104 | Time: 20.857 ms
+Move Gunk Shot has the final score 104 | Time: 42.507 ms
+Move Dragon Ascent has the final score 104 | Time: 90.582 ms
+Move Blue Flare has the final score 103 | Time: 47.511 ms
+Move Inferno has the final score 103 | Time: 55.11 ms
+Move Lunge has the final score 103 | Time: 40.412 ms
+Move Metal Claw has the final score 102 | Time: 70.167 ms
+Move Trop Kick has the final score 102 | Time: 48.171 ms
+Move Thunder Fang has the final score 101 | Time: 62.324 ms
+Move Rock Slide has the final score 101 | Time: 42.224 ms
+Move Metal Sound has the final score 101 | Time: 33.898 ms
+Move Dive has the final score 101 | Time: 64.117 ms
+Move Dizzy Punch has the final score 101 | Time: 66.084 ms
+Move Charge has the final score 101 | Time: 34.535 ms
+Move Egg Bomb has the final score 100 | Time: 40.434 ms
+Move Headbutt has the final score 100 | Time: 44.495 ms
+Move Beak Blast has the final score 100 | Time: 56.52 ms
+Move Siren Song has the final score 100 | Time: 55.659 ms
+Move Fire Punch has the final score 100 | Time: 72.663 ms
+Move Fury Cutter has the final score 100 | Time: 52.525 ms
+Move Relic Song has the final score 100 | Time: 53.178 ms
+Move Echoed Voice has the final score 100 | Time: 47.373 ms
+Move Hail has the final score 99 | Time: 50.536 ms
+Move Curse has the final score 99 | Time: 31.077 ms
+Move Defense Curl has the final score 99 | Time: 51.273 ms
+Move Stomp has the final score 99 | Time: 52.989 ms
+Move Harden has the final score 99 | Time: 39.262 ms
+Move Bite has the final score 99 | Time: 47.745 ms
+Move Acid Spray has the final score 99 | Time: 46.902 ms
+Move Flame Wheel has the final score 98 | Time: 68.274 ms
+Move Ice Fang has the final score 98 | Time: 49.744 ms
+Move Ice Burn has the final score 97 | Time: 113.877 ms
+Move Focus Energy has the final score 97 | Time: 32.943 ms
+Move Biting Cold has the final score 96 | Time: 33.329 ms
+Move First Impression has the final score 96 | Time: 40.299 ms
+Move Bide has the final score 96 | Time: 42.852 ms
+Move Forge Breath has the final score 96 | Time: 47.887 ms
+Move Knock Off has the final score 96 | Time: 42.045 ms
+Move Flamethrower has the final score 96 | Time: 57.775 ms
+Move Confusion has the final score 95 | Time: 90.762 ms
+Move Electrify has the final score 95 | Time: 21.91 ms
+Move Air Slash has the final score 95 | Time: 47.172 ms
+Move Spark has the final score 95 | Time: 65.659 ms
+Move Thunder Punch has the final score 95 | Time: 69.899 ms
+Move Double Hit has the final score 94 | Time: 54.239 ms
+Move Sandstorm has the final score 94 | Time: 40.713 ms
+Move Razor Shell has the final score 94 | Time: 51.034 ms
+Move Crush Claw has the final score 94 | Time: 47.174 ms
+Move Spike Cannon has the final score 94 | Time: 45.256 ms
+Move Fire Blast has the final score 94 | Time: 47.155 ms
+Move Ominous Wind has the final score 94 | Time: 56.69 ms
+Move Lash Out has the final score 94 | Time: 40.793 ms
+Move Ancient Power has the final score 94 | Time: 41.56 ms
+Move Titan's Wrath has the final score 94 | Time: 34.318 ms
+Move Dual Wingbeat has the final score 94 | Time: 42.376 ms
+Move Thrash has the final score 94 | Time: 44.347 ms
+Move Fiery Wrath has the final score 94 | Time: 51.263 ms
+Move Stalagbite has the final score 93 | Time: 51.541 ms
+Move Dragon Rage has the final score 93 | Time: 23.265 ms
+Move Barrage has the final score 93 | Time: 43.241 ms
+Move Expanding Force has the final score 93 | Time: 43.345 ms
+Move Astral Barrage has the final score 93 | Time: 48.623 ms
+Move Trim Tackle has the final score 93 | Time: 37.256 ms
+Move Kinetic Rend has the final score 93 | Time: 47.34 ms
+Move Retaliate has the final score 93 | Time: 41.546 ms
+Move Secret Power has the final score 93 | Time: 47.103 ms
+Move Smelling Salts has the final score 93 | Time: 39.149 ms
+Move Fury Swipes has the final score 93 | Time: 44.012 ms
+Move Dark Pulse has the final score 93 | Time: 43.048 ms
+Move Facade has the final score 93 | Time: 38.922 ms
+Move Embargo has the final score 93 | Time: 22.701 ms
+Move Strange Steam has the final score 93 | Time: 67.792 ms
+Move Astonish has the final score 93 | Time: 55.41 ms
+Move Mud Shot has the final score 93 | Time: 46.608 ms
+Move Chip Away has the final score 93 | Time: 51.052 ms
+Move Eerie Spell has the final score 93 | Time: 39.351 ms
+Move Shell Side Arm has the final score 93 | Time: 48.644 ms
+Move Heat Wave has the final score 93 | Time: 53.571 ms
+Move Ice Punch has the final score 93 | Time: 51.942 ms
+Move Smart Strike has the final score 93 | Time: 40.749 ms
+Move Steamroller has the final score 93 | Time: 71.134 ms
+Move Spacial Rend has the final score 92 | Time: 43.794 ms
+Move Brutal Swing has the final score 92 | Time: 44.779 ms
+Move Magnet Bomb has the final score 92 | Time: 45.619 ms
+Move Aerial Ace has the final score 92 | Time: 43.158 ms
+Move Origin Pulse has the final score 92 | Time: 63.379 ms
+Move Wing Attack has the final score 92 | Time: 54.351 ms
+Move Rock Tomb has the final score 92 | Time: 39.505 ms
+Move Shadow Punch has the final score 92 | Time: 58.152 ms
+Move Discharge has the final score 92 | Time: 67.068 ms
+Move High Jump Kick has the final score 92 | Time: 45.924 ms
+Move Horn Attack has the final score 92 | Time: 43.443 ms
+Move Cut has the final score 92 | Time: 48.832 ms
+Move Feint Attack has the final score 92 | Time: 40.923 ms
+Move Assurance has the final score 92 | Time: 42.241 ms
+Move Thunderbolt has the final score 91 | Time: 69.869 ms
+Move Natural Gift has the final score 91 | Time: 40.612 ms
+Move Fusion Flare has the final score 91 | Time: 50.806 ms
+Move Silver Wind has the final score 91 | Time: 57.646 ms
+Move Moongeist Beam has the final score 91 | Time: 47.691 ms
+Move Acrobatics has the final score 91 | Time: 42.429 ms
+Move Fury Attack has the final score 91 | Time: 42.947 ms
+Move Double Slap has the final score 91 | Time: 49.199 ms
+Move Vise Grip has the final score 91 | Time: 48.413 ms
+Move Poison Jab has the final score 91 | Time: 43.414 ms
+Move Cross Poison has the final score 91 | Time: 47.929 ms
+Move Corrosive Gas has the final score 91 | Time: 47.221 ms
+Move Mana Drain has the final score 91 | Time: 36.42 ms
+Move Future Sight has the final score 91 | Time: 41.966 ms
+Move Judgment has the final score 91 | Time: 40.377 ms
+Move Techno Blast has the final score 91 | Time: 36.896 ms
+Move Lucky Chant has the final score 91 | Time: 33.62 ms
+Move Dynamax Cannon has the final score 91 | Time: 46.363 ms
+Move Defog has the final score 90 | Time: 23.764 ms
+Move Toxiravage has the final score 90 | Time: 55.918 ms
+Move Rapid Spin has the final score 90 | Time: 55.366 ms
+Move Smack Down has the final score 90 | Time: 42.294 ms
+Move Rock Throw has the final score 90 | Time: 43.782 ms
+Move Tickle has the final score 90 | Time: 32.639 ms
+Move Attack Order has the final score 90 | Time: 36.244 ms
+Move Tar Shot has the final score 90 | Time: 27.072 ms
+Move Hyper Voice has the final score 90 | Time: 41.584 ms
+Move Ember has the final score 90 | Time: 94.643 ms
+Move Payback has the final score 90 | Time: 40.544 ms
+Move Jungle Healing has the final score 90 | Time: 17.532 ms
+Move Muddy Water has the final score 90 | Time: 60.239 ms
+Move Sparkling Aria has the final score 90 | Time: 55.928 ms
+Move Rolling Kick has the final score 90 | Time: 45.727 ms
+Move Surf has the final score 90 | Time: 52.682 ms
+Move Court Change has the final score 90 | Time: 24.603 ms
+Move Shadow Ball has the final score 89 | Time: 58.454 ms
+Move Flash Cannon has the final score 89 | Time: 47.61 ms
+Move Scald has the final score 89 | Time: 58.039 ms
+Move Overdrive has the final score 89 | Time: 41.998 ms
+Move Oblivion Wing has the final score 89 | Time: 42.727 ms
+Move Snipe Shot has the final score 89 | Time: 48.088 ms
+Move Low Kick has the final score 89 | Time: 46.058 ms
+Move Force Palm has the final score 89 | Time: 69.419 ms
+Move Water Pledge has the final score 89 | Time: 45.732 ms
+Move Fire Pledge has the final score 89 | Time: 46.614 ms
+Move Leaf Blade has the final score 89 | Time: 47.603 ms
+Move Jump Kick has the final score 89 | Time: 57.144 ms
+Move Lick has the final score 89 | Time: 81.077 ms
+Move Ice Beam has the final score 89 | Time: 49.624 ms
+Move Scouring Winds has the final score 89 | Time: 46.66 ms
+Move Flying Press has the final score 89 | Time: 38.279 ms
+Move Dragon Breath has the final score 89 | Time: 76.045 ms
+Move Erosion Wave has the final score 89 | Time: 47.048 ms
+Move Dragon Pulse has the final score 89 | Time: 41.698 ms
+Move Night Daze has the final score 89 | Time: 47.704 ms
+Move Power Gem has the final score 89 | Time: 38.972 ms
+Move Heavy Slam has the final score 88 | Time: 61.038 ms
+Move Mystical Fire has the final score 88 | Time: 63.03 ms
+Move Comet Punch has the final score 88 | Time: 43.885 ms
+Move Spectral Thief has the final score 88 | Time: 48.568 ms
+Move Sky Uppercut has the final score 88 | Time: 40.187 ms
+Move Signal Beam has the final score 88 | Time: 60.833 ms
+Move Shadow Sneak has the final score 88 | Time: 69.384 ms
+Move Bullet Seed has the final score 88 | Time: 42.763 ms
+Move Grav Apple has the final score 88 | Time: 45.925 ms
+Move Play Rough has the final score 88 | Time: 62.648 ms
+Move Aqua Jet has the final score 88 | Time: 70.058 ms
+Move Poison Tail has the final score 88 | Time: 41.197 ms
+Move Petal Blizzard has the final score 88 | Time: 45.205 ms
+Move Twister has the final score 88 | Time: 49.525 ms
+Move Thunderous Kick has the final score 88 | Time: 47.552 ms
+Move Splinter Shot has the final score 88 | Time: 43.86 ms
+Move Heat Crash has the final score 88 | Time: 51.687 ms
+Move Burning Jealousy has the final score 88 | Time: 68.68 ms
+Move Bullet Punch has the final score 88 | Time: 62.249 ms
+Move Pursuit has the final score 88 | Time: 39.113 ms
+Move Accelerock has the final score 88 | Time: 62.291 ms
+Move Seed Flare has the final score 88 | Time: 51.344 ms
+Move Tackle has the final score 88 | Time: 43.537 ms
+Move Scratch has the final score 88 | Time: 48.324 ms
+Move Flame Burst has the final score 88 | Time: 61.152 ms
+Move Pin Missile has the final score 88 | Time: 45.221 ms
+Move Quick Attack has the final score 88 | Time: 56.453 ms
+Move Ice Shard has the final score 88 | Time: 51.923 ms
+Move Sludge Wave has the final score 88 | Time: 47.156 ms
+Move Sacred Sword has the final score 88 | Time: 38.659 ms
+Move False Swipe has the final score 88 | Time: 41.913 ms
+Move Hold Back has the final score 88 | Time: 41.628 ms
+Move Pay Day has the final score 88 | Time: 47.58 ms
+Move Pound has the final score 88 | Time: 48.432 ms
+Move Sludge Bomb has the final score 87 | Time: 45.006 ms
+Move Power Whip has the final score 87 | Time: 51.283 ms
+Move Water Pulse has the final score 87 | Time: 57.575 ms
+Move Poison Fang has the final score 87 | Time: 44.71 ms
+Move Air Cutter has the final score 87 | Time: 126.696 ms
+Move Drum Beating has the final score 87 | Time: 44.695 ms
+Move Seed Bomb has the final score 87 | Time: 43.971 ms
+Move Horn Leech has the final score 87 | Time: 39.715 ms
+Move Leech Life has the final score 87 | Time: 33.343 ms
+Move Brick Break has the final score 87 | Time: 41.351 ms
+Move Drain Punch has the final score 87 | Time: 40.042 ms
+Move Revelation Dance has the final score 87 | Time: 38.651 ms
+Move Spirit Break has the final score 87 | Time: 44.825 ms
+Move Triple Kick has the final score 87 | Time: 43.718 ms
+Move X-Scissor has the final score 87 | Time: 38.055 ms
+Move Mirror Shot has the final score 87 | Time: 46.47 ms
+Move Mystic Lance has the final score 87 | Time: 36.348 ms
+Move Freeze-Dry has the final score 87 | Time: 51.571 ms
+Move Chilling Wail has the final score 87 | Time: 46.916 ms
+Move Brine has the final score 87 | Time: 43.107 ms
+Move Peck has the final score 87 | Time: 52.321 ms
+Move Glaciate has the final score 87 | Time: 43.577 ms
+Move Aurora Beam has the final score 87 | Time: 47.839 ms
+Move Shell Trap has the final score 87 | Time: 63.504 ms
+Move Parabolic Charge has the final score 87 | Time: 33.601 ms
+Move Bubble Beam has the final score 87 | Time: 56.782 ms
+Move Megahorn has the final score 87 | Time: 33.189 ms
+Move Cross Chop has the final score 86 | Time: 42.872 ms
+Move Feint has the final score 86 | Time: 45.503 ms
+Move Grassy Glide has the final score 86 | Time: 36.78 ms
+Move Shock Wave has the final score 86 | Time: 42.259 ms
+Move Swift has the final score 86 | Time: 41.8 ms
+Move Snarl has the final score 86 | Time: 48.078 ms
+Move Round has the final score 86 | Time: 48.627 ms
+Move Hidden Power has the final score 86 | Time: 46.443 ms
+Move Hard Drive Crash has the final score 86 | Time: 35.277 ms
+Move Electroweb has the final score 86 | Time: 40.862 ms
+Move Electro Ball has the final score 86 | Time: 42.18 ms
+Move Skitter Smack has the final score 86 | Time: 38.01 ms
+Move Water Shuriken has the final score 86 | Time: 54.559 ms
+Move Wake-Up Slap has the final score 86 | Time: 51.014 ms
+Move Low Sweep has the final score 86 | Time: 45.735 ms
+Move Octazooka has the final score 86 | Time: 55.78 ms
+Move Icy Wind has the final score 86 | Time: 42.745 ms
+Move Hex has the final score 86 | Time: 49.243 ms
+Move Double Kick has the final score 86 | Time: 45.137 ms
+Move Rising Voltage has the final score 85 | Time: 38.823 ms
+Move Sludge has the final score 85 | Time: 43.579 ms
+Move Venoshock has the final score 85 | Time: 40.667 ms
+Move Stored Power has the final score 85 | Time: 48.043 ms
+Move Twineedle has the final score 85 | Time: 40.516 ms
+Move Energy Ball has the final score 85 | Time: 53.615 ms
+Move Crimson Surge has the final score 85 | Time: 39.784 ms
+Move Arm Thrust has the final score 85 | Time: 43.906 ms
+Move Ice Hammer has the final score 85 | Time: 66.099 ms
+Move Karate Chop has the final score 85 | Time: 42.684 ms
+Move Weather Ball has the final score 85 | Time: 54.566 ms
+Move Terrain Pulse has the final score 85 | Time: 49.554 ms
+Move Fell Stinger has the final score 85 | Time: 47.506 ms
+Move Razor Leaf has the final score 85 | Time: 47.021 ms
+Move Mud-Slap has the final score 85 | Time: 60.798 ms
+Move Thunder Shock has the final score 85 | Time: 78.089 ms
+Move Gyro Ball has the final score 85 | Time: 50.819 ms
+Move Bug Buzz has the final score 85 | Time: 56.049 ms
+Move Grass Knot has the final score 85 | Time: 49.594 ms
+Move Moonblast has the final score 85 | Time: 66.229 ms
+Move Scatterdust has the final score 85 | Time: 47.641 ms
+Move Force Wave has the final score 85 | Time: 45.924 ms
+Move Aura Sphere has the final score 84 | Time: 44.474 ms
+Move Tail Whip has the final score 84 | Time: 27.242 ms
+Move Leer has the final score 84 | Time: 32.286 ms
+Move Branch Poke has the final score 84 | Time: 42.417 ms
+Move Vine Whip has the final score 84 | Time: 44.424 ms
+Move Life Dew has the final score 84 | Time: 20.591 ms
+Move Body Press has the final score 84 | Time: 43.868 ms
+Move Tearful Look has the final score 84 | Time: 44.744 ms
+Move Dazzling Gleam has the final score 84 | Time: 51.115 ms
+Move Noble Roar has the final score 84 | Time: 47.12 ms
+Move Secret Sword has the final score 84 | Time: 39.007 ms
+Move Water Gun has the final score 84 | Time: 62.173 ms
+Move Bubble has the final score 84 | Time: 51.213 ms
+Move Giga Drain has the final score 84 | Time: 39.745 ms
+Move Grass Pledge has the final score 84 | Time: 38.195 ms
+Move Power Trip has the final score 84 | Time: 43.046 ms
+Move Apple Acid has the final score 84 | Time: 48.386 ms
+Move Punishment has the final score 84 | Time: 41.889 ms
+Move Clear Smog has the final score 84 | Time: 41.875 ms
+Move Gust has the final score 84 | Time: 42.715 ms
+Move Rock Smash has the final score 84 | Time: 44.841 ms
+Move Pepper Spray has the final score 84 | Time: 38.302 ms
+Move Pollen Puff has the final score 84 | Time: 30.976 ms
+Move Mach Punch has the final score 84 | Time: 52.131 ms
+Move Wood Hammer has the final score 83 | Time: 59.463 ms
+Move Acid has the final score 83 | Time: 47.465 ms
+Move Leaf Tornado has the final score 83 | Time: 47.332 ms
+Move Magical Leaf has the final score 83 | Time: 39.762 ms
+Move Mind Reader has the final score 83 | Time: 20.032 ms
+Move Dig has the final score 83 | Time: 52.935 ms
+Move Laser Focus has the final score 83 | Time: 17.813 ms
+Move Powder Snow has the final score 83 | Time: 50.498 ms
+Move Heal Block has the final score 83 | Time: 20.026 ms
+Move Fairy Lock has the final score 83 | Time: 17.229 ms
+Move Lock-On has the final score 83 | Time: 32.786 ms
+Move Fling has the final score 82 | Time: 39.258 ms
+Move Leafage has the final score 82 | Time: 43.658 ms
+Move Mega Drain has the final score 82 | Time: 37.559 ms
+Move Struggle Bug has the final score 82 | Time: 42.262 ms
+Move Vacuum Wave has the final score 82 | Time: 52.368 ms
+Move Constrict has the final score 82 | Time: 45.914 ms
+Move Steel Beam has the final score 82 | Time: 49.593 ms
+Move Sky Drop has the final score 82 | Time: 48.423 ms
+Move Fairy Wind has the final score 82 | Time: 50.152 ms
+Move Disarming Voice has the final score 82 | Time: 41.425 ms
+Move Draining Kiss has the final score 82 | Time: 44.496 ms
+Move Poison Sting has the final score 82 | Time: 42.645 ms
+Move Smog has the final score 82 | Time: 54.769 ms
+Move Absorb has the final score 81 | Time: 45.701 ms
+Move Hydro Pump has the final score 81 | Time: 54.289 ms
+Move Light of Ruin has the final score 80 | Time: 43.424 ms
+Move Geode Burst has the final score 80 | Time: 50.523 ms
+Move Razor Wind has the final score 79 | Time: 43.321 ms
+Move Submission has the final score 79 | Time: 39.022 ms
+Move Solar Blade has the final score 79 | Time: 62.448 ms
+Move Incinerate has the final score 78 | Time: 65.673 ms
+Move Vital Throw has the final score 78 | Time: 45.126 ms
+Move Supersonic has the final score 77 | Time: 49.0 ms
+Move Flatter has the final score 77 | Time: 53.404 ms
+Move Flip Turn has the final score 76 | Time: 2537.587 ms
+Move Solar Beam has the final score 76 | Time: 49.692 ms
+Move Uproar has the final score 76 | Time: 41.415 ms
+Move Focus Blast has the final score 75 | Time: 43.505 ms
+Move Work Up has the final score 73 | Time: 38.71 ms
+Move Howl has the final score 73 | Time: 36.65 ms
+Move Meditate has the final score 73 | Time: 42.917 ms
+Move Magic Room has the final score 73 | Time: 20.251 ms
+Move Growth has the final score 73 | Time: 40.47 ms
+Move Volt Switch has the final score 72 | Time: 1987.847 ms
+Move Sharpen has the final score 71 | Time: 34.504 ms
+Move Dynamic Punch has the final score 71 | Time: 67.698 ms
+Move U-turn has the final score 70 | Time: 2411.237 ms
+Move Teleport has the final score 70 | Time: 2185.884 ms
+Move Close Combat has the final score 70 | Time: 76.779 ms
+Move Trick-or-Treat has the final score 69 | Time: 30.157 ms
+Move Superpower has the final score 68 | Time: 67.042 ms
+Move Autotomize has the final score 68 | Time: 48.022 ms
+Move Rock Polish has the final score 68 | Time: 43.741 ms
+Move Thunder has the final score 68 | Time: 69.971 ms
+Move Metal Burst has the final score 67 | Time: 39.062 ms
+Move Avalanche has the final score 66 | Time: 41.317 ms
+Move Doom Desire has the final score 66 | Time: 44.08 ms
+Move Petal Dance has the final score 65 | Time: 47.798 ms
+Move Hurricane has the final score 65 | Time: 80.488 ms
+Move Draco Meteor has the final score 64 | Time: 64.327 ms
+Move Mind Blown has the final score 64 | Time: 50.46 ms
+Move Blizzard has the final score 64 | Time: 57.686 ms
+Move Grudge has the final score 64 | Time: 19.839 ms
+Move Forest's Curse has the final score 63 | Time: 25.552 ms
+Move Overheat has the final score 63 | Time: 67.101 ms
+Move Whirlwind has the final score 60 | Time: 30.777 ms
+Move Endeavor has the final score 60 | Time: 34.511 ms
+Move Revenge has the final score 60 | Time: 40.277 ms
+Move Thief has the final score 60 | Time: 42.018 ms
+Move Covet has the final score 60 | Time: 43.669 ms
+Move Roar has the final score 60 | Time: 23.894 ms
+Move Flail has the final score 60 | Time: 40.787 ms
+Move Reversal has the final score 58 | Time: 43.085 ms
+Move Dragon Tail has the final score 58 | Time: 40.616 ms
+Move Leaf Storm has the final score 56 | Time: 77.055 ms
+Move Fleur Cannon has the final score 56 | Time: 63.336 ms
+Move Rain Dance has the final score 55 | Time: 46.204 ms
+Move Hammer Arm has the final score 55 | Time: 63.405 ms
+Move Toxic Thread has the final score 54 | Time: 26.947 ms
+Move Circle Throw has the final score 52 | Time: 46.251 ms
+Move Focus Punch has the final score 50 | Time: 43.369 ms
+Move Miracle Eye has the final score 49 | Time: 19.073 ms
+Move Wide Guard has the final score 49 | Time: 19.046 ms
+Move Odor Sleuth has the final score 49 | Time: 19.618 ms
+Move Foresight has the final score 49 | Time: 26.17 ms
+Move Switcheroo has the final score 48 | Time: 21.037 ms
+Move Trick has the final score 48 | Time: 22.12 ms
+Move Zap Cannon has the final score 47 | Time: 64.936 ms
+Move Prismatic Laser has the final score 46 | Time: 42.132 ms
+Move Sonic Boom has the final score 46 | Time: 25.221 ms
+Move Rock Wrecker has the final score 45 | Time: 37.531 ms
+Move Giga Impact has the final score 45 | Time: 41.497 ms
+Move Strength Sap has the final score 45 | Time: 50.655 ms
+Move Hydro Cannon has the final score 43 | Time: 51.496 ms
+Move Roar of Time has the final score 43 | Time: 38.11 ms
+Move Hyper Beam has the final score 43 | Time: 55.512 ms
+Move Blast Burn has the final score 43 | Time: 38.296 ms
+Move Eternabeam has the final score 42 | Time: 39.724 ms
+Move Meteor Assault has the final score 42 | Time: 37.23 ms
+Move Frenzy Plant has the final score 41 | Time: 42.553 ms
+Move Agility has the final score 41 | Time: 43.94 ms
+Move Clanging Scales has the final score 40 | Time: 60.664 ms
+Move Substitute has the final score 39 | Time: 34.461 ms
+Move Final Gambit has the final score 39 | Time: 26.686 ms
+Move Camouflage has the final score 39 | Time: 19.902 ms
+Move Obstruct has the final score 35 | Time: 50.14 ms
+Move King's Shield has the final score 35 | Time: 28.83 ms
+Move Quick Guard has the final score 29 | Time: 21.432 ms
+Move Spiky Shield has the final score 26 | Time: 18.553 ms
+Move Baneful Bunker has the final score 26 | Time: 18.408 ms
+Move Safeguard has the final score 24 | Time: 20.574 ms
+Move Explosion has the final score 22 | Time: 41.072 ms
+Move Self-Destruct has the final score 20 | Time: 41.616 ms
+Move Magic Coat has the final score 19 | Time: 20.3 ms
+Move Snatch has the final score 19 | Time: 18.819 ms
+Move Crafty Shield has the final score 19 | Time: 15.672 ms
+Move Memento has the final score 16 | Time: 55.242 ms
+Move Shell Smash has the final score 15 | Time: 34.581 ms
+Move Ion Deluge has the final score 13 | Time: 19.913 ms
+Move Misty Explosion has the final score 13 | Time: 100.486 ms
+Move Perish Song has the final score 11 | Time: 18.378 ms
+Move Power Trick has the final score 8 | Time: 23.516 ms
+Move Mirror Coat has the final score 3 | Time: 36.638 ms
+Move Confide has the final score 0 | Time: 16.346 ms
+Move Captivate has the final score 0 | Time: 17.089 ms
+Move Quash has the final score 0 | Time: 0.03 ms
+Move Kinesis has the final score 0 | Time: 18.187 ms
+Move Bestow has the final score 0 | Time: 0.019 ms
+Move Floral Healing has the final score 0 | Time: 15.567 ms
+Move Attract has the final score 0 | Time: 0.019 ms
+Move Flower Shield has the final score 0 | Time: 14.87 ms
+Move After You has the final score 0 | Time: 0.022 ms
+Move Instruct has the final score 0 | Time: 15.054 ms
+Move Imprison has the final score 0 | Time: 14.277 ms
+Move Moonlight has the final score 0 | Time: 37.837 ms
+Move Conversion 2 has the final score 0 | Time: 14.011 ms
+Move Heart Swap has the final score 0 | Time: 16.39 ms
+Move Healing Wish has the final score 0 | Time: 11.62 ms
+Move Heal Pulse has the final score 0 | Time: 15.945 ms
+Move Double Team has the final score 0 | Time: 20.236 ms
+Move Steel Roller has the final score 0 | Time: 19.009 ms
+Move Spit Up has the final score 0 | Time: 10.285 ms
+Move Guard Swap has the final score 0 | Time: 16.924 ms
+Move Topsy-Turvy has the final score 0 | Time: 17.557 ms
+Move Torment has the final score 0 | Time: 17.647 ms
+Move Horn Drill has the final score 0 | Time: 13.42 ms
+Move Anchor Shot has the final score 0 | Time: 10.142 ms
+Move Guillotine has the final score 0 | Time: 11.988 ms
+Move Jaw Lock has the final score 0 | Time: 15.222 ms
+Move Ally Switch has the final score 0 | Time: 30.957 ms
+Move Conversion has the final score 0 | Time: 14.05 ms
+Move Encore has the final score 0 | Time: 16.469 ms
+Move Copycat has the final score 0 | Time: 12.147 ms
+Move Decorate has the final score 0 | Time: 19.084 ms
+Move Trick Room has the final score 0 | Time: 32.798 ms
+Move Snore has the final score 0 | Time: 13.255 ms
+Move Flash has the final score 0 | Time: 20.113 ms
+Move Follow Me has the final score 0 | Time: 17.33 ms
+Move Aromatic Mist has the final score 0 | Time: 21.221 ms
+Move Soft-Boiled has the final score 0 | Time: 40.484 ms
+Move Aura Wheel has the final score 0 | Time: 25.216 ms
+Move Gear Up has the final score 0 | Time: 19.151 ms
+Move Hyperspace Fury has the final score 0 | Time: 7.9 ms
+Move Magic Powder has the final score 0 | Time: 16.486 ms
+Move Spotlight has the final score 0 | Time: 16.792 ms
+Move String Shot has the final score 0 | Time: 22.916 ms
+Move Helping Hand has the final score 0 | Time: 13.071 ms
+Move Spider Web has the final score 0 | Time: 12.255 ms
+Move Eerie Impulse has the final score 0 | Time: 15.928 ms
+Move Smokescreen has the final score 0 | Time: 22.088 ms
+Move Rage Powder has the final score 0 | Time: 13.994 ms
+Move Powder has the final score 0 | Time: 22.828 ms
+Move Heal Order has the final score 0 | Time: 39.442 ms
+Move Dream Eater has the final score 0 | Time: 8.927 ms
+Move Mean Look has the final score 0 | Time: 14.311 ms
+Move Last Resort has the final score 0 | Time: 13.891 ms
+Move Milk Drink has the final score 0 | Time: 39.472 ms
+Move Venom Drench has the final score 0 | Time: 17.515 ms
+Move Speed Swap has the final score 0 | Time: 19.268 ms
+Move Dark Void has the final score 0 | Time: 25.857 ms
+Move Haze has the final score 0 | Time: 16.117 ms
+Move Aurora Veil has the final score 0 | Time: 13.256 ms
+Move Sheer Cold has the final score 0 | Time: 12.132 ms
+Move Sweet Scent has the final score 0 | Time: 0.023 ms
+Move Mimic has the final score 0 | Time: 10.295 ms
+Move Toxic has the final score 0 | Time: 17.669 ms
+Move Purify has the final score 0 | Time: 18.665 ms
+Move Poison Powder has the final score 0 | Time: 18.85 ms
+Move Poison Gas has the final score 0 | Time: 17.093 ms
+Move Shore Up has the final score 0 | Time: 43.457 ms
+Move Sand Attack has the final score 0 | Time: 34.126 ms
+Move Rototiller has the final score 0 | Time: 16.688 ms
+Move Swallow has the final score 0 | Time: 11.706 ms
+Move Octolock has the final score 0 | Time: 15.079 ms
+Move Disable has the final score 0 | Time: 17.524 ms
+Move Fissure has the final score 0 | Time: 9.653 ms
+Move Bug Bite has the final score 0 | Time: 12.998 ms
+Move Minimize has the final score 0 | Time: 27.646 ms
+Move Morning Sun has the final score 0 | Time: 41.562 ms
+Move Soak has the final score 0 | Time: 18.269 ms
+Move Water Sport has the final score 0 | Time: 14.821 ms
+Move Rest has the final score 0 | Time: 36.505 ms
+Move Pain Split has the final score 0 | Time: 25.199 ms
+Move Burn Up has the final score 0 | Time: 21.694 ms
+Move Sleep Talk has the final score 0 | Time: 11.263 ms
+Move Thousand Waves has the final score 0 | Time: 14.833 ms
+Move Synthesis has the final score 0 | Time: 45.509 ms
+Move Telekinesis has the final score 0 | Time: 0.021 ms
+Move Psych Up has the final score 0 | Time: 16.733 ms
+Move Psycho Shift has the final score 0 | Time: 18.935 ms
+Move Recover has the final score 0 | Time: 36.633 ms
+Move Recycle has the final score 0 | Time: 10.96 ms
+Move Reflect Type has the final score 0 | Time: 13.698 ms
+Move Cotton Spore has the final score 0 | Time: 18.116 ms
+Move Aromatherapy has the final score 0 | Time: 14.6 ms
+Move Sweet Tooth has the final score 0 | Time: 9.814 ms
+Move Refresh has the final score 0 | Time: 14.708 ms
+Move Magnetic Flux has the final score 0 | Time: 20.2 ms
+Move Glacial Gulf has the final score 0 | Time: 36.996 ms
+Move Lunar Dance has the final score 0 | Time: 13.855 ms
+Move Needle Arm has the final score 0 | Time: 13.696 ms
+Move Scary Face has the final score 0 | Time: 18.248 ms
+Move Heal Bell has the final score 0 | Time: 14.545 ms
+Move Power Swap has the final score 0 | Time: 18.437 ms
+Move Belch has the final score 0 | Time: 21.329 ms
+Move Sketch has the final score 0 | Time: 10.09 ms
+Move Slack Off has the final score 0 | Time: 55.098 ms
+Move Spite has the final score 0 | Time: 17.813 ms
+Move Nightmare has the final score 0 | Time: 14.901 ms
+Move Block has the final score 0 | Time: 9.851 ms
+Move Pluck has the final score 0 | Time: 13.027 ms
+Move Wish has the final score 0 | Time: 18.611 ms
+Move Spirit Shackle has the final score 0 | Time: 14.102 ms
+Move Roost has the final score 0 | Time: 53.739 ms
+Move Mirror Move has the final score 0 | Time: 12.153 ms
+-----------------------------------------------------------------------
+           High Score Board for Garbodor
+-----------------------------------------------------------------------
+Move Magnet Rise has the final score 747 | Time: 34.141 ms
+Move Heal Order has the final score 536 | Time: 38.238 ms
+Move Roost has the final score 536 | Time: 60.048 ms
+Move Assist has the final score 536 | Time: 5326.126 ms
+Move Moonlight has the final score 536 | Time: 45.28 ms
+Move Synthesis has the final score 536 | Time: 45.901 ms
+Move Shore Up has the final score 536 | Time: 218.034 ms
+Move Glacial Gulf has the final score 536 | Time: 35.886 ms
+Move Gravity has the final score 533 | Time: 55.138 ms
+Move Torment has the final score 446 | Time: 32.823 ms
+Move Disable has the final score 351 | Time: 24.377 ms
+Move Bulk Up has the final score 306 | Time: 60.7 ms
+Move Sketch has the final score 281 | Time: 54.078 ms
+Move Mimic has the final score 281 | Time: 57.36 ms
+Move Swallow has the final score 264 | Time: 29.443 ms
+Move Spore has the final score 262 | Time: 44.674 ms
+Move Metronome has the final score 258 | Time: 475.742 ms
+Move Sing has the final score 258 | Time: 30.081 ms
+Move Sleep Powder has the final score 258 | Time: 42.345 ms
+Move Grass Whistle has the final score 258 | Time: 48.862 ms
+Move Hypnosis has the final score 258 | Time: 69.629 ms
+Move Lovely Kiss has the final score 258 | Time: 34.201 ms
+Move Quiver Dance has the final score 250 | Time: 45.162 ms
+Move Grassy Terrain has the final score 237 | Time: 54.485 ms
+Move Me First has the final score 230 | Time: 69.248 ms
+Move Tailwind has the final score 229 | Time: 42.891 ms
+Move Hone Claws has the final score 228 | Time: 38.392 ms
+Move Surging Strikes has the final score 226 | Time: 38.197 ms
+Move Wicked Blow has the final score 226 | Time: 59.849 ms
+Move Reflect has the final score 221 | Time: 29.668 ms
+Move Jungle Healing has the final score 217 | Time: 50.324 ms
+Move Endure has the final score 215 | Time: 22.611 ms
+Move Pain Split has the final score 209 | Time: 29.024 ms
+Move Grudge has the final score 208 | Time: 18.251 ms
+Move Will-O-Wisp has the final score 204 | Time: 33.004 ms
+Move Life Dew has the final score 203 | Time: 33.176 ms
+Move Cotton Guard has the final score 198 | Time: 45.33 ms
+Move Misty Terrain has the final score 194 | Time: 61.118 ms
+Move Prismatic Laser has the final score 190 | Time: 51.849 ms
+Move Iron Defense has the final score 189 | Time: 39.931 ms
+Move Sunny Day has the final score 188 | Time: 54.918 ms
+Move Psychic Terrain has the final score 187 | Time: 56.673 ms
+Move Parting Shot has the final score 185 | Time: 2318.253 ms
+Move Shift Gear has the final score 185 | Time: 33.034 ms
+Move Stealth Rock has the final score 179 | Time: 21.823 ms
+Move Coaching has the final score 179 | Time: 45.654 ms
+Move Yawn has the final score 178 | Time: 25.403 ms
+Move Precipice Blades has the final score 174 | Time: 62.756 ms
+Move Diamond Storm has the final score 174 | Time: 56.826 ms
+Move Tail Glow has the final score 171 | Time: 60.079 ms
+Move Taunt has the final score 171 | Time: 20.901 ms
+Move Toxic Spikes has the final score 170 | Time: 21.586 ms
+Move Spikes has the final score 170 | Time: 261.391 ms
+Move Super Fang has the final score 170 | Time: 25.889 ms
+Move Nature's Madness has the final score 170 | Time: 28.349 ms
+Move Guard Split has the final score 166 | Time: 31.998 ms
+Move Power Split has the final score 166 | Time: 31.44 ms
+Move Recycle has the final score 166 | Time: 14.195 ms
+Move Nasty Plot has the final score 165 | Time: 38.194 ms
+Move Magnitude has the final score 164 | Time: 255.72 ms
+Move Double Iron Bash has the final score 164 | Time: 46.303 ms
+Move Defend Order has the final score 161 | Time: 37.842 ms
+Move Bonemerang has the final score 161 | Time: 99.548 ms
+Move Confuse Ray has the final score 159 | Time: 50.694 ms
+Move Copycat has the final score 158 | Time: 47.014 ms
+Move Earthquake has the final score 158 | Time: 50.58 ms
+Move Mirror Move has the final score 158 | Time: 65.508 ms
+Move Golden Splash has the final score 158 | Time: 33.041 ms
+Move Photon Geyser has the final score 158 | Time: 48.354 ms
+Move Sacred Fire has the final score 153 | Time: 54.613 ms
+Move Bone Rush has the final score 152 | Time: 78.888 ms
+Move Sticky Web has the final score 152 | Time: 69.137 ms
+Move Thousand Arrows has the final score 150 | Time: 53.491 ms
+Move Land's Wrath has the final score 150 | Time: 46.079 ms
+Move Fiery Dance has the final score 148 | Time: 92.506 ms
+Move Drill Run has the final score 148 | Time: 49.929 ms
+Move Power-Up Punch has the final score 148 | Time: 82.36 ms
+Move Charge Beam has the final score 148 | Time: 76.253 ms
+Move Dragon Dance has the final score 147 | Time: 52.533 ms
+Move High Horsepower has the final score 146 | Time: 54.169 ms
+Move Zen Headbutt has the final score 146 | Time: 58.611 ms
+Move Psychic Fangs has the final score 146 | Time: 39.273 ms
+Move No Retreat has the final score 143 | Time: 41.922 ms
+Move Crush Grip has the final score 143 | Time: 35.563 ms
+Move Light Screen has the final score 142 | Time: 36.225 ms
+Move Simple Beam has the final score 142 | Time: 41.021 ms
+Move Gastro Acid has the final score 142 | Time: 40.163 ms
+Move Worry Seed has the final score 142 | Time: 49.524 ms
+Move Virus Inject has the final score 142 | Time: 15.645 ms
+Move Psycho Cut has the final score 140 | Time: 48.834 ms
+Move Stomping Tantrum has the final score 138 | Time: 50.346 ms
+Move Frost Breath has the final score 138 | Time: 73.034 ms
+Move Heart Stamp has the final score 135 | Time: 47.614 ms
+Move Bolt Beak has the final score 135 | Time: 49.441 ms
+Move Strength Sap has the final score 135 | Time: 54.823 ms
+Move Fishious Rend has the final score 135 | Time: 38.694 ms
+Move Queso Blast has the final score 133 | Time: 38.726 ms
+Move Storm Throw has the final score 133 | Time: 48.857 ms
+Move Synchronoise has the final score 133 | Time: 58.018 ms
+Move Bone Club has the final score 132 | Time: 45.981 ms
+Move Nuzzle has the final score 130 | Time: 85.03 ms
+Move Triple Axel has the final score 130 | Time: 43.818 ms
+Move Sand Tomb has the final score 129 | Time: 110.314 ms
+Move Bulldoze has the final score 128 | Time: 45.716 ms
+Move Psycrush has the final score 128 | Time: 33.548 ms
+Move Eerie Spell has the final score 128 | Time: 43.954 ms
+Move Bolt Strike has the final score 128 | Time: 83.355 ms
+Move Chatter has the final score 127 | Time: 64.926 ms
+Move Present has the final score 127 | Time: 38.572 ms
+Move Meteor Mash has the final score 127 | Time: 56.829 ms
+Move Beat Up has the final score 125 | Time: 48.811 ms
+Move Stun Spore has the final score 125 | Time: 65.709 ms
+Move Thunder Wave has the final score 125 | Time: 55.312 ms
+Move Pyro Ball has the final score 125 | Time: 53.131 ms
+Move Glare has the final score 125 | Time: 48.621 ms
+Move Teeter Dance has the final score 124 | Time: 53.148 ms
+Move Thunder Cage has the final score 124 | Time: 49.174 ms
+Move Psystrike has the final score 124 | Time: 48.989 ms
+Move Swagger has the final score 124 | Time: 45.085 ms
+Move Aeroblast has the final score 123 | Time: 45.861 ms
+Move Crabhammer has the final score 123 | Time: 37.665 ms
+Move Flame Charge has the final score 123 | Time: 64.293 ms
+Move Endeavor has the final score 123 | Time: 33.762 ms
+Move V-create has the final score 123 | Time: 91.134 ms
+Move Acrobatics has the final score 123 | Time: 43.697 ms
+Move Sweet Kiss has the final score 123 | Time: 50.831 ms
+Move Clamp has the final score 122 | Time: 51.985 ms
+Move Blaze Kick has the final score 122 | Time: 71.463 ms
+Move Hard Drive Crash has the final score 121 | Time: 30.637 ms
+Move Rebalancing has the final score 120 | Time: 37.027 ms
+Move Psychic has the final score 120 | Time: 58.907 ms
+Move Icicle Crash has the final score 120 | Time: 49.867 ms
+Move Earth Power has the final score 120 | Time: 53.665 ms
+Move Dragon Darts has the final score 120 | Time: 44.779 ms
+Move Multi-Attack has the final score 119 | Time: 35.61 ms
+Move Plasma Fists has the final score 119 | Time: 43.273 ms
+Move Protect has the final score 119 | Time: 16.445 ms
+Move Behemoth Bash has the final score 119 | Time: 41.195 ms
+Move Behemoth Blade has the final score 119 | Time: 45.341 ms
+Move Detect has the final score 119 | Time: 22.983 ms
+Move Rock Climb has the final score 119 | Time: 79.377 ms
+Move Return has the final score 119 | Time: 36.108 ms
+Move Freezing Glare has the final score 119 | Time: 55.415 ms
+Move Frustration has the final score 119 | Time: 40.196 ms
+Move Glacial Lance has the final score 119 | Time: 59.482 ms
+Move Whirlpool has the final score 119 | Time: 42.505 ms
+Move Sunsteel Strike has the final score 119 | Time: 46.878 ms
+Move Core Enforcer has the final score 119 | Time: 74.191 ms
+Move Dragon Rush has the final score 119 | Time: 50.047 ms
+Move Strength has the final score 119 | Time: 41.772 ms
+Move Fusion Bolt has the final score 119 | Time: 38.971 ms
+Move Steam Eruption has the final score 119 | Time: 39.882 ms
+Move Fire Spin has the final score 119 | Time: 49.417 ms
+Move Extrasensory has the final score 118 | Time: 48.784 ms
+Move Iron Head has the final score 118 | Time: 38.827 ms
+Move Snap Trap has the final score 118 | Time: 47.095 ms
+Move Bind has the final score 118 | Time: 49.011 ms
+Move Wrap has the final score 118 | Time: 49.841 ms
+Move Shadow Force has the final score 117 | Time: 58.025 ms
+Move Jolt Kick has the final score 117 | Time: 64.583 ms
+Move Foul Play has the final score 117 | Time: 61.309 ms
+Move Hyperspace Hole has the final score 116 | Time: 40.574 ms
+Move Mana Drain has the final score 116 | Time: 36.993 ms
+Move Psyshock has the final score 116 | Time: 55.245 ms
+Move Body Slam has the final score 116 | Time: 75.822 ms
+Move Mud Sport has the final score 116 | Time: 1017.267 ms
+Move Infestation has the final score 116 | Time: 46.603 ms
+Move Wild Charge has the final score 116 | Time: 83.748 ms
+Move Gear Grind has the final score 116 | Time: 34.298 ms
+Move Icicle Spear has the final score 115 | Time: 37.045 ms
+Move Iron Tail has the final score 115 | Time: 53.511 ms
+Move Leech Seed has the final score 115 | Time: 25.713 ms
+Move Waterfall has the final score 115 | Time: 39.684 ms
+Move Frost Kick has the final score 115 | Time: 43.145 ms
+Move Rock Blast has the final score 115 | Time: 35.171 ms
+Move Dragon Hammer has the final score 115 | Time: 51.009 ms
+Move Aqua Tail has the final score 115 | Time: 41.672 ms
+Move Tail Slap has the final score 115 | Time: 42.88 ms
+Move Thousand Folds has the final score 115 | Time: 34.93 ms
+Move Oblivion Wing has the final score 114 | Time: 45.461 ms
+Move Psybeam has the final score 114 | Time: 75.661 ms
+Move Leech Life has the final score 113 | Time: 41.819 ms
+Move Hyper Fang has the final score 113 | Time: 46.636 ms
+Move Dragon Claw has the final score 113 | Time: 47.27 ms
+Move Drain Punch has the final score 113 | Time: 46.55 ms
+Move Shadow Bone has the final score 113 | Time: 49.44 ms
+Move Darkest Lariat has the final score 113 | Time: 57.292 ms
+Move Horn Leech has the final score 113 | Time: 42.658 ms
+Move Role Play has the final score 113 | Time: 63.172 ms
+Move Liquidation has the final score 113 | Time: 38.436 ms
+Move Zing Zap has the final score 113 | Time: 89.281 ms
+Move Parabolic Charge has the final score 113 | Time: 45.74 ms
+Move Seismic Toss has the final score 112 | Time: 38.489 ms
+Move Luster Purge has the final score 112 | Time: 54.675 ms
+Move Night Shade has the final score 112 | Time: 34.299 ms
+Move Mist Ball has the final score 112 | Time: 52.348 ms
+Move Think Fast has the final score 112 | Time: 49.972 ms
+Move Psywave has the final score 112 | Time: 85.606 ms
+Move Dual Chop has the final score 112 | Time: 43.898 ms
+Move Stone Edge has the final score 112 | Time: 43.925 ms
+Move Scorching Sands has the final score 112 | Time: 43.306 ms
+Move Mega Punch has the final score 111 | Time: 42.195 ms
+Move Boomburst has the final score 111 | Time: 48.229 ms
+Move Drill Peck has the final score 111 | Time: 51.887 ms
+Move Slam has the final score 111 | Time: 44.52 ms
+Move Poltergeist has the final score 111 | Time: 48.151 ms
+Move Fire Lash has the final score 111 | Time: 59.779 ms
+Move Throat Chop has the final score 111 | Time: 64.516 ms
+Move False Surrender has the final score 111 | Time: 89.711 ms
+Move Frigid Maw has the final score 111 | Time: 37.725 ms
+Move Crunch has the final score 111 | Time: 58.073 ms
+Move Extreme Speed has the final score 111 | Time: 54.695 ms
+Move Searing Shot has the final score 111 | Time: 61.044 ms
+Move Bounce has the final score 110 | Time: 52.138 ms
+Move Slash has the final score 110 | Time: 43.57 ms
+Move Night Slash has the final score 110 | Time: 57.01 ms
+Move Mud Bomb has the final score 110 | Time: 49.742 ms
+Move Shadow Claw has the final score 110 | Time: 49.294 ms
+Move Sucker Punch has the final score 109 | Time: 103.911 ms
+Move Phantom Force has the final score 109 | Time: 49.124 ms
+Move Giga Drain has the final score 109 | Time: 46.081 ms
+Move Lava Plume has the final score 109 | Time: 70.166 ms
+Move Wring Out has the final score 109 | Time: 38.752 ms
+Move Fake Tears has the final score 108 | Time: 28.806 ms
+Move Screech has the final score 108 | Time: 23.802 ms
+Move Mega Kick has the final score 108 | Time: 43.757 ms
+Move Mega Drain has the final score 108 | Time: 48.568 ms
+Move Breaking Swipe has the final score 108 | Time: 48.583 ms
+Move Draining Kiss has the final score 108 | Time: 42.666 ms
+Move Flare Blitz has the final score 108 | Time: 55.927 ms
+Move Tri Attack has the final score 107 | Time: 64.542 ms
+Move Nature Power has the final score 107 | Time: 75.751 ms
+Move Psycho Boost has the final score 107 | Time: 70.098 ms
+Move Fire Fang has the final score 107 | Time: 57.813 ms
+Move Magma Storm has the final score 107 | Time: 52.377 ms
+Move Absorb has the final score 107 | Time: 50.841 ms
+Move Outrage has the final score 106 | Time: 56.676 ms
+Move Fly has the final score 105 | Time: 50.076 ms
+Move Acupressure has the final score 105 | Time: 36.906 ms
+Move Volt Tackle has the final score 105 | Time: 50.571 ms
+Move Gunk Shot has the final score 104 | Time: 35.749 ms
+Move Head Charge has the final score 104 | Time: 34.034 ms
+Move Ow The Edge has the final score 104 | Time: 36.516 ms
+Move Head Smash has the final score 104 | Time: 38.322 ms
+Move Brave Bird has the final score 104 | Time: 45.703 ms
+Move Wonder Room has the final score 104 | Time: 24.547 ms
+Move Double-Edge has the final score 104 | Time: 36.39 ms
+Move Electric Terrain has the final score 104 | Time: 44.912 ms
+Move Mist has the final score 104 | Time: 19.123 ms
+Move Dragon Ascent has the final score 104 | Time: 75.046 ms
+Move Blue Flare has the final score 103 | Time: 59.82 ms
+Move Inferno has the final score 103 | Time: 52.954 ms
+Move Skill Swap has the final score 103 | Time: 67.88 ms
+Move Entertainment has the final score 103 | Time: 58.428 ms
+Move Lunge has the final score 103 | Time: 47.144 ms
+Move Trop Kick has the final score 102 | Time: 62.935 ms
+Move Thunder Fang has the final score 101 | Time: 79.789 ms
+Move Metal Sound has the final score 101 | Time: 23.003 ms
+Move Dive has the final score 101 | Time: 35.308 ms
+Move Dizzy Punch has the final score 101 | Time: 67.296 ms
+Move Rock Slide has the final score 101 | Time: 41.36 ms
+Move Fire Punch has the final score 100 | Time: 80.391 ms
+Move Beak Blast has the final score 100 | Time: 60.595 ms
+Move Teleport has the final score 100 | Time: 2334.679 ms
+Move Rage has the final score 100 | Time: 48.844 ms
+Move Geomancy has the final score 100 | Time: 35.904 ms
+Move Headbutt has the final score 100 | Time: 43.97 ms
+Move Egg Bomb has the final score 100 | Time: 80.991 ms
+Move Acid Spray has the final score 99 | Time: 42.306 ms
+Move Stomp has the final score 99 | Time: 43.285 ms
+Move Hail has the final score 99 | Time: 44.824 ms
+Move Spite has the final score 99 | Time: 21.241 ms
+Move Bite has the final score 99 | Time: 57.356 ms
+Move Steel Wing has the final score 98 | Time: 54.546 ms
+Move Ice Fang has the final score 98 | Time: 48.177 ms
+Move Flame Wheel has the final score 98 | Time: 70.476 ms
+Move Siren Song has the final score 97 | Time: 45.262 ms
+Move Relic Song has the final score 97 | Time: 50.599 ms
+Move Baton Pass has the final score 97 | Time: 2247.466 ms
+Move Flamethrower has the final score 96 | Time: 74.199 ms
+Move Forge Breath has the final score 96 | Time: 46.801 ms
+Move Metal Claw has the final score 96 | Time: 53.788 ms
+Move Knock Off has the final score 96 | Time: 64.228 ms
+Move Biting Cold has the final score 96 | Time: 25.219 ms
+Move Spark has the final score 95 | Time: 89.077 ms
+Move Scale Shot has the final score 95 | Time: 59.5 ms
+Move Thunder Punch has the final score 95 | Time: 89.718 ms
+Move Confusion has the final score 95 | Time: 71.869 ms
+Move Electrify has the final score 95 | Time: 26.697 ms
+Move Air Slash has the final score 95 | Time: 42.574 ms
+Move Crush Claw has the final score 94 | Time: 41.723 ms
+Move Lash Out has the final score 94 | Time: 58.408 ms
+Move Razor Shell has the final score 94 | Time: 40.857 ms
+Move Spike Cannon has the final score 94 | Time: 34.95 ms
+Move Titan's Wrath has the final score 94 | Time: 32.173 ms
+Move Double Hit has the final score 94 | Time: 39.957 ms
+Move Dual Wingbeat has the final score 94 | Time: 43.911 ms
+Move Fiery Wrath has the final score 94 | Time: 67.114 ms
+Move Thrash has the final score 94 | Time: 35.594 ms
+Move Ominous Wind has the final score 94 | Time: 56.081 ms
+Move Sandstorm has the final score 94 | Time: 44.327 ms
+Move Ancient Power has the final score 94 | Time: 44.083 ms
+Move Fire Blast has the final score 94 | Time: 51.231 ms
+Move Smelling Salts has the final score 93 | Time: 40.134 ms
+Move Barrage has the final score 93 | Time: 44.104 ms
+Move Mud Shot has the final score 93 | Time: 98.075 ms
+Move Shell Side Arm has the final score 93 | Time: 38.797 ms
+Move Dragon Rage has the final score 93 | Time: 27.8 ms
+Move Ice Punch has the final score 93 | Time: 58.408 ms
+Move Secret Power has the final score 93 | Time: 42.487 ms
+Move Strange Steam has the final score 93 | Time: 74.641 ms
+Move Retaliate has the final score 93 | Time: 39.205 ms
+Move Facade has the final score 93 | Time: 36.397 ms
+Move Expanding Force has the final score 93 | Time: 39.408 ms
+Move Chip Away has the final score 93 | Time: 35.186 ms
+Move Heat Wave has the final score 93 | Time: 54.688 ms
+Move Steamroller has the final score 93 | Time: 42.577 ms
+Move Fury Swipes has the final score 93 | Time: 40.988 ms
+Move Embargo has the final score 93 | Time: 21.153 ms
+Move Smart Strike has the final score 93 | Time: 36.365 ms
+Move Trim Tackle has the final score 93 | Time: 34.821 ms
+Move Stored Power has the final score 93 | Time: 41.443 ms
+Move Astonish has the final score 93 | Time: 56.578 ms
+Move Astral Barrage has the final score 93 | Time: 66.797 ms
+Move Dark Pulse has the final score 93 | Time: 56.364 ms
+Move Stalagbite has the final score 93 | Time: 45.589 ms
+Move Kinetic Rend has the final score 93 | Time: 40.262 ms
+Move Cut has the final score 92 | Time: 40.41 ms
+Move Spacial Rend has the final score 92 | Time: 48.678 ms
+Move Feint Attack has the final score 92 | Time: 54.203 ms
+Move Discharge has the final score 92 | Time: 87.252 ms
+Move Wing Attack has the final score 92 | Time: 43.328 ms
+Move Horn Attack has the final score 92 | Time: 42.532 ms
+Move Power Trip has the final score 92 | Time: 46.633 ms
+Move Take Down has the final score 92 | Time: 41.602 ms
+Move Origin Pulse has the final score 92 | Time: 35.55 ms
+Move Magnet Bomb has the final score 92 | Time: 39.74 ms
+Move High Jump Kick has the final score 92 | Time: 49.662 ms
+Move Shadow Punch has the final score 92 | Time: 55.075 ms
+Move Assurance has the final score 92 | Time: 55.317 ms
+Move Aerial Ace has the final score 92 | Time: 41.451 ms
+Move Brutal Swing has the final score 92 | Time: 52.18 ms
+Move Rock Tomb has the final score 92 | Time: 46.775 ms
+Move Double Slap has the final score 91 | Time: 43.737 ms
+Move Fusion Flare has the final score 91 | Time: 44.831 ms
+Move Lucky Chant has the final score 91 | Time: 32.589 ms
+Move Fury Attack has the final score 91 | Time: 41.728 ms
+Move Moongeist Beam has the final score 91 | Time: 50.19 ms
+Move Magic Room has the final score 91 | Time: 25.722 ms
+Move Future Sight has the final score 91 | Time: 43.788 ms
+Move Cross Poison has the final score 91 | Time: 42.552 ms
+Move Judgment has the final score 91 | Time: 100.199 ms
+Move Vise Grip has the final score 91 | Time: 48.061 ms
+Move Poison Jab has the final score 91 | Time: 44.957 ms
+Move Silver Wind has the final score 91 | Time: 45.489 ms
+Move Dynamax Cannon has the final score 91 | Time: 48.137 ms
+Move Corrosive Gas has the final score 91 | Time: 46.569 ms
+Move Thunderbolt has the final score 91 | Time: 78.421 ms
+Move Techno Blast has the final score 91 | Time: 34.027 ms
+Move Rapid Spin has the final score 90 | Time: 44.152 ms
+Move Rock Throw has the final score 90 | Time: 39.926 ms
+Move Surf has the final score 90 | Time: 32.52 ms
+Move Tar Shot has the final score 90 | Time: 24.572 ms
+Move Hyper Voice has the final score 90 | Time: 66.547 ms
+Move Muddy Water has the final score 90 | Time: 39.173 ms
+Move Toxiravage has the final score 90 | Time: 50.927 ms
+Move Tickle has the final score 90 | Time: 29.327 ms
+Move Court Change has the final score 90 | Time: 21.325 ms
+Move Rolling Kick has the final score 90 | Time: 59.901 ms
+Move Defog has the final score 90 | Time: 28.058 ms
+Move Attack Order has the final score 90 | Time: 41.07 ms
+Move Belch has the final score 90 | Time: 48.556 ms
+Move Payback has the final score 90 | Time: 43.719 ms
+Move Ember has the final score 90 | Time: 48.959 ms
+Move Sparkling Aria has the final score 90 | Time: 37.195 ms
+Move Smack Down has the final score 90 | Time: 40.415 ms
+Move Shadow Ball has the final score 89 | Time: 49.25 ms
+Move Leaf Blade has the final score 89 | Time: 54.926 ms
+Move Dragon Pulse has the final score 89 | Time: 45.754 ms
+Move Overdrive has the final score 89 | Time: 56.477 ms
+Move Power Gem has the final score 89 | Time: 44.346 ms
+Move Flash Cannon has the final score 89 | Time: 42.247 ms
+Move Scouring Winds has the final score 89 | Time: 45.069 ms
+Move Ice Beam has the final score 89 | Time: 55.488 ms
+Move Scald has the final score 89 | Time: 30.812 ms
+Move Snipe Shot has the final score 89 | Time: 35.289 ms
+Move Low Kick has the final score 89 | Time: 52.727 ms
+Move Lick has the final score 89 | Time: 75.727 ms
+Move Fire Pledge has the final score 89 | Time: 54.029 ms
+Move Night Daze has the final score 89 | Time: 57.606 ms
+Move Water Pledge has the final score 89 | Time: 32.117 ms
+Move Force Palm has the final score 89 | Time: 89.696 ms
+Move Skull Bash has the final score 89 | Time: 47.356 ms
+Move Erosion Wave has the final score 89 | Time: 47.628 ms
+Move Jump Kick has the final score 89 | Time: 52.085 ms
+Move Dragon Breath has the final score 89 | Time: 79.566 ms
+Move Flying Press has the final score 89 | Time: 44.79 ms
+Move Mystical Fire has the final score 88 | Time: 263.63 ms
+Move Burning Jealousy has the final score 88 | Time: 78.465 ms
+Move Flame Burst has the final score 88 | Time: 44.626 ms
+Move Sacred Sword has the final score 88 | Time: 46.109 ms
+Move Comet Punch has the final score 88 | Time: 40.492 ms
+Move Signal Beam has the final score 88 | Time: 64.537 ms
+Move Tackle has the final score 88 | Time: 43.541 ms
+Move Scratch has the final score 88 | Time: 40.757 ms
+Move Quick Attack has the final score 88 | Time: 47.875 ms
+Move Splinter Shot has the final score 88 | Time: 36.77 ms
+Move Pound has the final score 88 | Time: 53.233 ms
+Move Shadow Sneak has the final score 88 | Time: 54.285 ms
+Move Bullet Punch has the final score 88 | Time: 48.226 ms
+Move Pay Day has the final score 88 | Time: 41.888 ms
+Move Aqua Jet has the final score 88 | Time: 45.318 ms
+Move Hold Back has the final score 88 | Time: 39.619 ms
+Move Poison Tail has the final score 88 | Time: 41.576 ms
+Move False Swipe has the final score 88 | Time: 39.55 ms
+Move Sky Uppercut has the final score 88 | Time: 43.732 ms
+Move Seed Flare has the final score 88 | Time: 54.893 ms
+Move Ice Shard has the final score 88 | Time: 62.978 ms
+Move Sludge Wave has the final score 88 | Time: 40.078 ms
+Move Spectral Thief has the final score 88 | Time: 47.237 ms
+Move Pin Missile has the final score 88 | Time: 48.851 ms
+Move Petal Blizzard has the final score 88 | Time: 63.407 ms
+Move Heat Crash has the final score 88 | Time: 40.695 ms
+Move Bullet Seed has the final score 88 | Time: 44.271 ms
+Move Twister has the final score 88 | Time: 49.082 ms
+Move Thunderous Kick has the final score 88 | Time: 48.408 ms
+Move Pursuit has the final score 88 | Time: 46.823 ms
+Move Heavy Slam has the final score 88 | Time: 36.563 ms
+Move Play Rough has the final score 88 | Time: 57.576 ms
+Move Grav Apple has the final score 88 | Time: 52.867 ms
+Move Accelerock has the final score 88 | Time: 52.856 ms
+Move Drum Beating has the final score 87 | Time: 53.685 ms
+Move Brick Break has the final score 87 | Time: 39.89 ms
+Move Peck has the final score 87 | Time: 48.501 ms
+Move Seed Bomb has the final score 87 | Time: 47.725 ms
+Move Freeze-Dry has the final score 87 | Time: 53.563 ms
+Move Glaciate has the final score 87 | Time: 47.407 ms
+Move Sludge Bomb has the final score 87 | Time: 48.649 ms
+Move Power Whip has the final score 87 | Time: 47.975 ms
+Move Poison Fang has the final score 87 | Time: 39.729 ms
+Move Air Cutter has the final score 87 | Time: 42.542 ms
+Move Water Pulse has the final score 87 | Time: 37.103 ms
+Move Spirit Break has the final score 87 | Time: 47.002 ms
+Move Bubble Beam has the final score 87 | Time: 35.934 ms
+Move Mirror Shot has the final score 87 | Time: 39.062 ms
+Move Triple Kick has the final score 87 | Time: 53.479 ms
+Move Chilling Wail has the final score 87 | Time: 43.347 ms
+Move Mystic Lance has the final score 87 | Time: 36.899 ms
+Move X-Scissor has the final score 87 | Time: 39.973 ms
+Move Revelation Dance has the final score 87 | Time: 69.597 ms
+Move Brine has the final score 87 | Time: 32.517 ms
+Move Megahorn has the final score 87 | Time: 37.971 ms
+Move Aurora Beam has the final score 87 | Time: 52.181 ms
+Move Feint has the final score 86 | Time: 48.487 ms
+Move Snarl has the final score 86 | Time: 52.633 ms
+Move Low Sweep has the final score 86 | Time: 65.103 ms
+Move Hex has the final score 86 | Time: 43.822 ms
+Move Water Shuriken has the final score 86 | Time: 41.854 ms
+Move Body Press has the final score 86 | Time: 40.104 ms
+Move Water Spout has the final score 86 | Time: 36.843 ms
+Move Double Kick has the final score 86 | Time: 48.416 ms
+Move Swift has the final score 86 | Time: 44.4 ms
+Move Round has the final score 86 | Time: 40.65 ms
+Move Hidden Power has the final score 86 | Time: 37.173 ms
+Move Icy Wind has the final score 86 | Time: 56.642 ms
+Move Eruption has the final score 86 | Time: 70.514 ms
+Move Electro Ball has the final score 86 | Time: 44.929 ms
+Move Grassy Glide has the final score 86 | Time: 45.62 ms
+Move Dragon Energy has the final score 86 | Time: 38.516 ms
+Move Cross Chop has the final score 86 | Time: 49.99 ms
+Move Shock Wave has the final score 86 | Time: 46.112 ms
+Move Electroweb has the final score 86 | Time: 59.944 ms
+Move Octazooka has the final score 86 | Time: 40.438 ms
+Move Skitter Smack has the final score 86 | Time: 41.626 ms
+Move Wake-Up Slap has the final score 86 | Time: 50.891 ms
+Move Twineedle has the final score 85 | Time: 40.469 ms
+Move Thunder Shock has the final score 85 | Time: 93.188 ms
+Move Razor Leaf has the final score 85 | Time: 51.747 ms
+Move Energy Ball has the final score 85 | Time: 64.265 ms
+Move Scatterdust has the final score 85 | Time: 38.037 ms
+Move Rising Voltage has the final score 85 | Time: 47.534 ms
+Move Heart Swap has the final score 85 | Time: 74.372 ms
+Move Force Wave has the final score 85 | Time: 43.471 ms
+Move Arm Thrust has the final score 85 | Time: 54.983 ms
+Move Gyro Ball has the final score 85 | Time: 36.134 ms
+Move Terrain Pulse has the final score 85 | Time: 43.505 ms
+Move Crimson Surge has the final score 85 | Time: 30.548 ms
+Move Sludge has the final score 85 | Time: 38.783 ms
+Move Ice Hammer has the final score 85 | Time: 85.298 ms
+Move Karate Chop has the final score 85 | Time: 56.328 ms
+Move Mud-Slap has the final score 85 | Time: 279.743 ms
+Move Venoshock has the final score 85 | Time: 37.973 ms
+Move Moonblast has the final score 85 | Time: 45.089 ms
+Move Weather Ball has the final score 85 | Time: 47.722 ms
+Move Fell Stinger has the final score 85 | Time: 46.099 ms
+Move Bug Buzz has the final score 85 | Time: 42.472 ms
+Move Grass Knot has the final score 85 | Time: 45.061 ms
+Move Bubble has the final score 84 | Time: 38.139 ms
+Move Dazzling Gleam has the final score 84 | Time: 45.559 ms
+Move Tearful Look has the final score 84 | Time: 49.837 ms
+Move Tail Whip has the final score 84 | Time: 24.023 ms
+Move Pepper Spray has the final score 84 | Time: 34.422 ms
+Move Gust has the final score 84 | Time: 47.279 ms
+Move Apple Acid has the final score 84 | Time: 62.154 ms
+Move Mach Punch has the final score 84 | Time: 74.465 ms
+Move Secret Sword has the final score 84 | Time: 40.274 ms
+Move Leer has the final score 84 | Time: 27.879 ms
+Move Vine Whip has the final score 84 | Time: 49.164 ms
+Move Rock Smash has the final score 84 | Time: 57.06 ms
+Move Grass Pledge has the final score 84 | Time: 56.313 ms
+Move Pollen Puff has the final score 84 | Time: 32.7 ms
+Move Fury Cutter has the final score 84 | Time: 42.359 ms
+Move Water Gun has the final score 84 | Time: 37.124 ms
+Move Aura Sphere has the final score 84 | Time: 45.516 ms
+Move Branch Poke has the final score 84 | Time: 48.316 ms
+Move Trump Card has the final score 84 | Time: 46.734 ms
+Move Punishment has the final score 84 | Time: 45.753 ms
+Move Clear Smog has the final score 84 | Time: 39.004 ms
+Move Echoed Voice has the final score 84 | Time: 47.259 ms
+Move Noble Roar has the final score 84 | Time: 47.216 ms
+Move Magical Leaf has the final score 83 | Time: 45.821 ms
+Move Mind Reader has the final score 83 | Time: 18.536 ms
+Move Powder Snow has the final score 83 | Time: 61.578 ms
+Move Heal Block has the final score 83 | Time: 22.678 ms
+Move Leaf Tornado has the final score 83 | Time: 51.692 ms
+Move Lock-On has the final score 83 | Time: 18.863 ms
+Move Transform has the final score 83 | Time: 18.694 ms
+Move Fairy Lock has the final score 83 | Time: 20.802 ms
+Move Laser Focus has the final score 83 | Time: 16.429 ms
+Move Acid has the final score 83 | Time: 46.914 ms
+Move Dig has the final score 83 | Time: 48.16 ms
+Move Constrict has the final score 82 | Time: 41.178 ms
+Move Leafage has the final score 82 | Time: 50.987 ms
+Move Sky Drop has the final score 82 | Time: 44.724 ms
+Move Smog has the final score 82 | Time: 42.808 ms
+Move Poison Sting has the final score 82 | Time: 38.79 ms
+Move Struggle Bug has the final score 82 | Time: 41.766 ms
+Move Fairy Wind has the final score 82 | Time: 46.83 ms
+Move Vacuum Wave has the final score 82 | Time: 65.085 ms
+Move Disarming Voice has the final score 82 | Time: 52.049 ms
+Move Hydro Pump has the final score 81 | Time: 38.44 ms
+Move Geode Burst has the final score 80 | Time: 40.447 ms
+Move Conversion 2 has the final score 79 | Time: 21.795 ms
+Move Aqua Ring has the final score 79 | Time: 23.423 ms
+Move Vital Throw has the final score 78 | Time: 45.896 ms
+Move Incinerate has the final score 78 | Time: 45.55 ms
+Move Supersonic has the final score 77 | Time: 50.918 ms
+Move Flatter has the final score 77 | Time: 52.905 ms
+Move Psych Up has the final score 76 | Time: 21.412 ms
+Move Ingrain has the final score 76 | Time: 34.538 ms
+Move Focus Blast has the final score 75 | Time: 49.541 ms
+Move Baby-Doll Eyes has the final score 73 | Time: 48.589 ms
+Move Freeze Shock has the final score 73 | Time: 298.059 ms
+Move Sky Attack has the final score 72 | Time: 51.864 ms
+Move Meteor Beam has the final score 72 | Time: 48.9 ms
+Move Dynamic Punch has the final score 71 | Time: 70.195 ms
+Move Ice Ball has the final score 70 | Time: 47.822 ms
+Move Close Combat has the final score 70 | Time: 74.013 ms
+Move Rollout has the final score 70 | Time: 46.688 ms
+Move Withdraw has the final score 70 | Time: 38.014 ms
+Move Trick-or-Treat has the final score 69 | Time: 30.798 ms
+Move Thunder has the final score 68 | Time: 68.269 ms
+Move Wood Hammer has the final score 68 | Time: 71.915 ms
+Move Counter has the final score 68 | Time: 38.335 ms
+Move Superpower has the final score 68 | Time: 77.122 ms
+Move Haze has the final score 67 | Time: 19.694 ms
+Move Doom Desire has the final score 66 | Time: 40.227 ms
+Move Light of Ruin has the final score 65 | Time: 45.47 ms
+Move Petal Dance has the final score 65 | Time: 41.755 ms
+Move Hurricane has the final score 65 | Time: 66.725 ms
+Move Submission has the final score 64 | Time: 46.033 ms
+Move Mind Blown has the final score 64 | Time: 103.95 ms
+Move Flail has the final score 64 | Time: 38.478 ms
+Move Draco Meteor has the final score 64 | Time: 113.579 ms
+Move Blizzard has the final score 64 | Time: 63.073 ms
+Move Overheat has the final score 63 | Time: 83.718 ms
+Move Steel Beam has the final score 63 | Time: 43.457 ms
+Move Forest's Curse has the final score 63 | Time: 28.268 ms
+Move Excite has the final score 61 | Time: 36.136 ms
+Move Reversal has the final score 60 | Time: 58.062 ms
+Move Covet has the final score 60 | Time: 36.274 ms
+Move Thief has the final score 60 | Time: 53.002 ms
+Move Roar has the final score 60 | Time: 23.468 ms
+Move Whirlwind has the final score 60 | Time: 17.353 ms
+Move Uproar has the final score 59 | Time: 43.559 ms
+Move Flip Turn has the final score 58 | Time: 1982.421 ms
+Move Dragon Tail has the final score 58 | Time: 41.91 ms
+Move Leaf Storm has the final score 56 | Time: 83.196 ms
+Move Fleur Cannon has the final score 56 | Time: 66.185 ms
+Move Rain Dance has the final score 55 | Time: 39.156 ms
+Move Hammer Arm has the final score 55 | Time: 74.286 ms
+Move Volt Switch has the final score 54 | Time: 3134.386 ms
+Move Memento has the final score 54 | Time: 21.602 ms
+Move Toxic Thread has the final score 54 | Time: 24.244 ms
+Move Ice Burn has the final score 53 | Time: 96.728 ms
+Move Circle Throw has the final score 52 | Time: 57.895 ms
+Move Shell Trap has the final score 52 | Time: 85.109 ms
+Move Explosion has the final score 52 | Time: 42.276 ms
+Move U-turn has the final score 52 | Time: 2450.745 ms
+Move Feather Dance has the final score 52 | Time: 37.954 ms
+Move Self-Destruct has the final score 50 | Time: 37.705 ms
+Move Focus Punch has the final score 50 | Time: 52.429 ms
+Move Solar Blade has the final score 50 | Time: 48.775 ms
+Move Odor Sleuth has the final score 49 | Time: 16.322 ms
+Move Miracle Eye has the final score 49 | Time: 22.854 ms
+Move Spit Up has the final score 49 | Time: 43.844 ms
+Move Foresight has the final score 49 | Time: 17.749 ms
+Move Guard Swap has the final score 49 | Time: 24.638 ms
+Move Metal Burst has the final score 49 | Time: 31.784 ms
+Move Switcheroo has the final score 48 | Time: 22.099 ms
+Move Charm has the final score 48 | Time: 42.705 ms
+Move Charge has the final score 48 | Time: 41.293 ms
+Move Trick has the final score 48 | Time: 43.814 ms
+Move Zap Cannon has the final score 47 | Time: 85.376 ms
+Move Solar Beam has the final score 47 | Time: 61.743 ms
+Move Sonic Boom has the final score 46 | Time: 21.537 ms
+Move Rock Wrecker has the final score 45 | Time: 38.334 ms
+Move Giga Impact has the final score 45 | Time: 40.961 ms
+Move Coil has the final score 44 | Time: 35.449 ms
+Move Razor Wind has the final score 43 | Time: 42.058 ms
+Move Misty Explosion has the final score 43 | Time: 45.95 ms
+Move Hyper Beam has the final score 43 | Time: 43.54 ms
+Move Hydro Cannon has the final score 43 | Time: 41.213 ms
+Move Roar of Time has the final score 43 | Time: 40.378 ms
+Move Blast Burn has the final score 43 | Time: 54.776 ms
+Move Eternabeam has the final score 42 | Time: 43.708 ms
+Move Meteor Assault has the final score 42 | Time: 45.833 ms
+Move Frenzy Plant has the final score 41 | Time: 48.422 ms
+Move Clanging Scales has the final score 40 | Time: 74.691 ms
+Move Camouflage has the final score 39 | Time: 18.45 ms
+Move Autotomize has the final score 38 | Time: 36.681 ms
+Move Rock Polish has the final score 38 | Time: 34.132 ms
+Move Final Gambit has the final score 33 | Time: 45.616 ms
+Move Wide Guard has the final score 32 | Time: 14.087 ms
+Move Encore has the final score 31 | Time: 18.912 ms
+Move Calm Mind has the final score 25 | Time: 50.961 ms
+Move Safeguard has the final score 24 | Time: 19.873 ms
+Move King's Shield has the final score 23 | Time: 15.842 ms
+Move Obstruct has the final score 23 | Time: 23.292 ms
+Move Avalanche has the final score 21 | Time: 102.038 ms
+Move Quick Guard has the final score 19 | Time: 32.338 ms
+Move Magic Coat has the final score 19 | Time: 30.874 ms
+Move Snatch has the final score 19 | Time: 16.361 ms
+Move Acid Armor has the final score 18 | Time: 34.167 ms
+Move Bide has the final score 18 | Time: 37.49 ms
+Move Barrier has the final score 18 | Time: 56.841 ms
+Move Baneful Bunker has the final score 17 | Time: 17.281 ms
+Move Spiky Shield has the final score 17 | Time: 19.671 ms
+Move Swords Dance has the final score 16 | Time: 33.685 ms
+Move Cosmic Power has the final score 16 | Time: 53.128 ms
+Move Curse has the final score 15 | Time: 35.77 ms
+Move Revenge has the final score 15 | Time: 61.162 ms
+Move Belly Drum has the final score 14 | Time: 29.001 ms
+Move Ion Deluge has the final score 13 | Time: 22.627 ms
+Move Crafty Shield has the final score 13 | Time: 20.934 ms
+Move Substitute has the final score 12 | Time: 24.26 ms
+Move Soft-Boiled has the final score 10 | Time: 38.802 ms
+Move Slack Off has the final score 10 | Time: 32.582 ms
+Move Perish Song has the final score 10 | Time: 18.505 ms
+Move Recover has the final score 10 | Time: 37.286 ms
+Move Milk Drink has the final score 10 | Time: 35.689 ms
+Move Amnesia has the final score 10 | Time: 103.539 ms
+Move Morning Sun has the final score 10 | Time: 37.947 ms
+Move Power Trick has the final score 8 | Time: 37.787 ms
+Move Focus Energy has the final score 8 | Time: 25.1 ms
+Move Harden has the final score 7 | Time: 40.16 ms
+Move Defense Curl has the final score 7 | Time: 33.247 ms
+Move Work Up has the final score 6 | Time: 32.651 ms
+Move Meditate has the final score 6 | Time: 50.529 ms
+Move Growth has the final score 6 | Time: 32.668 ms
+Move Howl has the final score 6 | Time: 36.456 ms
+Move Sharpen has the final score 5 | Time: 33.506 ms
+Move Play Nice has the final score 4 | Time: 31.965 ms
+Move Growl has the final score 4 | Time: 29.642 ms
+Move Agility has the final score 3 | Time: 76.22 ms
+Move Mirror Coat has the final score 1 | Time: 121.513 ms
+Move Shell Smash has the final score 1 | Time: 35.333 ms
+Move Conversion has the final score 0 | Time: 12.311 ms
+Move Confide has the final score 0 | Time: 13.727 ms
+Move Captivate has the final score 0 | Time: 15.077 ms
+Move Follow Me has the final score 0 | Time: 11.146 ms
+Move Anchor Shot has the final score 0 | Time: 10.085 ms
+Move Block has the final score 0 | Time: 6.99 ms
+Move Bestow has the final score 0 | Time: 0.019 ms
+Move Heal Bell has the final score 0 | Time: 10.478 ms
+Move Attract has the final score 0 | Time: 0.019 ms
+Move Jaw Lock has the final score 0 | Time: 16.242 ms
+Move After You has the final score 0 | Time: 0.02 ms
+Move Helping Hand has the final score 0 | Time: 10.213 ms
+Move Clangorous Soul has the final score 0 | Time: 22.663 ms
+Move Aromatic Mist has the final score 0 | Time: 23.818 ms
+Move Natural Gift has the final score 0 | Time: 11.683 ms
+Move Horn Drill has the final score 0 | Time: 10.497 ms
+Move Guillotine has the final score 0 | Time: 11.636 ms
+Move Mean Look has the final score 0 | Time: 9.43 ms
+Move Fling has the final score 0 | Time: 15.349 ms
+Move Gear Up has the final score 0 | Time: 11.853 ms
+Move Magnetic Flux has the final score 0 | Time: 18.234 ms
+Move Trick Room has the final score 0 | Time: 33.297 ms
+Move Smokescreen has the final score 0 | Time: 20.901 ms
+Move Telekinesis has the final score 0 | Time: 0.025 ms
+Move Speed Swap has the final score 0 | Time: 19.434 ms
+Move Decorate has the final score 0 | Time: 19.494 ms
+Move Minimize has the final score 0 | Time: 15.431 ms
+Move Floral Healing has the final score 0 | Time: 17.266 ms
+Move Hyperspace Fury has the final score 0 | Time: 9.332 ms
+Move String Shot has the final score 0 | Time: 30.414 ms
+Move Spider Web has the final score 0 | Time: 9.879 ms
+Move Flower Shield has the final score 0 | Time: 21.457 ms
+Move Fake Out has the final score 0 | Time: 19.49 ms
+Move Snore has the final score 0 | Time: 14.436 ms
+Move Rage Powder has the final score 0 | Time: 14.898 ms
+Move Steel Roller has the final score 0 | Time: 17.656 ms
+Move Aura Wheel has the final score 0 | Time: 31.233 ms
+Move Rest has the final score 0 | Time: 47.968 ms
+Move Dark Void has the final score 0 | Time: 23.414 ms
+Move Psycho Shift has the final score 0 | Time: 16.905 ms
+Move Power Swap has the final score 0 | Time: 18.791 ms
+Move Venom Drench has the final score 0 | Time: 21.548 ms
+Move Last Resort has the final score 0 | Time: 14.505 ms
+Move Eerie Impulse has the final score 0 | Time: 21.87 ms
+Move Magic Powder has the final score 0 | Time: 19.587 ms
+Move Spotlight has the final score 0 | Time: 12.552 ms
+Move Lunar Dance has the final score 0 | Time: 12.848 ms
+Move Toxic has the final score 0 | Time: 16.237 ms
+Move Aurora Veil has the final score 0 | Time: 9.185 ms
+Move Sheer Cold has the final score 0 | Time: 11.002 ms
+Move Sleep Talk has the final score 0 | Time: 9.621 ms
+Move Purify has the final score 0 | Time: 15.047 ms
+Move Poison Powder has the final score 0 | Time: 16.167 ms
+Move Poison Gas has the final score 0 | Time: 18.057 ms
+Move Sand Attack has the final score 0 | Time: 67.494 ms
+Move Rototiller has the final score 0 | Time: 238.372 ms
+Move Stockpile has the final score 0 | Time: 23.222 ms
+Move Soak has the final score 0 | Time: 13.169 ms
+Move Water Sport has the final score 0 | Time: 10.158 ms
+Move Kinesis has the final score 0 | Time: 30.241 ms
+Move Fissure has the final score 0 | Time: 60.668 ms
+Move Instruct has the final score 0 | Time: 17.618 ms
+Move Bug Bite has the final score 0 | Time: 8.18 ms
+Move Thousand Waves has the final score 0 | Time: 11.263 ms
+Move Imprison has the final score 0 | Time: 23.247 ms
+Move Healing Wish has the final score 0 | Time: 22.44 ms
+Move Mat Block has the final score 0 | Time: 14.333 ms
+Move Octolock has the final score 0 | Time: 19.841 ms
+Move Heal Pulse has the final score 0 | Time: 21.057 ms
+Move Dream Eater has the final score 0 | Time: 13.466 ms
+Move Quash has the final score 0 | Time: 0.017 ms
+Move Ally Switch has the final score 0 | Time: 65.133 ms
+Move Double Team has the final score 0 | Time: 11.886 ms
+Move Sweet Tooth has the final score 0 | Time: 10.033 ms
+Move Sweet Scent has the final score 0 | Time: 0.019 ms
+Move Powder has the final score 0 | Time: 25.702 ms
+Move Burn Up has the final score 0 | Time: 24.942 ms
+Move Teatime has the final score 0 | Time: 9.817 ms
+Move Wish has the final score 0 | Time: 15.31 ms
+Move Cotton Spore has the final score 0 | Time: 23.542 ms
+Move Aromatherapy has the final score 0 | Time: 17.18 ms
+Move Needle Arm has the final score 0 | Time: 10.959 ms
+Move Topsy-Turvy has the final score 0 | Time: 19.203 ms
+Move Reflect Type has the final score 0 | Time: 10.499 ms
+Move Refresh has the final score 0 | Time: 12.893 ms
+Move Stuff Cheeks has the final score 0 | Time: 9.219 ms
+Move Nightmare has the final score 0 | Time: 16.311 ms
+Move Destiny Bond has the final score 0 | Time: 14.041 ms
+Move Scary Face has the final score 0 | Time: 19.847 ms
+Move First Impression has the final score 0 | Time: 18.073 ms
+Move Spirit Shackle has the final score 0 | Time: 12.055 ms
+Move Flash has the final score 0 | Time: 18.068 ms
+Move Pluck has the final score 0 | Time: 13.758 ms

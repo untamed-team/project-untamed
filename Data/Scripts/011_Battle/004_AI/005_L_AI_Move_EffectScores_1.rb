@@ -1098,12 +1098,9 @@ class Battle::AI
     #---------------------------------------------------------------------------
     when "RaiseUserAttack1", "RaiseUserAttack2", "RaiseUserAttack3", "RaiseTargetAttack1" # Howl
       miniscore=100    
+      oldscore=100
       if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
         miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
       end
       if (user.hp.to_f)/user.totalhp>0.75
         miniscore*=1.2
@@ -1243,16 +1240,17 @@ class Battle::AI
           end
         end
       end
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && score > oldscore
+        miniscore*=2
+      end
       score*=miniscore
     #---------------------------------------------------------------------------
     when "MaxUserAttackLoseHalfOfTotalHP" # Belly Drum
       miniscore=100    
+      oldmini=100
       if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
         miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
       end
       if (user.hp.to_f)/user.totalhp>0.75
         miniscore*=1.2
@@ -1358,6 +1356,10 @@ class Battle::AI
       if target.hasActiveAbility?(:UNAWARE,false,mold_broken)
         miniscore=1
       end
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && miniscore > oldmini
+        miniscore*=2
+      end
       score*=miniscore
       if move.baseDamage==0
         physmove=user.moves.any? { |j| j&.physicalMove?(j&.type) }
@@ -1366,12 +1368,9 @@ class Battle::AI
     #---------------------------------------------------------------------------
     when "RaiseUserDefense1", "RaiseUserDefense1CurlUpUser" # Harden
       miniscore=100    
+      oldmini=100
       if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
         miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
       end
       if (user.hp.to_f)/user.totalhp>0.75
         miniscore*=1.2
@@ -1493,6 +1492,10 @@ class Battle::AI
           miniscore=1
         end
       end
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && miniscore > oldmini
+        miniscore*=2
+      end
       score*=miniscore
       if move.function == "RaiseUserDefense1CurlUpUser"
         if !user.effects[PBEffects::DefenseCurl]
@@ -1506,12 +1509,9 @@ class Battle::AI
     #---------------------------------------------------------------------------
     when "RaiseUserDefense2", "RaiseUserDefense3" # Iron Defense, Cotton Guard
       miniscore=100    
+      oldmini=100
       if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
         miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
       end
       if (user.hp.to_f)/user.totalhp>0.75
         miniscore*=1.2
@@ -1634,16 +1634,17 @@ class Battle::AI
           miniscore=1
         end
       end
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && miniscore > oldmini
+        miniscore*=2
+      end
       score*=miniscore
     #---------------------------------------------------------------------------
     when "RaiseUserSpAtk1" # Charge Beam
       miniscore=100    
+      oldmini=100
       if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
         miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
       end
       if (user.hp.to_f)/user.totalhp>0.75
         miniscore*=1.2
@@ -1778,16 +1779,17 @@ class Battle::AI
           end
         end
       end
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && miniscore > oldmini
+        miniscore*=2
+      end
       score*=miniscore
     #---------------------------------------------------------------------------
     when "RaiseUserSpAtk2", "RaiseUserSpAtk3" # Nasty Plot
       miniscore=100    
+      oldmini=100
       if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
         miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
       end
       if (user.hp.to_f)/user.totalhp>0.75
         miniscore*=1.2
@@ -1894,16 +1896,17 @@ class Battle::AI
       if target.hasActiveAbility?(:UNAWARE,false,mold_broken)
         miniscore=1
       end
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && miniscore > oldmini
+        miniscore*=2
+      end
       score*=miniscore
     #---------------------------------------------------------------------------
     when "RaiseUserSpDef1", "RaiseUserSpDef1PowerUpElectricMove" # Charge
       miniscore=100    
+      oldmini=100
       if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
         miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
       end
       if (user.hp.to_f)/user.totalhp>0.75
         miniscore*=1.2
@@ -2031,16 +2034,17 @@ class Battle::AI
           miniscore=1
         end
       end
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && miniscore > oldmini
+        miniscore*=2
+      end
       score*=miniscore
     #---------------------------------------------------------------------------
     when "RaiseUserSpDef2", "RaiseUserSpDef3" # Amnesia
       miniscore=100    
+      oldmini=100
       if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
         miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
       end
       if (user.hp.to_f)/user.totalhp>0.75
         miniscore*=1.2
@@ -2160,19 +2164,20 @@ class Battle::AI
           miniscore=1
         end
       end
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && miniscore > oldmini
+        miniscore*=2
+      end
       score*=miniscore
     #---------------------------------------------------------------------------
     when "RaiseUserSpeed1", "TypeDependsOnUserMorpekoFormRaiseUserSpeed1" # Flame Charge, Aura Wheel
       miniscore=100    
+      oldmini=100
       if ospeed<(aspeed*(3.0/2.0)) && @battle.field.effects[PBEffects::TrickRoom] == 0
         miniscore*=1.2
       end
       if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
         miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
       end
       if (user.hp.to_f)/user.totalhp>0.75
         miniscore*=1.2
@@ -2311,245 +2316,253 @@ class Battle::AI
           miniscore=1
         end
       end
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && miniscore > oldmini
+        miniscore*=2
+      end
       score*=miniscore
       score=0 if move.function == "TypeDependsOnUserMorpekoFormRaiseUserSpeed1" && !(user.isSpecies?(:MORPEKO) || user.effects[PBEffects::TransformSpecies] == :MORPEKO)
     #---------------------------------------------------------------------------
     when "RaiseUserSpeed2", "RaiseUserSpeed2LowerUserWeight", "RaiseUserSpeed3" # Agility
-      miniscore=110    
-      if ospeed<(aspeed*2.0) && @battle.field.effects[PBEffects::TrickRoom] == 0
-        miniscore*=1.2
-      end
-      if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
-        miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
-      end
-      if (user.hp.to_f)/user.totalhp>0.75
-        miniscore*=1.2
-      end
-      if (user.hp.to_f)/user.totalhp<0.33
-        miniscore*=0.3
-      end
-      if (user.hp.to_f)/user.totalhp<0.75 && (user.hasActiveAbility?(:EMERGENCYEXIT) || user.hasActiveAbility?(:WIMPOUT) || user.hasActiveItem?(:EJECTBUTTON))
-        miniscore*=0.3
-      end
-      if target.effects[PBEffects::HyperBeam]>0
-        miniscore*=1.3
-      end
-      if target.effects[PBEffects::Yawn]>0
-        miniscore*=1.7
-      end
-      bestmove=bestMoveVsTarget(target,user,skill) # [maxdam,maxmove,maxprio,physorspec]
-      maxdam=bestmove[0]
-      if maxdam<(user.hp/4.0)
-        miniscore*=1.2
-      else
-        if move.baseDamage==0 
-          miniscore*=0.8
-          if maxdam>user.hp
-            miniscore*=0.1
-          end
-        end        
-      end
-      if user.turnCount<2
-        miniscore*=1.2
-      end
-      if target.pbHasAnyStatus?
-        miniscore*=1.2
-      end
-      if target.asleep?
-        miniscore*=1.3
-      end
-      if encoredIntoStatus(target)
-        miniscore*=1.5
-      end
-      if user.effects[PBEffects::Confusion]>0
-        miniscore*=0.2
-      end
-      if user.effects[PBEffects::LeechSeed]>=0 || user.effects[PBEffects::Attract]>=0
-        miniscore*=0.6
-      end
-      if pbHasPhazingMove?(target)
-        miniscore*=0.5
-      end
-      if user.hasActiveAbility?(:SIMPLE)
-        miniscore*=2
-      end
-      hasAlly = !target.allAllies.empty?
-      if hasAlly
-        miniscore*=0.7
-      end
-      if user.attack<user.spatk
-        if user.stages[:SPECIAL_ATTACK]<0      
-          ministat=user.stages[:SPECIAL_ATTACK]
-          minimini=5*ministat
-          minimini+=100
-          minimini/=100.0
-          miniscore*=minimini
+      if user.pbCanRaiseStatBySource?(:SPEED, move)
+        miniscore=110    
+        oldmini=110
+        if ospeed<(aspeed*2.0) && @battle.field.effects[PBEffects::TrickRoom] == 0
+          miniscore*=1.2
         end
-      else
-        if user.stages[:ATTACK]<0      
-          ministat=user.stages[:ATTACK]
-          minimini=5*ministat
-          minimini+=100
-          minimini/=100.0
-          miniscore*=minimini
+        if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
+          miniscore*=1.3
         end
-      end
-      ministat=0
-      ministat+=target.stages[:DEFENSE]
-      ministat+=target.stages[:SPECIAL_DEFENSE]
-      if ministat>0
-        minimini=(-5)*ministat
-        minimini+=100
-        minimini/=100.0
-        miniscore*=minimini
-      end
-      if userFasterThanTarget
-        miniscore*=0.3
-        targetlivecount=@battle.pbAbleNonActiveCount(user.idxOpposingSide)
-        if targetlivecount<=1
-          miniscore*=0.1
-        end      
-      end
-      roles = pbGetPokemonRole(user, target)
-      if roles.include?("Sweeper")
-        miniscore*=1.3
-      end
-      if @battle.field.effects[PBEffects::TrickRoom]!=0
-        miniscore*=0.1
-      else
-        miniscore*=0.1 if target.moves.any? { |j| j&.id == :TRICKROOM }
-      end
-      if user.paralyzed?
-        miniscore*=0.2
-      end    
-      if user.hp==user.totalhp && ((user.hasActiveItem?(:FOCUSSASH) || user.hasActiveAbility?(:STURDY)) && 
-         !user.takesHailDamage? && !user.takesSandstormDamage?)  
-        miniscore*=1.4
-      end
-      miniscore*=0.6 if target.moves.any? { |m| priorityAI(target,m,globalArray)>0 }  
-      if user.hasActiveAbility?([:MOXIE, :SOULHEART])
-        miniscore*=1.3
-      end    
-      if user.pbHasMoveFunction?("UseMoveTargetIsAboutToUse")
-        miniscore*=1.3
-      end
-      if move.baseDamage>0
-        miniscore-=100
-        if move.addlEffect.to_f != 100
-          miniscore*=(move.addlEffect.to_f/100.0)
-          miniscore*=2 if user.hasActiveAbility?(:SERENEGRACE) || user.pbOwnSide.effects[PBEffects::Rainbow]>0
+        if (user.hp.to_f)/user.totalhp>0.75
+          miniscore*=1.2
         end
-        miniscore = 1 if user.hasActiveAbility?(:SHEERFORCE)
-        miniscore+=100
-        miniscore/=100.0      
-        if user.pbCannotRaiseStatBySource?(:SPEED, move)
-          miniscore=1
-        end     
-        if user.hasActiveAbility?(:CONTRARY)
-          miniscore*=0.5
-        end      
-      else      
-        if target.hasActiveAbility?(:SPEEDBOOST)
+        if (user.hp.to_f)/user.totalhp<0.33
+          miniscore*=0.3
+        end
+        if (user.hp.to_f)/user.totalhp<0.75 && (user.hasActiveAbility?(:EMERGENCYEXIT) || user.hasActiveAbility?(:WIMPOUT) || user.hasActiveItem?(:EJECTBUTTON))
+          miniscore*=0.3
+        end
+        if target.effects[PBEffects::HyperBeam]>0
+          miniscore*=1.3
+        end
+        if target.effects[PBEffects::Yawn]>0
+          miniscore*=1.7
+        end
+        bestmove=bestMoveVsTarget(target,user,skill) # [maxdam,maxmove,maxprio,physorspec]
+        maxdam=bestmove[0]
+        if maxdam<(user.hp/4.0)
+          miniscore*=1.2
+        else
+          if move.baseDamage==0 
+            miniscore*=0.8
+            if maxdam>user.hp
+              miniscore*=0.1
+            end
+          end        
+        end
+        if user.turnCount<2
+          miniscore*=1.2
+        end
+        if target.pbHasAnyStatus?
+          miniscore*=1.2
+        end
+        if target.asleep?
+          miniscore*=1.3
+        end
+        if encoredIntoStatus(target)
+          miniscore*=1.5
+        end
+        if user.effects[PBEffects::Confusion]>0
+          miniscore*=0.2
+        end
+        if user.effects[PBEffects::LeechSeed]>=0 || user.effects[PBEffects::Attract]>=0
           miniscore*=0.6
         end
-        miniscore/=100.0
-        if user.pbCannotRaiseStatBySource?(:SPEED, move)
-          miniscore=0
+        if pbHasPhazingMove?(target)
+          miniscore*=0.5
         end
-        if move.function == "RaiseUserSpeed2LowerUserWeight" # Autotomize
-          miniscore*=1.5 if target.moves.any? { |j| [:LOWKICK, :GRASSKNOT].include?(j&.id) }
-          miniscore*=0.5 if target.moves.any? { |j| [:HEATCRASH, :HEAVYSLAM].include?(j&.id) }
-          miniscore*=0.8 if user.pbHasMove?(:HEATCRASH) || user.pbHasMove?(:HEAVYSLAM)
+        if user.hasActiveAbility?(:SIMPLE)
+          miniscore*=2
+        end
+        hasAlly = !target.allAllies.empty?
+        if hasAlly
+          miniscore*=0.7
+        end
+        if user.attack<user.spatk
+          if user.stages[:SPECIAL_ATTACK]<0      
+            ministat=user.stages[:SPECIAL_ATTACK]
+            minimini=5*ministat
+            minimini+=100
+            minimini/=100.0
+            miniscore*=minimini
+          end
+        else
+          if user.stages[:ATTACK]<0      
+            ministat=user.stages[:ATTACK]
+            minimini=5*ministat
+            minimini+=100
+            minimini/=100.0
+            miniscore*=minimini
+          end
+        end
+        ministat=0
+        ministat+=target.stages[:DEFENSE]
+        ministat+=target.stages[:SPECIAL_DEFENSE]
+        if ministat>0
+          minimini=(-5)*ministat
+          minimini+=100
+          minimini/=100.0
+          miniscore*=minimini
+        end
+        if userFasterThanTarget
+          miniscore*=0.3
+          targetlivecount=@battle.pbAbleNonActiveCount(user.idxOpposingSide)
+          if targetlivecount<=1
+            miniscore*=0.1
+          end      
+        end
+        roles = pbGetPokemonRole(user, target)
+        if roles.include?("Sweeper")
+          miniscore*=1.3
+        end
+        if @battle.field.effects[PBEffects::TrickRoom]!=0
+          miniscore*=0.1
+        else
+          miniscore*=0.1 if target.moves.any? { |j| j&.id == :TRICKROOM }
+        end
+        if user.paralyzed?
+          miniscore*=0.2
+        end    
+        if user.hp==user.totalhp && ((user.hasActiveItem?(:FOCUSSASH) || user.hasActiveAbility?(:STURDY)) && 
+          !user.takesHailDamage? && !user.takesSandstormDamage?)  
+          miniscore*=1.4
+        end
+        miniscore*=0.6 if target.moves.any? { |m| priorityAI(target,m,globalArray)>0 }  
+        if user.hasActiveAbility?([:MOXIE, :SOULHEART])
+          miniscore*=1.3
+        end    
+        if user.pbHasMoveFunction?("UseMoveTargetIsAboutToUse")
+          miniscore*=1.3
+        end
+        if move.baseDamage>0
+          miniscore-=100
+          if move.addlEffect.to_f != 100
+            miniscore*=(move.addlEffect.to_f/100.0)
+            miniscore*=2 if user.hasActiveAbility?(:SERENEGRACE) || user.pbOwnSide.effects[PBEffects::Rainbow]>0
+          end
+          miniscore = 1 if user.hasActiveAbility?(:SHEERFORCE)
+          miniscore+=100
+          miniscore/=100.0      
+          if user.pbCannotRaiseStatBySource?(:SPEED, move)
+            miniscore=1
+          end     
+          if user.hasActiveAbility?(:CONTRARY)
+            miniscore*=0.5
+          end      
+        else      
+          if target.hasActiveAbility?(:SPEEDBOOST)
+            miniscore*=0.6
+          end
+          miniscore/=100.0
+          if user.pbCannotRaiseStatBySource?(:SPEED, move)
+            miniscore=0
+          end
+          if move.function == "RaiseUserSpeed2LowerUserWeight" # Autotomize
+            miniscore*=1.5 if target.moves.any? { |j| [:LOWKICK, :GRASSKNOT].include?(j&.id) }
+            miniscore*=0.5 if target.moves.any? { |j| [:HEATCRASH, :HEAVYSLAM].include?(j&.id) }
+            miniscore*=0.8 if user.pbHasMove?(:HEATCRASH) || user.pbHasMove?(:HEAVYSLAM)
+          end
+          miniscore*=0 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
+          if user.hasActiveAbility?(:CONTRARY)
+            miniscore*=0
+          end
+        end
+        hasAlly = !target.allAllies.empty?
+        if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && miniscore > oldmini
+          miniscore*=2
+        end
+        score*=miniscore
+      end
+    #---------------------------------------------------------------------------
+    when "RaiseUserAccuracy1", "RaiseUserAccuracy2", "RaiseUserAccuracy3"
+      if user.pbCanRaiseStatBySource?(:ACCURACY, move)
+        miniscore=100
+        oldmini=100
+        miniscore+=10 if move.function == "RaiseUserAccuracy2"
+        miniscore+=20 if move.function == "RaiseUserAccuracy3"
+        miniscore*=1.1 if user.moves.any? { |m| m&.baseDamage <= 95 && m&.damagingMove? }
+        miniscore*=1.1 if user.moves.any? { |m| m&.accuracy <= 90 }
+        miniscore*=1.2 if user.moves.any? { |m| m&.accuracy <= 70 }
+        if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
+          miniscore*=1.3
+        end
+        if (user.hp.to_f)/user.totalhp>0.75
+          miniscore*=1.2
+        end
+        if (user.hp.to_f)/user.totalhp<0.33
+          miniscore*=0.3
+        end
+        if (user.hp.to_f)/user.totalhp<0.75 && (user.hasActiveAbility?(:EMERGENCYEXIT) || user.hasActiveAbility?(:WIMPOUT) || user.hasActiveItem?(:EJECTBUTTON))
+          miniscore*=0.3
+        end
+        if target.effects[PBEffects::HyperBeam]>0
+          miniscore*=1.3
+        end
+        if target.effects[PBEffects::Yawn]>0
+          miniscore*=1.7
+        end
+        bestmove=bestMoveVsTarget(target,user,skill) # [maxdam,maxmove,maxprio,physorspec]
+        maxdam=bestmove[0]
+        if maxdam<(user.hp/4.0)
+          miniscore*=1.2
+        else
+          if move.baseDamage==0 
+            miniscore*=0.8
+            if maxdam>user.hp
+              miniscore*=0.1
+            end
+          end        
+        end
+        if user.turnCount<2
+          miniscore*=1.2
+        end
+        if target.pbHasAnyStatus?
+          miniscore*=1.2
+        end
+        if target.asleep?
+          miniscore*=1.3
+        end
+        if encoredIntoStatus(target)
+          miniscore*=1.5
+        end
+        if user.effects[PBEffects::Confusion]>0
+          miniscore*=0.2
+        end
+        if user.effects[PBEffects::LeechSeed]>=0 || user.effects[PBEffects::Attract]>=0
+          miniscore*=0.6
+        end
+        if pbHasPhazingMove?(target)
+          miniscore*=0.5
+        end
+        if user.hasActiveAbility?(:SIMPLE)
+          miniscore*=2
+        end
+        miniscore*=0.7 if target.allAllies.any?
+        if target.stages[:EVASION]>0
+          ministat=target.stages[:EVASION]
+          minimini=5*ministat
+          minimini+=100
+          minimini/=100.0
+          miniscore*=minimini
+        end
+        hasAlly = !target.allAllies.empty?
+        if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && miniscore > oldmini
+          miniscore*=2
         end
         miniscore*=0 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
         if user.hasActiveAbility?(:CONTRARY)
           miniscore*=0
         end
-      end
-      score*=miniscore
-    #---------------------------------------------------------------------------
-    when "RaiseUserAccuracy1", "RaiseUserAccuracy2", "RaiseUserAccuracy3"
-      miniscore=100
-      miniscore+=10 if move.function == "RaiseUserAccuracy2"
-      miniscore+=20 if move.function == "RaiseUserAccuracy3"
-      miniscore*=1.1 if user.moves.any? { |m| m&.baseDamage <= 95 && m&.damagingMove? }
-      miniscore*=1.1 if user.moves.any? { |m| m&.accuracy <= 90 }
-      miniscore*=1.2 if user.moves.any? { |m| m&.accuracy <= 70 }
-      if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
-        miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
-      end
-      if (user.hp.to_f)/user.totalhp>0.75
-        miniscore*=1.2
-      end
-      if (user.hp.to_f)/user.totalhp<0.33
-        miniscore*=0.3
-      end
-      if (user.hp.to_f)/user.totalhp<0.75 && (user.hasActiveAbility?(:EMERGENCYEXIT) || user.hasActiveAbility?(:WIMPOUT) || user.hasActiveItem?(:EJECTBUTTON))
-        miniscore*=0.3
-      end
-      if target.effects[PBEffects::HyperBeam]>0
-        miniscore*=1.3
-      end
-      if target.effects[PBEffects::Yawn]>0
-        miniscore*=1.7
-      end
-      bestmove=bestMoveVsTarget(target,user,skill) # [maxdam,maxmove,maxprio,physorspec]
-      maxdam=bestmove[0]
-      if maxdam<(user.hp/4.0)
-        miniscore*=1.2
-      else
-        if move.baseDamage==0 
-          miniscore*=0.8
-          if maxdam>user.hp
-            miniscore*=0.1
-          end
-        end        
-      end
-      if user.turnCount<2
-        miniscore*=1.2
-      end
-      if target.pbHasAnyStatus?
-        miniscore*=1.2
-      end
-      if target.asleep?
-        miniscore*=1.3
-      end
-      if encoredIntoStatus(target)
-        miniscore*=1.5
-      end
-      if user.effects[PBEffects::Confusion]>0
-        miniscore*=0.2
-      end
-      if user.effects[PBEffects::LeechSeed]>=0 || user.effects[PBEffects::Attract]>=0
-        miniscore*=0.6
-      end
-      if pbHasPhazingMove?(target)
-        miniscore*=0.5
-      end
-      if user.hasActiveAbility?(:SIMPLE)
-        miniscore*=2
-      end
-      miniscore*=0.7 if target.allAllies.any?
-      if target.stages[:EVASION]>0
-        ministat=target.stages[:EVASION]
-        minimini=5*ministat
-        minimini+=100
-        minimini/=100.0
-        miniscore*=minimini
-      end
-      miniscore*=0 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
-      if user.hasActiveAbility?(:CONTRARY)
-        miniscore*=0
-      end
-      if user.pbCanRaiseStatBySource?(:ACCURACY, move)
         miniscore/=100.0
         score*=miniscore
       end
@@ -2561,12 +2574,9 @@ class Battle::AI
     when "RaiseUserCriticalHitRate2" # Focus Energy
       if user.effects[PBEffects::FocusEnergy] < 2
         miniscore=100    
+        oldmini=100
         if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
           miniscore*=1.3
-        end
-        hasAlly = !target.allAllies.empty?
-        if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-          miniscore*=2
         end
         if (user.hp.to_f)/user.totalhp>0.75
           miniscore*=1.2
@@ -2636,6 +2646,10 @@ class Battle::AI
           miniscore*=0.5
         end
         miniscore*=2 if user.moves.any? { |m| m&.highCriticalRate? }
+        hasAlly = !target.allAllies.empty?
+        if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && miniscore > oldmini
+          miniscore*=2
+        end
         miniscore/=100.0
         score*=miniscore
       else
@@ -2643,14 +2657,11 @@ class Battle::AI
       end
     #---------------------------------------------------------------------------
     when "RaiseUserAtkDef1" # Bulk Up
+      oldscore = score
       if user.pbCanRaiseStatBySource?(:ATTACK, move)
         miniscore=100    
         if (user.hasActiveAbility?(:DISGUISE) && [0, 2].include?(user.form)) || user.effects[PBEffects::Substitute]>0
           miniscore*=1.3
-        end
-        hasAlly = !target.allAllies.empty?
-        if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-          miniscore*=2
         end
         if (user.hp.to_f)/user.totalhp>0.75
           miniscore*=1.2
@@ -2834,16 +2845,18 @@ class Battle::AI
         end
         score*=miniscore
       end
+      
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && score > oldscore
+        score*=2
+      end
     #---------------------------------------------------------------------------
     when "RaiseUserAtkDefAcc1" # Coil
+      oldscore = score
       if user.pbCanRaiseStatBySource?(:ATTACK, move)
         miniscore=100    
         if (user.hasActiveAbility?(:DISGUISE) && [0, 2].include?(user.form)) || user.effects[PBEffects::Substitute]>0
           miniscore*=1.3
-        end
-        hasAlly = !target.allAllies.empty?
-        if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-          miniscore*=2
         end
         if (user.hp.to_f)/user.totalhp>0.75
           miniscore*=1.2
@@ -3034,12 +3047,18 @@ class Battle::AI
         end
         score*=miniscore
       end
+      
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && score > oldscore
+        score*=2
+      end
       score = 0 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
       score = 0 if user.pbCannotRaiseStatBySource?(:ACCURACY, move) && 
                    user.pbCannotRaiseStatBySource?(:ATTACK, move) && 
                    user.pbCannotRaiseStatBySource?(:DEFENSE, move)
     #---------------------------------------------------------------------------
     when "RaiseUserAtkSpAtk1", "RaiseUserAtkSpAtk1Or2InSun" # Work Up, Growth
+      oldscore = score
       physmove=user.moves.any? { |m| m&.physicalMove?(m&.type) }
       specmove=user.moves.any? { |m| m&.specialMove?(m&.type) }
       if (physmove && user.pbCanRaiseStatBySource?(:ATTACK, move)) ||
@@ -3047,10 +3066,6 @@ class Battle::AI
         miniscore=100    
         if (user.hasActiveAbility?(:DISGUISE) && [0, 2].include?(user.form)) || user.effects[PBEffects::Substitute]>0
           miniscore*=1.3
-        end
-        hasAlly = !target.allAllies.empty?
-        if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-          miniscore*=2
         end
         if (user.hp.to_f)/user.totalhp>0.75
           miniscore*=1.2
@@ -3166,15 +3181,17 @@ class Battle::AI
         miniscore/=100.0
         score*=miniscore
       end
+      
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && score > oldscore
+        score*=2
+      end
     #---------------------------------------------------------------------------
     when "LowerUserDefSpDef1RaiseUserAtkSpAtkSpd2" # shell smash
       miniscore=100
+      oldmini=100
       if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
         miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
       end
       if (user.hp.to_f)/user.totalhp>0.75
         miniscore*=1.3
@@ -3278,6 +3295,10 @@ class Battle::AI
       if user.hasActiveAbility?([:MOXIE, :SOULHEART])
         miniscore*=1.3
       end  
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && miniscore > oldmini
+        miniscore*=2
+      end
       if user.pbCanRaiseStatBySource?(:SPEED, move)      
         miniscore/=100.0
         score*=miniscore
@@ -3292,6 +3313,7 @@ class Battle::AI
       end
     #---------------------------------------------------------------------------
     when "RaiseUserAtkSpd1", "RaiseUserAtk1Spd2" # Dragon Dance, Shift Gear
+      oldscore = score
       if user.pbCanRaiseStatBySource?(:ATTACK, move)
         miniscore=100    
         if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
@@ -3451,21 +3473,18 @@ class Battle::AI
         score*=miniscore
       end
       hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && score > oldscore
         score*=2
       end
       score=0 if user.pbCannotRaiseStatBySource?(:SPEED, move) && 
                 user.pbCannotRaiseStatBySource?(:ATTACK, move)
     #---------------------------------------------------------------------------
     when "RaiseUserAtkAcc1" # Hone Claws
+      oldscore = score
       if user.pbCanRaiseStatBySource?(:ATTACK, move)
         miniscore=100    
         if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
           miniscore*=1.3
-        end
-        hasAlly = !target.allAllies.empty?
-        if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-          miniscore*=2
         end
         if (user.hp.to_f)/user.totalhp>0.75
           miniscore*=1.2
@@ -3603,18 +3622,20 @@ class Battle::AI
         miniscore/=100.0
         score*=miniscore
       end
+      
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && score > oldscore
+        score*=2
+      end
       score = 0 if user.pbCannotRaiseStatBySource?(:ACCURACY, move) && 
                   user.pbCannotRaiseStatBySource?(:ATTACK, move)
     #---------------------------------------------------------------------------
     when "RaiseUserDefSpDef1" # Cosmic Power
+      oldscore = score
       if user.pbCanRaiseStatBySource?(:DEFENSE, move)
         miniscore=100    
         if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
           miniscore*=1.3
-        end
-        hasAlly = !target.allAllies.empty?
-        if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-          miniscore*=2
         end
         if (user.hp.to_f)/user.totalhp>0.75
           miniscore*=1.2
@@ -3726,10 +3747,16 @@ class Battle::AI
         miniscore/=100.0
         score*=miniscore
       end
+      
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && score > oldscore
+        score*=2
+      end
       score=0 if user.pbCannotRaiseStatBySource?(:DEFENSE, move) && 
                  user.pbCannotRaiseStatBySource?(:SPECIAL_DEFENSE, move)
     #---------------------------------------------------------------------------
     when "RaiseUserSpAtkSpDef1" # calm mind
+      oldscore = score
       specmove=user.moves.any? { |m| m&.specialMove?(m&.type) }
       if specmove && user.pbCanRaiseStatBySource?(:SPECIAL_ATTACK, move)
         miniscore=100    
@@ -3876,11 +3903,12 @@ class Battle::AI
       end
 
       hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && score > oldscore
         score*=2
       end
     #---------------------------------------------------------------------------
     when "RaiseUserSpAtkSpDefSpd1" # Quiver Dance
+      oldscore = score
       #spatk
       specmove=user.moves.any? { |m| m&.specialMove?(m&.type) }
       if specmove && user.pbCanRaiseStatBySource?(:SPECIAL_ATTACK, move)
@@ -4062,7 +4090,7 @@ class Battle::AI
         score*=miniscore
       end
       hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && score > oldscore
         score*=3
       end
     #---------------------------------------------------------------------------
@@ -6116,11 +6144,9 @@ class Battle::AI
           hasAlly = !b.allAllies.empty?
           count += 1
           miniscore=100
+          oldmini=100
           if b.effects[PBEffects::Substitute]>0
             miniscore*=1.3
-          end
-          if !hasAlly && move.statusMove? && @battle.choices[barget.index][0] == :SwitchOut
-            miniscore*=2
           end
           if (b.hp.to_f)/b.totalhp>0.75
             miniscore*=1.1
@@ -6163,6 +6189,9 @@ class Battle::AI
           end
           if maxdam<0.12*b.hp
             miniscore*=0.2
+          end
+          if !hasAlly && move.statusMove? && @battle.choices[barget.index][0] == :SwitchOut && miniscore > oldmini
+            miniscore*=2
           end
           score*=miniscore
           miniscore=100
