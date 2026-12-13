@@ -2,7 +2,7 @@
 # Attacking stat is SpDef instead of SpAtk. (Psycrush)
 #===============================================================================
 class Battle::Move::UseUserBaseSpecialDefenseInsteadOfUserBaseSpecialAttack < Battle::Move
-  def pbGetAttackStats(user, target)
+  def pbGetAttackStats(user, target, move = nil)
     return user.spdef, user.stages[:SPECIAL_DEFENSE] + 6
   end
 end
@@ -22,7 +22,7 @@ class Battle::Move::TitanWrath < Battle::Move
   def physicalMove?(thisType = nil); return (@calcCategory == 0); end
   def specialMove?(thisType = nil);  return (@calcCategory == 1); end
   
-  def pbGetAttackStats(user, target)
+  def pbGetAttackStats(user, target, move = nil)
     userStats = user.plainStats
     highestStatValue = 0
     higheststat = :SPECIAL_ATTACK

@@ -1634,12 +1634,9 @@ class Battle::AI
         end
       end
       miniscore=100
+      oldmini=100
       if user.effects[PBEffects::Substitute]>0 || (user.hasActiveAbility?(:DISGUISE) && user.form == 0)
         miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && user.hasActiveItem?(:POWERHERB)
-        miniscore*=2
       end
       if (user.hp.to_f)/user.totalhp>0.75
         miniscore*=1.2
@@ -1743,6 +1740,10 @@ class Battle::AI
            priorityAI(target,@battle.choices[target.index][2],globalArray)<1 && user.hasActiveItem?(:POWERHERB)
           miniscore*=1.3
         end
+      end
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && user.hasActiveItem?(:POWERHERB) && miniscore > oldmini
+        miniscore*=2
       end
       miniscore/=100.0
       if user.pbCanRaiseStatBySource?(:SPECIAL_DEFENSE, move)
@@ -4340,12 +4341,9 @@ class Battle::AI
 
         # defense boost
         miniscore=100
+        oldmini=100
         if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
           miniscore*=1.3
-        end
-        hasAlly = !target.allAllies.empty?
-        if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-          miniscore*=2
         end
         if (user.hp.to_f)/user.totalhp>0.75
           miniscore*=1.2
@@ -4433,6 +4431,10 @@ class Battle::AI
         if user.hasActiveAbility?(:CONTRARY)
           miniscore*=0
         end      
+        hasAlly = !target.allAllies.empty?
+        if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && oldmini > miniscore
+          miniscore*=2
+        end
         miniscore/=100.0
         if target.hasActiveAbility?(:UNAWARE,false,mold_broken)
           miniscore=1
