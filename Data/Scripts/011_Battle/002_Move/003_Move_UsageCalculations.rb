@@ -225,9 +225,9 @@ class Battle::Move
   def pbBaseDamageMultiplier(damageMult, user, target); return damageMult; end
   def pbModifyDamage(damageMult, user, target);         return damageMult; end
 
-  def pbGetAttackStats(user, target)
-    if (user.hasActiveAbility?(:CRYSTALJAW) && @battle.choices[user.index][2].bitingMove?) || #by low
-       specialMove?
+  def pbGetAttackStats(user, target, move = nil)
+    move = @battle.choices[user.index][2] if move.nil?
+    if (user.hasActiveAbility?(:CRYSTALJAW) && move.bitingMove?) || specialMove? #by low
       return user.spatk, user.stages[:SPECIAL_ATTACK]
     end
     return user.attack, user.stages[:ATTACK]
@@ -548,6 +548,7 @@ class Battle::Move
   #=============================================================================
   # Additional effect chance
   #=============================================================================
+  # Edited for use on Kiriya #by low
   def pbAdditionalEffectChance(user, target, effectChance = 0)
     return 0 if target.hasActiveAbility?(:SHIELDDUST) && !@battle.moldBreaker
     return 0 if @battle.futureSight #by low
@@ -557,7 +558,7 @@ class Battle::Move
       ret *= 2
     end
     ret = 100 if $DEBUG && Input.press?(Input::CTRL)
-    return ret
+    return [ret, 100].min
   end
 
   # NOTE: Flinching caused by a move's effect is applied in that move's code,
@@ -573,6 +574,6 @@ class Battle::Move
       ret = 10
     end
     ret *= 2 if user.pbOwnSide.effects[PBEffects::Rainbow] > 0
-    return ret
+    return [ret, 100].min
   end
 end

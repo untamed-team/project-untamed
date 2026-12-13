@@ -1252,7 +1252,7 @@ end
 # Defence modifiers. (Body Press)
 #===============================================================================
 class Battle::Move::UseUserBaseDefenseInsteadOfUserBaseAttack < Battle::Move
-  def pbGetAttackStats(user, target)
+  def pbGetAttackStats(user, target, move = nil)
     return user.defense, user.stages[:DEFENSE] + 6
   end
 end
@@ -1262,7 +1262,7 @@ end
 # (Foul Play)
 #===============================================================================
 class Battle::Move::UseTargetAttackInsteadOfUserAttack < Battle::Move
-  def pbGetAttackStats(user, target)
+  def pbGetAttackStats(user, target, move = nil)
     if specialMove?
       return target.spatk, target.stages[:SPECIAL_ATTACK] + 6
     end

@@ -229,6 +229,8 @@ class Battle
     evsum=pkmn.ev[:HP]+pkmn.ev[:ATTACK]+pkmn.ev[:DEFENSE]+pkmn.ev[:SPECIAL_DEFENSE]+pkmn.ev[:SPEED] 	
     evsum+=pkmn.ev[:SPECIAL_ATTACK] if Settings::PURIST_MODE
 
+    active_fainted = (pkmn.hp <= 0)
+
     if $bag.has?(:EVSALLOCATIONTOOL) # this edit is stupid #by low
       if pkmn.level > current_level
         # DemICE edit
@@ -294,6 +296,8 @@ class Battle
         end
       end
     end
+
+    pkmn.hp = 0 if active_fainted
   end
 
   def pbGainEVsOne(idxParty, defeatedBattler)

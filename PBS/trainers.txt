@@ -3857,20 +3857,32 @@ Pokemon = TITANOTROP,50
     AAM = True
     MEM = True
 #-------------------------------
-[WILD_PKMN,crust,0]
+[WILD_PKMN,Crustang,0]
 LoseText = sex
-Pokemon = CRUSTANG,50
+Pokemon = CRUSTANG,25
     IV = 10,10,10,10,10,10
 	BOSS = 1
+	Moves = IRONDEFENSE,SANDSTORM,WORKUP,METALCLAW
+	Ability = HYPERCUTTER
+	Gender = 0
+	Shiny = false
 #-------------------------------
-[WILD_PKMN,crust,100]
+[WILD_PKMN,Crustang,100]
 LoseText = sex
-Pokemon = CRUSTANG,50
+Pokemon = CRUSTANG,25
     IV = 10,10,10,10,10,10
 	BOSS = 2
+	Moves = IRONDEFENSE,SANDSTORM,WORKUP,METALCLAW
+	Ability = HYPERCUTTER
+	Gender = 0
+	Shiny = false
 #-------------------------------
-[WILD_PKMN,crust,200]
+[WILD_PKMN,Crustang,200]
 LoseText = sex
-Pokemon = CRUSTANG,50
+Pokemon = CRUSTANG,25
     IV = 10,10,10,10,10,10
 	BOSS = 1
+	Moves = IRONDEFENSE,SANDSTORM,WORKUP,METALCLAW
+	Ability = HYPERCUTTER
+	Gender = 0
+	Shiny = false

@@ -374,35 +374,25 @@ class Battle::AI
       end
     #---------------------------------------------------------------------------
     when "ParalyzeBurnOrFreezeTarget" # tri attack
-      if !target.pbHasAnyStatus?
-        miniscore=140
-        ministat=0
-        ministat+=target.stages[:ATTACK]
-        ministat+=target.stages[:DEFENSE]
-        ministat+=target.stages[:SPECIAL_ATTACK]
-        ministat+=target.stages[:SPECIAL_DEFENSE]
-        ministat+=target.stages[:SPEED]
-        ministat+=target.stages[:ACCURACY]
-        ministat+=target.stages[:EVASION]
-        if ministat>0
-          minimini=5*ministat
-          minimini+=100
-          minimini/=100.0
-          miniscore*=minimini
-        end
-        if target.hasActiveAbility?(:QUICKFEET) || target.hasActiveAbility?(:GUTS)
-          miniscore*=0.3
-        end  
-        miniscore-=100
-        if move.addlEffect.to_f != 100
-          miniscore*=(move.addlEffect.to_f/100.0)
-          miniscore*=2 if user.hasActiveAbility?(:SERENEGRACE) || user.pbOwnSide.effects[PBEffects::Rainbow]>0
-        end
-        miniscore = 1 if user.hasActiveAbility?(:SHEERFORCE)
-        miniscore+=100
-        miniscore/=100.0     
-        score*=miniscore
+      miniscore = 0
+      chance = move.pbAdditionalEffectChance(user, target)
+      
+      if user.pbCanParalyze?(target, false)
+        minimini = pbTargetBenefitsFromStatus?(user, target, :PARALYSIS, 100, move, globalArray, skill)
+        miniscore += ((minimini / 100.0) * (chance / 3.0 / 100.0))
       end
+      if user.pbCanBurn?(target, false)
+        minimini = pbTargetBenefitsFromStatus?(user, target, :BURN, 100, move, globalArray, skill)
+        miniscore += ((minimini / 100.0) * (chance / 3.0 / 100.0))
+      end
+      if user.pbCanFreeze?(target, false)
+        minimini = pbTargetBenefitsFromStatus?(user, target, :FREEZE, 100, move, globalArray, skill)
+        miniscore += ((minimini / 100.0) * (chance / 3.0 / 100.0))
+      end
+
+      miniscore = 0 if user.hasActiveAbility?(:SHEERFORCE)
+      miniscore = 0 if target.effects[PBEffects::Substitute] > 0
+      score *= (1.0 + miniscore)
     #---------------------------------------------------------------------------
     when "GiveUserStatusToTarget" # Psycho Shift
       if user.pbHasAnyStatus?

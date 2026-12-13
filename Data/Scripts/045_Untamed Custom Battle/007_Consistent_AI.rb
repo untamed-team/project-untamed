@@ -549,14 +549,12 @@ class Battle::AI
           partnerMove = partnerAction[2]
           if partnerMove
             # move conflicts (very rarely do i expect this to actually matter)
+            overlap = [:STEALTHROCK, :SPIKES, :TOXICSPIKES, :STICKYWEB,
+                       :REFLECT, :LIGHTSCREEN, :AURORAVEIL,
+                       :SUNNYDAY, :RAINDANCE, :SANDSTORM, :HAIL, 
+                       :GRASSYTERRAIN, :ELECTRICTERRAIN, :MISTYTERRAIN, :PSYCHICTERRAIN]
             if partnerMove.id == move.id && move.statusMove?
-              overlap = [:STEALTHROCK, :SPIKES, :TOXICSPIKES, :STICKYWEB,
-                         :REFLECT, :LIGHTSCREEN, :AURORAVEIL,
-                         :SUNNYDAY, :RAINDANCE, :SANDSTORM, :HAIL, 
-                         :GRASSYTERRAIN, :ELECTRICTERRAIN, :MISTYTERRAIN, :PSYCHICTERRAIN]
-              if overlap.include?(move.id)
-                score *= 0.2
-              end
+              score *= 0.2 if overlap.include?(move.id)
             end
             if (partnerMove.id == :REFLECT && move.id == :LIGHTSCREEN) ||
                (partnerMove.id == :LIGHTSCREEN && move.id == :REFLECT)
@@ -710,6 +708,14 @@ class Battle::AI
     # Account for the accuracy of the move
     accuracy = pbRoughAccuracy(move, user, target, skill)
     accuracy = 100 if accuracy > 100
+    if accuracy <= 70 && user.hasActiveItem?(:BLUNDERPOLICY) && user.pbCanRaiseStatBySource?(:SPEED, user.item) && 
+       !["OHKO", "OHKOIce", "OHKOHitsUndergroundTarget"].include?(move.function) && @battle.field.effects[PBEffects::TrickRoom] == 0
+      accuracy += 20
+      aspeed = pbRoughStat(user,:SPEED,skill)
+      ospeed = pbRoughStat(target,:SPEED,skill)
+      userFasterThanTarget = ((aspeed>=ospeed) ^ (@battle.field.effects[PBEffects::TrickRoom]>0))
+      score *= 1.2 if !userFasterThanTarget
+    end
     score -= (100 - accuracy) * (4 / 3.0) if accuracy < 100
     # A score of 0 here means it should not be used 
     # ...unless it is a good move to target allies, which are stored on the negatives
@@ -908,7 +914,7 @@ class Battle::AI
 
     # try to trigger fervor
     if user.hasActiveAbility?(:FERVOR) && (move.pbContactMove?(user) && !move.multiHitMove?) &&
-       !battle.wasUserAbilityActivated?(user)
+       !@battle.wasUserAbilityActivated?(user)
       realDamage *= 1.1 if @battle.field.effects[PBEffects::TrickRoom] == 0
       aspeed = pbRoughStat(user,:SPEED,skill)
       ospeed = pbRoughStat(target,:SPEED,skill)
@@ -1061,14 +1067,21 @@ class Battle::AI
         end
       end
       if targetWillMove?(target)
-        if !target.effects[PBEffects::DestinyBondPrevious] && target.hp == target.totalhp && 
-           move.pbContactMove?(user) && user.affectedByContactEffect?
-          aspeed = pbRoughStat(user,:SPEED,skill)
-          ospeed = pbRoughStat(target,:SPEED,skill)
-          fasterDBond = ((aspeed<ospeed) ^ (@battle.field.effects[PBEffects::TrickRoom]>0)) || priorityAI(target, @battle.choices[target.index][2])>0
-          if (@battle.choices[target.index][2].function == "AttackerFaintsIfUserFaints" && fasterDBond) || target.effects[PBEffects::DestinyBond]
-            echoln "aborting calculations due to destiny bond, #{move.name} score = 5" if $AIGENERALLOG
-            return 5
+        targetMove = @battle.choices[target.index][2]
+        aspeed = pbRoughStat(user,:SPEED,skill)
+        ospeed = pbRoughStat(target,:SPEED,skill)
+        thatprio = priorityAI(target, targetMove)
+        thisprio = priorityAI(user, move)
+        fasterDBond = ((thatprio>thisprio) || (thatprio == thisprio && ((aspeed<ospeed) ^ (@battle.field.effects[PBEffects::TrickRoom]>0))))
+        if target.effects[PBEffects::DestinyBond]
+          if !fasterDBond
+            echoln "aborting calculations due to destiny bond still being active (and #{user.name} moving first), #{move.name} score = 0" if $AIGENERALLOG
+            return 0
+          end
+        else
+          if (targetMove.function == "AttackerFaintsIfUserFaints" && fasterDBond)
+            echoln "aborting calculations due to destiny bond, #{move.name} score = 0" if $AIGENERALLOG
+            return 0
           end
         end
       end

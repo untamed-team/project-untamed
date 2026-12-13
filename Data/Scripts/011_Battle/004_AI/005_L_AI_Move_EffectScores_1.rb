@@ -1098,12 +1098,9 @@ class Battle::AI
     #---------------------------------------------------------------------------
     when "RaiseUserAttack1", "RaiseUserAttack2", "RaiseUserAttack3", "RaiseTargetAttack1" # Howl
       miniscore=100    
+      oldscore=100
       if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
         miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
       end
       if (user.hp.to_f)/user.totalhp>0.75
         miniscore*=1.2
@@ -1243,16 +1240,17 @@ class Battle::AI
           end
         end
       end
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && score > oldscore
+        miniscore*=2
+      end
       score*=miniscore
     #---------------------------------------------------------------------------
     when "MaxUserAttackLoseHalfOfTotalHP" # Belly Drum
       miniscore=100    
+      oldmini=100
       if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
         miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
       end
       if (user.hp.to_f)/user.totalhp>0.75
         miniscore*=1.2
@@ -1358,6 +1356,10 @@ class Battle::AI
       if target.hasActiveAbility?(:UNAWARE,false,mold_broken)
         miniscore=1
       end
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && miniscore > oldmini
+        miniscore*=2
+      end
       score*=miniscore
       if move.baseDamage==0
         physmove=user.moves.any? { |j| j&.physicalMove?(j&.type) }
@@ -1366,12 +1368,9 @@ class Battle::AI
     #---------------------------------------------------------------------------
     when "RaiseUserDefense1", "RaiseUserDefense1CurlUpUser" # Harden
       miniscore=100    
+      oldmini=100
       if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
         miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
       end
       if (user.hp.to_f)/user.totalhp>0.75
         miniscore*=1.2
@@ -1493,6 +1492,10 @@ class Battle::AI
           miniscore=1
         end
       end
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && miniscore > oldmini
+        miniscore*=2
+      end
       score*=miniscore
       if move.function == "RaiseUserDefense1CurlUpUser"
         if !user.effects[PBEffects::DefenseCurl]
@@ -1506,12 +1509,9 @@ class Battle::AI
     #---------------------------------------------------------------------------
     when "RaiseUserDefense2", "RaiseUserDefense3" # Iron Defense, Cotton Guard
       miniscore=100    
+      oldmini=100
       if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
         miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
       end
       if (user.hp.to_f)/user.totalhp>0.75
         miniscore*=1.2
@@ -1634,16 +1634,17 @@ class Battle::AI
           miniscore=1
         end
       end
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && miniscore > oldmini
+        miniscore*=2
+      end
       score*=miniscore
     #---------------------------------------------------------------------------
     when "RaiseUserSpAtk1" # Charge Beam
       miniscore=100    
+      oldmini=100
       if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
         miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
       end
       if (user.hp.to_f)/user.totalhp>0.75
         miniscore*=1.2
@@ -1778,16 +1779,17 @@ class Battle::AI
           end
         end
       end
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && miniscore > oldmini
+        miniscore*=2
+      end
       score*=miniscore
     #---------------------------------------------------------------------------
     when "RaiseUserSpAtk2", "RaiseUserSpAtk3" # Nasty Plot
       miniscore=100    
+      oldmini=100
       if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
         miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
       end
       if (user.hp.to_f)/user.totalhp>0.75
         miniscore*=1.2
@@ -1894,16 +1896,17 @@ class Battle::AI
       if target.hasActiveAbility?(:UNAWARE,false,mold_broken)
         miniscore=1
       end
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && miniscore > oldmini
+        miniscore*=2
+      end
       score*=miniscore
     #---------------------------------------------------------------------------
     when "RaiseUserSpDef1", "RaiseUserSpDef1PowerUpElectricMove" # Charge
       miniscore=100    
+      oldmini=100
       if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
         miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
       end
       if (user.hp.to_f)/user.totalhp>0.75
         miniscore*=1.2
@@ -2031,16 +2034,17 @@ class Battle::AI
           miniscore=1
         end
       end
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && miniscore > oldmini
+        miniscore*=2
+      end
       score*=miniscore
     #---------------------------------------------------------------------------
     when "RaiseUserSpDef2", "RaiseUserSpDef3" # Amnesia
       miniscore=100    
+      oldmini=100
       if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
         miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
       end
       if (user.hp.to_f)/user.totalhp>0.75
         miniscore*=1.2
@@ -2160,19 +2164,20 @@ class Battle::AI
           miniscore=1
         end
       end
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && miniscore > oldmini
+        miniscore*=2
+      end
       score*=miniscore
     #---------------------------------------------------------------------------
     when "RaiseUserSpeed1", "TypeDependsOnUserMorpekoFormRaiseUserSpeed1" # Flame Charge, Aura Wheel
       miniscore=100    
+      oldmini=100
       if ospeed<(aspeed*(3.0/2.0)) && @battle.field.effects[PBEffects::TrickRoom] == 0
         miniscore*=1.2
       end
       if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
         miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
       end
       if (user.hp.to_f)/user.totalhp>0.75
         miniscore*=1.2
@@ -2311,245 +2316,253 @@ class Battle::AI
           miniscore=1
         end
       end
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && miniscore > oldmini
+        miniscore*=2
+      end
       score*=miniscore
       score=0 if move.function == "TypeDependsOnUserMorpekoFormRaiseUserSpeed1" && !(user.isSpecies?(:MORPEKO) || user.effects[PBEffects::TransformSpecies] == :MORPEKO)
     #---------------------------------------------------------------------------
     when "RaiseUserSpeed2", "RaiseUserSpeed2LowerUserWeight", "RaiseUserSpeed3" # Agility
-      miniscore=110    
-      if ospeed<(aspeed*2.0) && @battle.field.effects[PBEffects::TrickRoom] == 0
-        miniscore*=1.2
-      end
-      if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
-        miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
-      end
-      if (user.hp.to_f)/user.totalhp>0.75
-        miniscore*=1.2
-      end
-      if (user.hp.to_f)/user.totalhp<0.33
-        miniscore*=0.3
-      end
-      if (user.hp.to_f)/user.totalhp<0.75 && (user.hasActiveAbility?(:EMERGENCYEXIT) || user.hasActiveAbility?(:WIMPOUT) || user.hasActiveItem?(:EJECTBUTTON))
-        miniscore*=0.3
-      end
-      if target.effects[PBEffects::HyperBeam]>0
-        miniscore*=1.3
-      end
-      if target.effects[PBEffects::Yawn]>0
-        miniscore*=1.7
-      end
-      bestmove=bestMoveVsTarget(target,user,skill) # [maxdam,maxmove,maxprio,physorspec]
-      maxdam=bestmove[0]
-      if maxdam<(user.hp/4.0)
-        miniscore*=1.2
-      else
-        if move.baseDamage==0 
-          miniscore*=0.8
-          if maxdam>user.hp
-            miniscore*=0.1
-          end
-        end        
-      end
-      if user.turnCount<2
-        miniscore*=1.2
-      end
-      if target.pbHasAnyStatus?
-        miniscore*=1.2
-      end
-      if target.asleep?
-        miniscore*=1.3
-      end
-      if encoredIntoStatus(target)
-        miniscore*=1.5
-      end
-      if user.effects[PBEffects::Confusion]>0
-        miniscore*=0.2
-      end
-      if user.effects[PBEffects::LeechSeed]>=0 || user.effects[PBEffects::Attract]>=0
-        miniscore*=0.6
-      end
-      if pbHasPhazingMove?(target)
-        miniscore*=0.5
-      end
-      if user.hasActiveAbility?(:SIMPLE)
-        miniscore*=2
-      end
-      hasAlly = !target.allAllies.empty?
-      if hasAlly
-        miniscore*=0.7
-      end
-      if user.attack<user.spatk
-        if user.stages[:SPECIAL_ATTACK]<0      
-          ministat=user.stages[:SPECIAL_ATTACK]
-          minimini=5*ministat
-          minimini+=100
-          minimini/=100.0
-          miniscore*=minimini
+      if user.pbCanRaiseStatBySource?(:SPEED, move)
+        miniscore=110    
+        oldmini=110
+        if ospeed<(aspeed*2.0) && @battle.field.effects[PBEffects::TrickRoom] == 0
+          miniscore*=1.2
         end
-      else
-        if user.stages[:ATTACK]<0      
-          ministat=user.stages[:ATTACK]
-          minimini=5*ministat
-          minimini+=100
-          minimini/=100.0
-          miniscore*=minimini
+        if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
+          miniscore*=1.3
         end
-      end
-      ministat=0
-      ministat+=target.stages[:DEFENSE]
-      ministat+=target.stages[:SPECIAL_DEFENSE]
-      if ministat>0
-        minimini=(-5)*ministat
-        minimini+=100
-        minimini/=100.0
-        miniscore*=minimini
-      end
-      if userFasterThanTarget
-        miniscore*=0.3
-        targetlivecount=@battle.pbAbleNonActiveCount(user.idxOpposingSide)
-        if targetlivecount<=1
-          miniscore*=0.1
-        end      
-      end
-      roles = pbGetPokemonRole(user, target)
-      if roles.include?("Sweeper")
-        miniscore*=1.3
-      end
-      if @battle.field.effects[PBEffects::TrickRoom]!=0
-        miniscore*=0.1
-      else
-        miniscore*=0.1 if target.moves.any? { |j| j&.id == :TRICKROOM }
-      end
-      if user.paralyzed?
-        miniscore*=0.2
-      end    
-      if user.hp==user.totalhp && ((user.hasActiveItem?(:FOCUSSASH) || user.hasActiveAbility?(:STURDY)) && 
-         !user.takesHailDamage? && !user.takesSandstormDamage?)  
-        miniscore*=1.4
-      end
-      miniscore*=0.6 if target.moves.any? { |m| priorityAI(target,m,globalArray)>0 }  
-      if user.hasActiveAbility?([:MOXIE, :SOULHEART])
-        miniscore*=1.3
-      end    
-      if user.pbHasMoveFunction?("UseMoveTargetIsAboutToUse")
-        miniscore*=1.3
-      end
-      if move.baseDamage>0
-        miniscore-=100
-        if move.addlEffect.to_f != 100
-          miniscore*=(move.addlEffect.to_f/100.0)
-          miniscore*=2 if user.hasActiveAbility?(:SERENEGRACE) || user.pbOwnSide.effects[PBEffects::Rainbow]>0
+        if (user.hp.to_f)/user.totalhp>0.75
+          miniscore*=1.2
         end
-        miniscore = 1 if user.hasActiveAbility?(:SHEERFORCE)
-        miniscore+=100
-        miniscore/=100.0      
-        if user.pbCannotRaiseStatBySource?(:SPEED, move)
-          miniscore=1
-        end     
-        if user.hasActiveAbility?(:CONTRARY)
-          miniscore*=0.5
-        end      
-      else      
-        if target.hasActiveAbility?(:SPEEDBOOST)
+        if (user.hp.to_f)/user.totalhp<0.33
+          miniscore*=0.3
+        end
+        if (user.hp.to_f)/user.totalhp<0.75 && (user.hasActiveAbility?(:EMERGENCYEXIT) || user.hasActiveAbility?(:WIMPOUT) || user.hasActiveItem?(:EJECTBUTTON))
+          miniscore*=0.3
+        end
+        if target.effects[PBEffects::HyperBeam]>0
+          miniscore*=1.3
+        end
+        if target.effects[PBEffects::Yawn]>0
+          miniscore*=1.7
+        end
+        bestmove=bestMoveVsTarget(target,user,skill) # [maxdam,maxmove,maxprio,physorspec]
+        maxdam=bestmove[0]
+        if maxdam<(user.hp/4.0)
+          miniscore*=1.2
+        else
+          if move.baseDamage==0 
+            miniscore*=0.8
+            if maxdam>user.hp
+              miniscore*=0.1
+            end
+          end        
+        end
+        if user.turnCount<2
+          miniscore*=1.2
+        end
+        if target.pbHasAnyStatus?
+          miniscore*=1.2
+        end
+        if target.asleep?
+          miniscore*=1.3
+        end
+        if encoredIntoStatus(target)
+          miniscore*=1.5
+        end
+        if user.effects[PBEffects::Confusion]>0
+          miniscore*=0.2
+        end
+        if user.effects[PBEffects::LeechSeed]>=0 || user.effects[PBEffects::Attract]>=0
           miniscore*=0.6
         end
-        miniscore/=100.0
-        if user.pbCannotRaiseStatBySource?(:SPEED, move)
-          miniscore=0
+        if pbHasPhazingMove?(target)
+          miniscore*=0.5
         end
-        if move.function == "RaiseUserSpeed2LowerUserWeight" # Autotomize
-          miniscore*=1.5 if target.moves.any? { |j| [:LOWKICK, :GRASSKNOT].include?(j&.id) }
-          miniscore*=0.5 if target.moves.any? { |j| [:HEATCRASH, :HEAVYSLAM].include?(j&.id) }
-          miniscore*=0.8 if user.pbHasMove?(:HEATCRASH) || user.pbHasMove?(:HEAVYSLAM)
+        if user.hasActiveAbility?(:SIMPLE)
+          miniscore*=2
+        end
+        hasAlly = !target.allAllies.empty?
+        if hasAlly
+          miniscore*=0.7
+        end
+        if user.attack<user.spatk
+          if user.stages[:SPECIAL_ATTACK]<0      
+            ministat=user.stages[:SPECIAL_ATTACK]
+            minimini=5*ministat
+            minimini+=100
+            minimini/=100.0
+            miniscore*=minimini
+          end
+        else
+          if user.stages[:ATTACK]<0      
+            ministat=user.stages[:ATTACK]
+            minimini=5*ministat
+            minimini+=100
+            minimini/=100.0
+            miniscore*=minimini
+          end
+        end
+        ministat=0
+        ministat+=target.stages[:DEFENSE]
+        ministat+=target.stages[:SPECIAL_DEFENSE]
+        if ministat>0
+          minimini=(-5)*ministat
+          minimini+=100
+          minimini/=100.0
+          miniscore*=minimini
+        end
+        if userFasterThanTarget
+          miniscore*=0.3
+          targetlivecount=@battle.pbAbleNonActiveCount(user.idxOpposingSide)
+          if targetlivecount<=1
+            miniscore*=0.1
+          end      
+        end
+        roles = pbGetPokemonRole(user, target)
+        if roles.include?("Sweeper")
+          miniscore*=1.3
+        end
+        if @battle.field.effects[PBEffects::TrickRoom]!=0
+          miniscore*=0.1
+        else
+          miniscore*=0.1 if target.moves.any? { |j| j&.id == :TRICKROOM }
+        end
+        if user.paralyzed?
+          miniscore*=0.2
+        end    
+        if user.hp==user.totalhp && ((user.hasActiveItem?(:FOCUSSASH) || user.hasActiveAbility?(:STURDY)) && 
+          !user.takesHailDamage? && !user.takesSandstormDamage?)  
+          miniscore*=1.4
+        end
+        miniscore*=0.6 if target.moves.any? { |m| priorityAI(target,m,globalArray)>0 }  
+        if user.hasActiveAbility?([:MOXIE, :SOULHEART])
+          miniscore*=1.3
+        end    
+        if user.pbHasMoveFunction?("UseMoveTargetIsAboutToUse")
+          miniscore*=1.3
+        end
+        if move.baseDamage>0
+          miniscore-=100
+          if move.addlEffect.to_f != 100
+            miniscore*=(move.addlEffect.to_f/100.0)
+            miniscore*=2 if user.hasActiveAbility?(:SERENEGRACE) || user.pbOwnSide.effects[PBEffects::Rainbow]>0
+          end
+          miniscore = 1 if user.hasActiveAbility?(:SHEERFORCE)
+          miniscore+=100
+          miniscore/=100.0      
+          if user.pbCannotRaiseStatBySource?(:SPEED, move)
+            miniscore=1
+          end     
+          if user.hasActiveAbility?(:CONTRARY)
+            miniscore*=0.5
+          end      
+        else      
+          if target.hasActiveAbility?(:SPEEDBOOST)
+            miniscore*=0.6
+          end
+          miniscore/=100.0
+          if user.pbCannotRaiseStatBySource?(:SPEED, move)
+            miniscore=0
+          end
+          if move.function == "RaiseUserSpeed2LowerUserWeight" # Autotomize
+            miniscore*=1.5 if target.moves.any? { |j| [:LOWKICK, :GRASSKNOT].include?(j&.id) }
+            miniscore*=0.5 if target.moves.any? { |j| [:HEATCRASH, :HEAVYSLAM].include?(j&.id) }
+            miniscore*=0.8 if user.pbHasMove?(:HEATCRASH) || user.pbHasMove?(:HEAVYSLAM)
+          end
+          miniscore*=0 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
+          if user.hasActiveAbility?(:CONTRARY)
+            miniscore*=0
+          end
+        end
+        hasAlly = !target.allAllies.empty?
+        if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && miniscore > oldmini
+          miniscore*=2
+        end
+        score*=miniscore
+      end
+    #---------------------------------------------------------------------------
+    when "RaiseUserAccuracy1", "RaiseUserAccuracy2", "RaiseUserAccuracy3"
+      if user.pbCanRaiseStatBySource?(:ACCURACY, move)
+        miniscore=100
+        oldmini=100
+        miniscore+=10 if move.function == "RaiseUserAccuracy2"
+        miniscore+=20 if move.function == "RaiseUserAccuracy3"
+        miniscore*=1.1 if user.moves.any? { |m| m&.baseDamage <= 95 && m&.damagingMove? }
+        miniscore*=1.1 if user.moves.any? { |m| m&.accuracy <= 90 }
+        miniscore*=1.2 if user.moves.any? { |m| m&.accuracy <= 70 }
+        if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
+          miniscore*=1.3
+        end
+        if (user.hp.to_f)/user.totalhp>0.75
+          miniscore*=1.2
+        end
+        if (user.hp.to_f)/user.totalhp<0.33
+          miniscore*=0.3
+        end
+        if (user.hp.to_f)/user.totalhp<0.75 && (user.hasActiveAbility?(:EMERGENCYEXIT) || user.hasActiveAbility?(:WIMPOUT) || user.hasActiveItem?(:EJECTBUTTON))
+          miniscore*=0.3
+        end
+        if target.effects[PBEffects::HyperBeam]>0
+          miniscore*=1.3
+        end
+        if target.effects[PBEffects::Yawn]>0
+          miniscore*=1.7
+        end
+        bestmove=bestMoveVsTarget(target,user,skill) # [maxdam,maxmove,maxprio,physorspec]
+        maxdam=bestmove[0]
+        if maxdam<(user.hp/4.0)
+          miniscore*=1.2
+        else
+          if move.baseDamage==0 
+            miniscore*=0.8
+            if maxdam>user.hp
+              miniscore*=0.1
+            end
+          end        
+        end
+        if user.turnCount<2
+          miniscore*=1.2
+        end
+        if target.pbHasAnyStatus?
+          miniscore*=1.2
+        end
+        if target.asleep?
+          miniscore*=1.3
+        end
+        if encoredIntoStatus(target)
+          miniscore*=1.5
+        end
+        if user.effects[PBEffects::Confusion]>0
+          miniscore*=0.2
+        end
+        if user.effects[PBEffects::LeechSeed]>=0 || user.effects[PBEffects::Attract]>=0
+          miniscore*=0.6
+        end
+        if pbHasPhazingMove?(target)
+          miniscore*=0.5
+        end
+        if user.hasActiveAbility?(:SIMPLE)
+          miniscore*=2
+        end
+        miniscore*=0.7 if target.allAllies.any?
+        if target.stages[:EVASION]>0
+          ministat=target.stages[:EVASION]
+          minimini=5*ministat
+          minimini+=100
+          minimini/=100.0
+          miniscore*=minimini
+        end
+        hasAlly = !target.allAllies.empty?
+        if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && miniscore > oldmini
+          miniscore*=2
         end
         miniscore*=0 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
         if user.hasActiveAbility?(:CONTRARY)
           miniscore*=0
         end
-      end
-      score*=miniscore
-    #---------------------------------------------------------------------------
-    when "RaiseUserAccuracy1", "RaiseUserAccuracy2", "RaiseUserAccuracy3"
-      miniscore=100
-      miniscore+=10 if move.function == "RaiseUserAccuracy2"
-      miniscore+=20 if move.function == "RaiseUserAccuracy3"
-      miniscore*=1.1 if user.moves.any? { |m| m&.baseDamage <= 95 && m&.damagingMove? }
-      miniscore*=1.1 if user.moves.any? { |m| m&.accuracy <= 90 }
-      miniscore*=1.2 if user.moves.any? { |m| m&.accuracy <= 70 }
-      if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
-        miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
-      end
-      if (user.hp.to_f)/user.totalhp>0.75
-        miniscore*=1.2
-      end
-      if (user.hp.to_f)/user.totalhp<0.33
-        miniscore*=0.3
-      end
-      if (user.hp.to_f)/user.totalhp<0.75 && (user.hasActiveAbility?(:EMERGENCYEXIT) || user.hasActiveAbility?(:WIMPOUT) || user.hasActiveItem?(:EJECTBUTTON))
-        miniscore*=0.3
-      end
-      if target.effects[PBEffects::HyperBeam]>0
-        miniscore*=1.3
-      end
-      if target.effects[PBEffects::Yawn]>0
-        miniscore*=1.7
-      end
-      bestmove=bestMoveVsTarget(target,user,skill) # [maxdam,maxmove,maxprio,physorspec]
-      maxdam=bestmove[0]
-      if maxdam<(user.hp/4.0)
-        miniscore*=1.2
-      else
-        if move.baseDamage==0 
-          miniscore*=0.8
-          if maxdam>user.hp
-            miniscore*=0.1
-          end
-        end        
-      end
-      if user.turnCount<2
-        miniscore*=1.2
-      end
-      if target.pbHasAnyStatus?
-        miniscore*=1.2
-      end
-      if target.asleep?
-        miniscore*=1.3
-      end
-      if encoredIntoStatus(target)
-        miniscore*=1.5
-      end
-      if user.effects[PBEffects::Confusion]>0
-        miniscore*=0.2
-      end
-      if user.effects[PBEffects::LeechSeed]>=0 || user.effects[PBEffects::Attract]>=0
-        miniscore*=0.6
-      end
-      if pbHasPhazingMove?(target)
-        miniscore*=0.5
-      end
-      if user.hasActiveAbility?(:SIMPLE)
-        miniscore*=2
-      end
-      miniscore*=0.7 if target.allAllies.any?
-      if target.stages[:EVASION]>0
-        ministat=target.stages[:EVASION]
-        minimini=5*ministat
-        minimini+=100
-        minimini/=100.0
-        miniscore*=minimini
-      end
-      miniscore*=0 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
-      if user.hasActiveAbility?(:CONTRARY)
-        miniscore*=0
-      end
-      if user.pbCanRaiseStatBySource?(:ACCURACY, move)
         miniscore/=100.0
         score*=miniscore
       end
@@ -2561,12 +2574,9 @@ class Battle::AI
     when "RaiseUserCriticalHitRate2" # Focus Energy
       if user.effects[PBEffects::FocusEnergy] < 2
         miniscore=100    
+        oldmini=100
         if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
           miniscore*=1.3
-        end
-        hasAlly = !target.allAllies.empty?
-        if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-          miniscore*=2
         end
         if (user.hp.to_f)/user.totalhp>0.75
           miniscore*=1.2
@@ -2636,6 +2646,10 @@ class Battle::AI
           miniscore*=0.5
         end
         miniscore*=2 if user.moves.any? { |m| m&.highCriticalRate? }
+        hasAlly = !target.allAllies.empty?
+        if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && miniscore > oldmini
+          miniscore*=2
+        end
         miniscore/=100.0
         score*=miniscore
       else
@@ -2643,391 +2657,400 @@ class Battle::AI
       end
     #---------------------------------------------------------------------------
     when "RaiseUserAtkDef1" # Bulk Up
-      miniscore=100    
-      if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
-        miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
-      end
-      if (user.hp.to_f)/user.totalhp>0.75
-        miniscore*=1.2
-      end
-      if (user.hp.to_f)/user.totalhp<0.33
-        miniscore*=0.3
-      end
-      if (user.hp.to_f)/user.totalhp<0.75 && (user.hasActiveAbility?(:EMERGENCYEXIT) || user.hasActiveAbility?(:WIMPOUT) || user.hasActiveItem?(:EJECTBUTTON))
-        miniscore*=0.3
-      end
-      if target.effects[PBEffects::HyperBeam]>0
-        miniscore*=1.3
-      end
-      if target.effects[PBEffects::Yawn]>0
-        miniscore*=1.7
-      end
-      bestmove=bestMoveVsTarget(target,user,skill) # [maxdam,maxmove,maxprio,physorspec]
-      maxdam=bestmove[0]
-      if maxdam<(user.hp/4.0)
-        miniscore*=1.2
-      else
-        if move.baseDamage==0 
-          miniscore*=0.8
-          if maxdam>user.hp
-            miniscore*=0.1
-          end
-        end        
-      end
-      if user.turnCount<2
-        miniscore*=1.2
-      end
-      if target.pbHasAnyStatus?
-        miniscore*=1.2
-      end
-      if target.asleep?
-        miniscore*=1.3
-      end
-      if encoredIntoStatus(target)
-        miniscore*=1.5
-      end
-      if user.effects[PBEffects::Confusion]>0
-        miniscore*=0.2
-      end
-      if user.effects[PBEffects::LeechSeed]>=0 || user.effects[PBEffects::Attract]>=0
-        miniscore*=0.6
-      end
-      if pbHasPhazingMove?(target)
-        miniscore*=0.5
-      end
-      if user.hasActiveAbility?(:SIMPLE)
-        miniscore*=2
-      end
-      hasAlly = !target.allAllies.empty?
-      if hasAlly
-        miniscore*=0.7
-      end
-      if user.stages[:SPEED]<0
-        ministat=user.stages[:SPEED]
-        minimini=5*ministat
-        minimini+=100      
-        minimini/=100.0      
-        miniscore*=minimini
-      end
-      ministat=0
-      ministat+=target.stages[:ATTACK]
-      ministat+=target.stages[:SPECIAL_ATTACK]
-      ministat+=target.stages[:SPEED]
-      if ministat>0
-        minimini=(-5)*ministat
-        minimini+=100
-        minimini/=100.0
-        miniscore*=minimini
-      end
-      miniscore*=1.3 if target.moves.any? { |m| m&.healingMove? }
-      if userFasterThanTarget
-        miniscore*=1.5
-      end
-      roles = pbGetPokemonRole(user, target)
-      if roles.include?("Sweeper")
-        miniscore*=1.3
-      end
-      if user.burned?
-        miniscore*=0.5
-      end
-      if user.paralyzed?
-        miniscore*=0.5
-      end
-      miniscore*=0.3 if target.moves.any? { |j| j&.id == :FOULPLAY }
-      if user.hp==user.totalhp && ((user.hasActiveItem?(:FOCUSSASH) || user.hasActiveAbility?(:STURDY)) && 
-        !user.takesHailDamage? && !user.takesSandstormDamage?)
-        miniscore*=1.4
-      end
-      miniscore*=0.6 if target.moves.any? { |m| priorityAI(target,m,globalArray)>0 }
-      if target.hasActiveAbility?(:SPEEDBOOST)
-        miniscore*=0.6
-      end
-      if move.baseDamage>0
-        miniscore-=100
-        if move.addlEffect.to_f != 100
-          miniscore*=(move.addlEffect.to_f/100.0)
-          miniscore*=2 if user.hasActiveAbility?(:SERENEGRACE) || user.pbOwnSide.effects[PBEffects::Rainbow]>0
+      oldscore = score
+      if user.pbCanRaiseStatBySource?(:ATTACK, move)
+        miniscore=100    
+        if (user.hasActiveAbility?(:DISGUISE) && [0, 2].include?(user.form)) || user.effects[PBEffects::Substitute]>0
+          miniscore*=1.3
         end
-        miniscore = 1 if user.hasActiveAbility?(:SHEERFORCE)
-        miniscore+=100
-        miniscore/=100.0
-        if user.hasActiveAbility?(:CONTRARY)
-          miniscore*=0.5
-        end      
-        if user.pbCanRaiseStatBySource?(:ATTACK, move)
-          score*=miniscore
-        end
-      else
-        miniscore/=100.0
-        miniscore*=0 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
-        if user.hasActiveAbility?(:CONTRARY)
-          miniscore*=0
-        end      
-        if target.hasActiveAbility?(:UNAWARE,false,mold_broken)
-          miniscore=1
-        end      
-        physmove=user.moves.any? { |j| j&.physicalMove?(j&.type) }
-        if physmove && user.pbCanRaiseStatBySource?(:ATTACK, move)
-          score*=miniscore
-        end
-      end
-      miniscore=100
-      roles = pbGetPokemonRole(user, target)
-      if pbRoughStat(target,:SPECIAL_ATTACK,skill)<pbRoughStat(target,:ATTACK,skill)
-        if !(roles.include?("Physical Wall") || roles.include?("Special Wall"))
-          if userFasterThanTarget && (user.hp.to_f)/user.totalhp>0.75
-            miniscore*=1.3
-          elsif !userFasterThanTarget
-            miniscore*=0.7
-          end
-        end
-        miniscore*=1.3
-      end
-      if roles.include?("Physical Wall") || roles.include?("Special Wall")
-        miniscore*=1.3
-      end
-      if user.hasActiveItem?(:LEFTOVERS) || (user.hasActiveItem?(:BLACKSLUDGE) && user.pbHasType?(:POISON, true))
-        miniscore*=1.2
-      end
-      miniscore*=1.3 if user.moves.any? { |m| m&.healingMove? }
-      if user.pbHasMove?(:LEECHSEED)
-        miniscore*=1.3
-      end
-      if user.pbHasMove?(:PAINSPLIT)
-        miniscore*=1.2
-      end    
-      if targetWillMove?(target, "phys")
-        if move.statusMove? && userFasterThanTarget && 
-          priorityAI(target,@battle.choices[target.index][2],globalArray)<1
+        if (user.hp.to_f)/user.totalhp>0.75
           miniscore*=1.2
         end
-      end
-      if move.baseDamage>0
-        miniscore-=100
-        if move.addlEffect.to_f != 100
-          miniscore*=(move.addlEffect.to_f/100.0)
-          miniscore*=2 if user.hasActiveAbility?(:SERENEGRACE) || user.pbOwnSide.effects[PBEffects::Rainbow]>0
+        if (user.hp.to_f)/user.totalhp<0.33
+          miniscore*=0.3
         end
-        miniscore = 1 if user.hasActiveAbility?(:SHEERFORCE)
-        miniscore+=100
-        miniscore/=100.0
-        if user.hasActiveAbility?(:CONTRARY)
+        if (user.hp.to_f)/user.totalhp<0.75 && (user.hasActiveAbility?(:EMERGENCYEXIT) || user.hasActiveAbility?(:WIMPOUT) || user.hasActiveItem?(:EJECTBUTTON))
+          miniscore*=0.3
+        end
+        if target.effects[PBEffects::HyperBeam]>0
+          miniscore*=1.3
+        end
+        if target.effects[PBEffects::Yawn]>0
+          miniscore*=1.7
+        end
+        bestmove=bestMoveVsTarget(target,user,skill) # [maxdam,maxmove,maxprio,physorspec]
+        maxdam=bestmove[0]
+        if maxdam<(user.hp/4.0)
+          miniscore*=1.2
+        else
+          if move.baseDamage==0 
+            miniscore*=0.8
+            if maxdam>user.hp
+              miniscore*=0.1
+            end
+          end        
+        end
+        if user.turnCount<2
+          miniscore*=1.2
+        end
+        if target.pbHasAnyStatus?
+          miniscore*=1.2
+        end
+        if target.asleep?
+          miniscore*=1.3
+        end
+        if encoredIntoStatus(target)
+          miniscore*=1.5
+        end
+        if user.effects[PBEffects::Confusion]>0
+          miniscore*=0.2
+        end
+        if user.effects[PBEffects::LeechSeed]>=0
+          miniscore*=0.6
+        end
+        if pbHasPhazingMove?(target)
           miniscore*=0.5
-        end      
-      else
-        miniscore/=100.0
-        miniscore*=0 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
-        if user.hasActiveAbility?(:CONTRARY)
-          miniscore*=0
-        end      
-        if target.hasActiveAbility?(:UNAWARE,false,mold_broken)
-          miniscore=1
+        end
+        if user.hasActiveAbility?(:SIMPLE)
+          miniscore*=2
+        end
+        hasAlly = !target.allAllies.empty?
+        if hasAlly
+          miniscore*=0.7
+        end
+        if user.stages[:SPEED]<0
+          ministat=user.stages[:SPEED]
+          minimini=5*ministat
+          minimini+=100      
+          minimini/=100.0      
+          miniscore*=minimini
+        end
+        ministat=0
+        ministat+=target.stages[:ATTACK]
+        ministat+=target.stages[:SPECIAL_ATTACK]
+        ministat+=target.stages[:SPEED]
+        if ministat>0
+          minimini=(-5)*ministat
+          minimini+=100
+          minimini/=100.0
+          miniscore*=minimini
+        end
+        miniscore*=1.3 if target.moves.any? { |m| m&.healingMove? }
+        if userFasterThanTarget
+          miniscore*=1.5
+        end
+        roles = pbGetPokemonRole(user, target)
+        if roles.include?("Sweeper")
+          miniscore*=1.3
+        end
+        if user.burned?
+          miniscore*=0.5
+        end
+        if user.paralyzed?
+          miniscore*=0.5
+        end
+        miniscore*=0.3 if target.moves.any? { |j| j&.id == :FOULPLAY }
+        if user.hp==user.totalhp && ((user.hasActiveItem?(:FOCUSSASH) || user.hasActiveAbility?(:STURDY)) && 
+          !user.takesHailDamage? && !user.takesSandstormDamage?)
+          miniscore*=1.4
+        end
+        miniscore*=0.6 if target.moves.any? { |m| priorityAI(target,m,globalArray)>0 }
+        if target.hasActiveAbility?(:SPEEDBOOST)
+          miniscore*=0.6
+        end
+        if move.baseDamage>0
+          miniscore-=100
+          if move.addlEffect.to_f != 100
+            miniscore*=(move.addlEffect.to_f/100.0)
+            miniscore*=2 if user.hasActiveAbility?(:SERENEGRACE) || user.pbOwnSide.effects[PBEffects::Rainbow]>0
+          end
+          miniscore = 1 if user.hasActiveAbility?(:SHEERFORCE)
+          miniscore+=100
+          miniscore/=100.0
+          if user.hasActiveAbility?(:CONTRARY)
+            miniscore*=0.5
+          end      
+          if user.pbCanRaiseStatBySource?(:ATTACK, move)
+            score*=miniscore
+          end
+        else
+          miniscore/=100.0
+          miniscore*=0 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
+          if user.hasActiveAbility?(:CONTRARY)
+            miniscore*=0
+          end      
+          if target.hasActiveAbility?(:UNAWARE,false,mold_broken)
+            miniscore=1
+          end      
+          physmove=user.moves.any? { |j| j&.physicalMove?(j&.type) }
+          if physmove
+            score*=miniscore
+          end
         end
       end
+
       if user.pbCanRaiseStatBySource?(:DEFENSE, move)
+        miniscore=100
+        roles = pbGetPokemonRole(user, target)
+        if pbRoughStat(target,:SPECIAL_ATTACK,skill)<pbRoughStat(target,:ATTACK,skill)
+          if !(roles.include?("Physical Wall") || roles.include?("Special Wall"))
+            if userFasterThanTarget && (user.hp.to_f)/user.totalhp>0.75
+              miniscore*=1.3
+            elsif !userFasterThanTarget
+              miniscore*=0.7
+            end
+          end
+          miniscore*=1.3
+        end
+        if roles.include?("Physical Wall") || roles.include?("Special Wall")
+          miniscore*=1.3
+        end
+        if user.hasActiveItem?(:LEFTOVERS) || (user.hasActiveItem?(:BLACKSLUDGE) && user.pbHasType?(:POISON, true))
+          miniscore*=1.2
+        end
+        miniscore*=1.3 if user.moves.any? { |m| m&.healingMove? }
+        if user.pbHasMove?(:LEECHSEED)
+          miniscore*=1.3
+        end
+        if user.pbHasMove?(:PAINSPLIT)
+          miniscore*=1.2
+        end    
+        if targetWillMove?(target, "phys")
+          if move.statusMove? && userFasterThanTarget && 
+            priorityAI(target,@battle.choices[target.index][2],globalArray)<1
+            miniscore*=1.2
+          end
+        end
+        if move.baseDamage>0
+          miniscore-=100
+          if move.addlEffect.to_f != 100
+            miniscore*=(move.addlEffect.to_f/100.0)
+            miniscore*=2 if user.hasActiveAbility?(:SERENEGRACE) || user.pbOwnSide.effects[PBEffects::Rainbow]>0
+          end
+          miniscore = 1 if user.hasActiveAbility?(:SHEERFORCE)
+          miniscore+=100
+          miniscore/=100.0
+          if user.hasActiveAbility?(:CONTRARY)
+            miniscore*=0.5
+          end      
+        else
+          miniscore/=100.0
+          miniscore*=0 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
+          if user.hasActiveAbility?(:CONTRARY)
+            miniscore*=0
+          end      
+          if target.hasActiveAbility?(:UNAWARE,false,mold_broken)
+            miniscore=1
+          end
+        end
         score*=miniscore
+      end
+      
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && score > oldscore
+        score*=2
       end
     #---------------------------------------------------------------------------
     when "RaiseUserAtkDefAcc1" # Coil
-      miniscore=100    
-      if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
-        miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
-      end
-      if (user.hp.to_f)/user.totalhp>0.75
-        miniscore*=1.2
-      end
-      if (user.hp.to_f)/user.totalhp<0.33
-        miniscore*=0.3
-      end
-      if (user.hp.to_f)/user.totalhp<0.75 && (user.hasActiveAbility?(:EMERGENCYEXIT) || user.hasActiveAbility?(:WIMPOUT) || user.hasActiveItem?(:EJECTBUTTON))
-        miniscore*=0.3
-      end
-      if target.effects[PBEffects::HyperBeam]>0
-        miniscore*=1.3
-      end
-      if target.effects[PBEffects::Yawn]>0
-        miniscore*=1.7
-      end
-      bestmove=bestMoveVsTarget(target,user,skill) # [maxdam,maxmove,maxprio,physorspec]
-      maxdam=bestmove[0]
-      if maxdam<(user.hp/4.0)
-        miniscore*=1.2
-      else
-        if move.baseDamage==0 
-          miniscore*=0.8
-          if maxdam>user.hp
-            miniscore*=0.1
-          end
-        end        
-      end
-      if user.turnCount<2
-        miniscore*=1.2
-      end
-      if target.pbHasAnyStatus?
-        miniscore*=1.2
-      end
-      if target.asleep?
-        miniscore*=1.3
-      end
-      if encoredIntoStatus(target)
-        miniscore*=1.5
-      end
-      if user.effects[PBEffects::Confusion]>0
-        miniscore*=0.2
-      end
-      if user.effects[PBEffects::LeechSeed]>=0 || user.effects[PBEffects::Attract]>=0
-        miniscore*=0.6
-      end
-      if pbHasPhazingMove?(target)
-        miniscore*=0.5
-      end
-      if user.hasActiveAbility?(:SIMPLE)
-        miniscore*=2
-      end
-      hasAlly = !target.allAllies.empty?
-      if hasAlly
-        miniscore*=0.7
-      end
-      if user.stages[:SPEED]<0
-        ministat=user.stages[:SPEED]
-        minimini=5*ministat
-        minimini+=100      
-        minimini/=100.0      
-        miniscore*=minimini
-      end
-      ministat=0
-      ministat+=target.stages[:ATTACK]
-      ministat+=target.stages[:SPECIAL_ATTACK]
-      ministat+=target.stages[:SPEED]
-      if ministat>0
-        minimini=(-5)*ministat
-        minimini+=100
-        minimini/=100.0
-        miniscore*=minimini
-      end
-      miniscore*=1.3 if target.moves.any? { |m| m&.healingMove? }
-      if userFasterThanTarget
-        miniscore*=1.5
-      end
-      roles = pbGetPokemonRole(user, target)
-      if roles.include?("Sweeper")
-        miniscore*=1.3
-      end
-      if user.burned?
-        miniscore*=0.5
-      end
-      if user.paralyzed?
-        miniscore*=0.5
-      end
-      miniscore*=0.3 if target.moves.any? { |j| j&.id == :FOULPLAY }
-      if user.hp==user.totalhp && ((user.hasActiveItem?(:FOCUSSASH) || user.hasActiveAbility?(:STURDY)) && 
-        !user.takesHailDamage? && !user.takesSandstormDamage?)
-        miniscore*=1.4
-      end
-      miniscore*=0.6 if target.moves.any? { |m| priorityAI(target,m,globalArray)>0 }
-      if target.hasActiveAbility?(:SPEEDBOOST)
-        miniscore*=0.6
-      end
-      if move.baseDamage>0
-        miniscore/=100.0
-        if user.hasActiveAbility?(:CONTRARY)
-          miniscore*=0.5
-        end      
-        if user.pbCanRaiseStatBySource?(:ATTACK, move)
-          score*=miniscore
+      oldscore = score
+      if user.pbCanRaiseStatBySource?(:ATTACK, move)
+        miniscore=100    
+        if (user.hasActiveAbility?(:DISGUISE) && [0, 2].include?(user.form)) || user.effects[PBEffects::Substitute]>0
+          miniscore*=1.3
         end
-      else
-        miniscore/=100.0
-        if user.hasActiveAbility?(:CONTRARY)
-          miniscore*=0
-        end      
-        if target.hasActiveAbility?(:UNAWARE,false,mold_broken)
-          miniscore=1
-        end      
-        physmove=user.moves.any? { |j| j&.physicalMove?(j&.type) }
-        if physmove && user.pbCanRaiseStatBySource?(:ATTACK, move)
-          score*=miniscore
-        end
-      end
-
-      miniscore=100
-      roles = pbGetPokemonRole(user, target)
-      if pbRoughStat(target,:SPECIAL_ATTACK,skill)<pbRoughStat(target,:ATTACK,skill)
-        if !(roles.include?("Physical Wall") || roles.include?("Special Wall"))
-          if userFasterThanTarget && (user.hp.to_f)/user.totalhp>0.75
-            miniscore*=1.3
-          elsif !userFasterThanTarget
-            miniscore*=0.7
-          end
-        end
-        miniscore*=1.3
-      end
-      if roles.include?("Physical Wall") || roles.include?("Special Wall")
-        miniscore*=1.3
-      end
-      if user.hasActiveItem?(:LEFTOVERS) || (user.hasActiveItem?(:BLACKSLUDGE) && user.pbHasType?(:POISON, true))
-        miniscore*=1.2
-      end
-      miniscore*=1.3 if user.moves.any? { |m| m&.healingMove? }
-      if user.pbHasMove?(:LEECHSEED)
-        miniscore*=1.3
-      end
-      if user.pbHasMove?(:PAINSPLIT)
-        miniscore*=1.2
-      end
-      if targetWillMove?(target, "phys")
-        if move.statusMove? && userFasterThanTarget && 
-          priorityAI(target,@battle.choices[target.index][2],globalArray)<1
+        if (user.hp.to_f)/user.totalhp>0.75
           miniscore*=1.2
         end
+        if (user.hp.to_f)/user.totalhp<0.33
+          miniscore*=0.3
+        end
+        if (user.hp.to_f)/user.totalhp<0.75 && (user.hasActiveAbility?(:EMERGENCYEXIT) || user.hasActiveAbility?(:WIMPOUT) || user.hasActiveItem?(:EJECTBUTTON))
+          miniscore*=0.3
+        end
+        if target.effects[PBEffects::HyperBeam]>0
+          miniscore*=1.3
+        end
+        if target.effects[PBEffects::Yawn]>0
+          miniscore*=1.7
+        end
+        bestmove=bestMoveVsTarget(target,user,skill) # [maxdam,maxmove,maxprio,physorspec]
+        maxdam=bestmove[0]
+        if maxdam<(user.hp/4.0)
+          miniscore*=1.2
+        else
+          if move.baseDamage==0 
+            miniscore*=0.8
+            if maxdam>user.hp
+              miniscore*=0.1
+            end
+          end        
+        end
+        if user.turnCount<2
+          miniscore*=1.2
+        end
+        if target.pbHasAnyStatus?
+          miniscore*=1.2
+        end
+        if target.asleep?
+          miniscore*=1.3
+        end
+        if encoredIntoStatus(target)
+          miniscore*=1.5
+        end
+        if user.effects[PBEffects::Confusion]>0
+          miniscore*=0.2
+        end
+        if user.effects[PBEffects::LeechSeed]>=0
+          miniscore*=0.6
+        end
+        if pbHasPhazingMove?(target)
+          miniscore*=0.5
+        end
+        if user.hasActiveAbility?(:SIMPLE)
+          miniscore*=2
+        end
+        hasAlly = !target.allAllies.empty?
+        if hasAlly
+          miniscore*=0.7
+        end
+        if user.stages[:SPEED]<0
+          ministat=user.stages[:SPEED]
+          minimini=5*ministat
+          minimini+=100      
+          minimini/=100.0      
+          miniscore*=minimini
+        end
+        ministat=0
+        ministat+=target.stages[:ATTACK]
+        ministat+=target.stages[:SPECIAL_ATTACK]
+        ministat+=target.stages[:SPEED]
+        if ministat>0
+          minimini=(-5)*ministat
+          minimini+=100
+          minimini/=100.0
+          miniscore*=minimini
+        end
+        miniscore*=1.3 if target.moves.any? { |m| m&.healingMove? }
+        if userFasterThanTarget
+          miniscore*=1.5
+        end
+        roles = pbGetPokemonRole(user, target)
+        if roles.include?("Sweeper")
+          miniscore*=1.3
+        end
+        if user.burned?
+          miniscore*=0.5
+        end
+        if user.paralyzed?
+          miniscore*=0.5
+        end
+        miniscore*=0.3 if target.moves.any? { |j| j&.id == :FOULPLAY }
+        if user.hp==user.totalhp && ((user.hasActiveItem?(:FOCUSSASH) || user.hasActiveAbility?(:STURDY)) && 
+          !user.takesHailDamage? && !user.takesSandstormDamage?)
+          miniscore*=1.4
+        end
+        miniscore*=0.6 if target.moves.any? { |m| priorityAI(target,m,globalArray)>0 }
+        if target.hasActiveAbility?(:SPEEDBOOST)
+          miniscore*=0.6
+        end
+        if move.baseDamage>0
+          miniscore/=100.0
+          if user.hasActiveAbility?(:CONTRARY)
+            miniscore*=0.5
+          end      
+          if user.pbCanRaiseStatBySource?(:ATTACK, move)
+            score*=miniscore
+          end
+        else
+          miniscore/=100.0
+          if user.hasActiveAbility?(:CONTRARY)
+            miniscore*=0
+          end      
+          if target.hasActiveAbility?(:UNAWARE,false,mold_broken)
+            miniscore=1
+          end      
+          physmove=user.moves.any? { |j| j&.physicalMove?(j&.type) }
+          if physmove
+            score*=miniscore
+          end
+        end
       end
-      miniscore/=100.0
+
       if user.pbCanRaiseStatBySource?(:DEFENSE, move)
+        miniscore=100
+        roles = pbGetPokemonRole(user, target)
+        if pbRoughStat(target,:SPECIAL_ATTACK,skill)<pbRoughStat(target,:ATTACK,skill)
+          if !(roles.include?("Physical Wall") || roles.include?("Special Wall"))
+            if userFasterThanTarget && (user.hp.to_f)/user.totalhp>0.75
+              miniscore*=1.3
+            elsif !userFasterThanTarget
+              miniscore*=0.7
+            end
+          end
+          miniscore*=1.3
+        end
+        if roles.include?("Physical Wall") || roles.include?("Special Wall")
+          miniscore*=1.3
+        end
+        if user.hasActiveItem?(:LEFTOVERS) || (user.hasActiveItem?(:BLACKSLUDGE) && user.pbHasType?(:POISON, true))
+          miniscore*=1.2
+        end
+        miniscore*=1.3 if user.moves.any? { |m| m&.healingMove? }
+        if user.pbHasMove?(:LEECHSEED)
+          miniscore*=1.3
+        end
+        if user.pbHasMove?(:PAINSPLIT)
+          miniscore*=1.2
+        end
+        if targetWillMove?(target, "phys")
+          if move.statusMove? && userFasterThanTarget && 
+            priorityAI(target,@battle.choices[target.index][2],globalArray)<1
+            miniscore*=1.2
+          end
+        end
+        miniscore/=100.0
         score*=miniscore
       end
 
-      miniscore=100
-      miniscore*=1.1 if user.moves.any? { |m| m&.baseDamage <= 95 && m&.damagingMove? }
-      miniscore*=1.1 if user.moves.any? { |m| m&.accuracy <= 90 }
-      miniscore*=1.2 if user.moves.any? { |m| m&.accuracy <= 70 }
-      if target.stages[:EVASION]>0
-        ministat=target.stages[:EVASION]
-        minimini=5*ministat
-        minimini+=100
-        minimini/=100.0
-        miniscore*=minimini
-      end
-      if move.baseDamage>0
-        miniscore-=100
-        if move.addlEffect.to_f != 100
-          miniscore*=(move.addlEffect.to_f/100.0)
-          miniscore*=2 if user.hasActiveAbility?(:SERENEGRACE) || user.pbOwnSide.effects[PBEffects::Rainbow]>0
-        end
-        miniscore = 1 if user.hasActiveAbility?(:SHEERFORCE)
-        miniscore+=100
-        miniscore/=100.0
-        if user.hasActiveAbility?(:CONTRARY)
-          miniscore*=0.5
-        end      
-      else
-        miniscore/=100.0
-        if user.hasActiveAbility?(:CONTRARY)
-          miniscore*=0
-        end      
-        if target.hasActiveAbility?(:UNAWARE)
-          miniscore=1
-        end
-      end
       if user.pbCanRaiseStatBySource?(:ACCURACY, move)
+        miniscore=100
+        miniscore*=1.1 if user.moves.any? { |m| m&.baseDamage <= 95 && m&.damagingMove? }
+        miniscore*=1.1 if user.moves.any? { |m| m&.accuracy <= 90 }
+        miniscore*=1.2 if user.moves.any? { |m| m&.accuracy <= 70 }
+        if target.stages[:EVASION]>0
+          ministat=target.stages[:EVASION]
+          minimini=5*ministat
+          minimini+=100
+          minimini/=100.0
+          miniscore*=minimini
+        end
+        if move.baseDamage>0
+          miniscore-=100
+          if move.addlEffect.to_f != 100
+            miniscore*=(move.addlEffect.to_f/100.0)
+            miniscore*=2 if user.hasActiveAbility?(:SERENEGRACE) || user.pbOwnSide.effects[PBEffects::Rainbow]>0
+          end
+          miniscore = 1 if user.hasActiveAbility?(:SHEERFORCE)
+          miniscore+=100
+          miniscore/=100.0
+          if user.hasActiveAbility?(:CONTRARY)
+            miniscore*=0.5
+          end      
+        else
+          miniscore/=100.0
+          if user.hasActiveAbility?(:CONTRARY)
+            miniscore*=0
+          end      
+          if target.hasActiveAbility?(:UNAWARE)
+            miniscore=1
+          end
+        end
         score*=miniscore
+      end
+      
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && score > oldscore
+        score*=2
       end
       score = 0 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
       score = 0 if user.pbCannotRaiseStatBySource?(:ACCURACY, move) && 
@@ -3035,142 +3058,140 @@ class Battle::AI
                    user.pbCannotRaiseStatBySource?(:DEFENSE, move)
     #---------------------------------------------------------------------------
     when "RaiseUserAtkSpAtk1", "RaiseUserAtkSpAtk1Or2InSun" # Work Up, Growth
-      miniscore=100    
-      if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
-        miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
-      end
-      if (user.hp.to_f)/user.totalhp>0.75
-        miniscore*=1.2
-      end
-      if (user.hp.to_f)/user.totalhp<0.33
-        miniscore*=0.3
-      end
-      if (user.hp.to_f)/user.totalhp<0.75 && (user.hasActiveAbility?(:EMERGENCYEXIT) || user.hasActiveAbility?(:WIMPOUT) || user.hasActiveItem?(:EJECTBUTTON))
-        miniscore*=0.3
-      end
-      if target.effects[PBEffects::HyperBeam]>0
-        miniscore*=1.3
-      end
-      if target.effects[PBEffects::Yawn]>0
-        miniscore*=1.7
-      end
-      bestmove=bestMoveVsTarget(target,user,skill) # [maxdam,maxmove,maxprio,physorspec]
-      maxdam=bestmove[0]
-      if maxdam<(user.hp/4.0)
-        miniscore*=1.2
-      else
-        if move.baseDamage==0 
-          miniscore*=0.8
-          if maxdam>user.hp
-            miniscore*=0.1
-          end
-        end        
-      end
-      if user.turnCount<2
-        miniscore*=1.2
-      end
-      if target.pbHasAnyStatus?
-        miniscore*=1.2
-      end
-      if target.asleep?
-        miniscore*=1.3
-      end
-      if encoredIntoStatus(target)
-        miniscore*=1.5
-      end
-      if user.effects[PBEffects::Confusion]>0
-        miniscore*=0.2
-      end
-      if user.effects[PBEffects::LeechSeed]>=0 || user.effects[PBEffects::Attract]>=0
-        miniscore*=0.6
-      end
-      if pbHasPhazingMove?(target)
-        miniscore*=0.5
-      end
-      if user.hasActiveAbility?(:SIMPLE)
-        miniscore*=2
-      end
-      hasAlly = !target.allAllies.empty?
-      if hasAlly
-        miniscore*=0.7
-      end
-      if user.stages[:SPEED]<0
-        ministat=user.stages[:SPEED]
-        minimini=5*ministat
-        minimini+=100      
-        minimini/=100.0      
-        miniscore*=minimini
-      end
-      ministat=0
-      ministat+=target.stages[:ATTACK]
-      ministat+=target.stages[:SPECIAL_ATTACK]
-      ministat+=target.stages[:SPEED]
-      if ministat>0
-        minimini=(-5)*ministat
-        minimini+=100
-        minimini/=100.0
-        miniscore*=minimini
-      end
-      miniscore*=1.3 if target.moves.any? { |m| m&.healingMove? }
-      if userFasterThanTarget
-        miniscore*=1.5
-      end
-      roles = pbGetPokemonRole(user, target)
-      if roles.include?("Sweeper")
-        miniscore*=1.3
-      end
-      if user.burned? || user.frozen?
-        miniscore*=0.5
-      end
-      if user.paralyzed?
-        miniscore*=0.5
-      end
-      miniscore*=0.3 if target.moves.any? { |j| j&.id == :FOULPLAY }
-      if user.hp==user.totalhp && ((user.hasActiveItem?(:FOCUSSASH) || user.hasActiveAbility?(:STURDY)) && 
-         !user.takesHailDamage? && !user.takesSandstormDamage?)
-        miniscore*=1.4
-      end
-      miniscore*=0.6 if target.moves.any? { |m| priorityAI(target,m,globalArray)>0 }
-      if target.hasActiveAbility?(:SPEEDBOOST)
-        miniscore*=0.6
-      end
-      miniscore*=0 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
-      if move.function == "RaiseUserAtkSpAtk1Or2InSun"
-        if ([:Sun, :HarshSun].include?(expectedWeather) && !user.hasActiveItem?(:UTILITYUMBRELLA)) || 
-          user.hasActiveAbility?(:PRESAGE)
-          miniscore*=2.2
-        else
-          miniscore*=0.5 if user.level >= 26
-        end
-      else
-        miniscore*=0.5 if user.level >= 26
-      end
-      if user.hasActiveAbility?(:CONTRARY)
-        miniscore*=0
-      end      
-      if target.hasActiveAbility?(:UNAWARE,false,mold_broken)
-        miniscore=1
-      end
+      oldscore = score
       physmove=user.moves.any? { |m| m&.physicalMove?(m&.type) }
       specmove=user.moves.any? { |m| m&.specialMove?(m&.type) }
       if (physmove && user.pbCanRaiseStatBySource?(:ATTACK, move)) ||
          (specmove && user.pbCanRaiseStatBySource?(:SPECIAL_ATTACK, move))
+        miniscore=100    
+        if (user.hasActiveAbility?(:DISGUISE) && [0, 2].include?(user.form)) || user.effects[PBEffects::Substitute]>0
+          miniscore*=1.3
+        end
+        if (user.hp.to_f)/user.totalhp>0.75
+          miniscore*=1.2
+        end
+        if (user.hp.to_f)/user.totalhp<0.33
+          miniscore*=0.3
+        end
+        if (user.hp.to_f)/user.totalhp<0.75 && (user.hasActiveAbility?(:EMERGENCYEXIT) || user.hasActiveAbility?(:WIMPOUT) || user.hasActiveItem?(:EJECTBUTTON))
+          miniscore*=0.3
+        end
+        if target.effects[PBEffects::HyperBeam]>0
+          miniscore*=1.3
+        end
+        if target.effects[PBEffects::Yawn]>0
+          miniscore*=1.7
+        end
+        bestmove=bestMoveVsTarget(target,user,skill) # [maxdam,maxmove,maxprio,physorspec]
+        maxdam=bestmove[0]
+        if maxdam<(user.hp/4.0)
+          miniscore*=1.2
+        else
+          if move.baseDamage==0 
+            miniscore*=0.8
+            if maxdam>user.hp
+              miniscore*=0.1
+            end
+          end        
+        end
+        if user.turnCount<2
+          miniscore*=1.2
+        end
+        if target.pbHasAnyStatus?
+          miniscore*=1.2
+        end
+        if target.asleep?
+          miniscore*=1.3
+        end
+        if encoredIntoStatus(target)
+          miniscore*=1.5
+        end
+        if user.effects[PBEffects::Confusion]>0
+          miniscore*=0.2
+        end
+        if user.effects[PBEffects::LeechSeed]>=0
+          miniscore*=0.6
+        end
+        if pbHasPhazingMove?(target)
+          miniscore*=0.5
+        end
+        if user.hasActiveAbility?(:SIMPLE)
+          miniscore*=2
+        end
+        hasAlly = !target.allAllies.empty?
+        if hasAlly
+          miniscore*=0.7
+        end
+        if user.stages[:SPEED]<0
+          ministat=user.stages[:SPEED]
+          minimini=5*ministat
+          minimini+=100      
+          minimini/=100.0      
+          miniscore*=minimini
+        end
+        ministat=0
+        ministat+=target.stages[:ATTACK]
+        ministat+=target.stages[:SPECIAL_ATTACK]
+        ministat+=target.stages[:SPEED]
+        if ministat>0
+          minimini=(-5)*ministat
+          minimini+=100
+          minimini/=100.0
+          miniscore*=minimini
+        end
+        miniscore*=1.3 if target.moves.any? { |m| m&.healingMove? }
+        if userFasterThanTarget
+          miniscore*=1.5
+        end
+        roles = pbGetPokemonRole(user, target)
+        if roles.include?("Sweeper")
+          miniscore*=1.3
+        end
+        if user.burned? || user.frozen?
+          miniscore*=0.5
+        end
+        if user.paralyzed?
+          miniscore*=0.5
+        end
+        miniscore*=0.3 if target.moves.any? { |j| j&.id == :FOULPLAY }
+        if user.hp==user.totalhp && ((user.hasActiveItem?(:FOCUSSASH) || user.hasActiveAbility?(:STURDY)) && 
+          !user.takesHailDamage? && !user.takesSandstormDamage?)
+          miniscore*=1.4
+        end
+        miniscore*=0.6 if target.moves.any? { |m| priorityAI(target,m,globalArray)>0 }
+        if target.hasActiveAbility?(:SPEEDBOOST)
+          miniscore*=0.6
+        end
+        miniscore*=0 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
+        if ["RaiseUserAtkSpAtk1Or2InSun", "SunnyDance"].include?(move.function) # -Mrlagger
+          if [:Sun, :HarshSun].include?(user.effectiveWeather)
+            miniscore*=2.2
+          else
+            miniscore*=0.5 if user.level >= 26
+          end
+        else
+          miniscore*=0.5 if user.level >= 26
+        end
+        if user.hasActiveAbility?(:CONTRARY)
+          miniscore*=0
+        end      
+        if target.hasActiveAbility?(:UNAWARE,false,mold_broken)
+          miniscore=1
+        end
         miniscore/=100.0
         score*=miniscore
+      end
+      
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && score > oldscore
+        score*=2
       end
     #---------------------------------------------------------------------------
     when "LowerUserDefSpDef1RaiseUserAtkSpAtkSpd2" # shell smash
       miniscore=100
+      oldmini=100
       if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
         miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
       end
       if (user.hp.to_f)/user.totalhp>0.75
         miniscore*=1.3
@@ -3274,6 +3295,10 @@ class Battle::AI
       if user.hasActiveAbility?([:MOXIE, :SOULHEART])
         miniscore*=1.3
       end  
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && miniscore > oldmini
+        miniscore*=2
+      end
       if user.pbCanRaiseStatBySource?(:SPEED, move)      
         miniscore/=100.0
         score*=miniscore
@@ -3288,791 +3313,803 @@ class Battle::AI
       end
     #---------------------------------------------------------------------------
     when "RaiseUserAtkSpd1", "RaiseUserAtk1Spd2" # Dragon Dance, Shift Gear
-      miniscore=100    
-      if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
-        miniscore*=1.3
-      end
-      if (user.hp.to_f)/user.totalhp>0.75
-        miniscore*=1.3
-      end
-      if (user.hp.to_f)/user.totalhp<0.33
-        miniscore*=0.3
-      end
-      if (user.hp.to_f)/user.totalhp<0.75 && (user.hasActiveAbility?(:EMERGENCYEXIT) || user.hasActiveAbility?(:WIMPOUT) || user.hasActiveItem?(:EJECTBUTTON))
-        miniscore*=0.3
-      end
-      if target.effects[PBEffects::HyperBeam]>0
-        miniscore*=1.3
-      end
-      if target.effects[PBEffects::Yawn]>0
-        miniscore*=1.7
-      end
-      bestmove=bestMoveVsTarget(target,user,skill) # [maxdam,maxmove,maxprio,physorspec]
-      maxdam=bestmove[0]
-      if maxdam<(user.hp/4.0)
-        miniscore*=1.3
-      else
-        if move.baseDamage==0 
-          miniscore*=0.8
-          if maxdam>user.hp
-            miniscore*=0.1
-          end
-        end        
-      end
-      if user.turnCount<2
-        miniscore*=1.3
-      end
-      if target.pbHasAnyStatus?
-        miniscore*=1.2
-      end
-      if target.asleep?
-        miniscore*=1.3
-      end
-      if encoredIntoStatus(target)
-        miniscore*=1.5
-      end
-      if user.effects[PBEffects::Confusion]>0
-        miniscore*=0.2
-      end
-      if user.effects[PBEffects::LeechSeed]>=0 || user.effects[PBEffects::Attract]>=0
-        miniscore*=0.6
-      end
-      if pbHasPhazingMove?(target)
-        miniscore*=0.5
-      end
-      if user.hasActiveAbility?(:SIMPLE)
-        miniscore*=2
-      end
-      hasAlly = !target.allAllies.empty?
-      if hasAlly
-        miniscore*=0.7
-      end
-      if user.stages[:SPEED]<0
-        ministat=user.stages[:SPEED]
-        minimini=5*ministat
-        minimini+=100      
-        minimini/=100.0      
-        miniscore*=minimini
-      end
-      ministat=0
-      ministat+=target.stages[:ATTACK]
-      ministat+=target.stages[:SPECIAL_ATTACK]
-      ministat+=target.stages[:SPEED]
-      if ministat>0
-        minimini=(-5)*ministat
-        minimini+=100
-        minimini/=100.0
-        miniscore*=minimini
-      end
-      miniscore*=1.3 if target.moves.any? { |m| m&.healingMove? }
-      if !userFasterThanTarget
-        miniscore*=1.5
-        if ospeed<(aspeed*(3.0/2.0)) && @battle.field.effects[PBEffects::TrickRoom] == 0
+      oldscore = score
+      if user.pbCanRaiseStatBySource?(:ATTACK, move)
+        miniscore=100    
+        if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
+          miniscore*=1.3
+        end
+        if (user.hp.to_f)/user.totalhp>0.75
+          miniscore*=1.3
+        end
+        if (user.hp.to_f)/user.totalhp<0.33
+          miniscore*=0.3
+        end
+        if (user.hp.to_f)/user.totalhp<0.75 && (user.hasActiveAbility?(:EMERGENCYEXIT) || user.hasActiveAbility?(:WIMPOUT) || user.hasActiveItem?(:EJECTBUTTON))
+          miniscore*=0.3
+        end
+        if target.effects[PBEffects::HyperBeam]>0
+          miniscore*=1.3
+        end
+        if target.effects[PBEffects::Yawn]>0
+          miniscore*=1.7
+        end
+        bestmove=bestMoveVsTarget(target,user,skill) # [maxdam,maxmove,maxprio,physorspec]
+        maxdam=bestmove[0]
+        if maxdam<(user.hp/4.0)
+          miniscore*=1.3
+        else
+          if move.baseDamage==0 
+            miniscore*=0.8
+            if maxdam>user.hp
+              miniscore*=0.1
+            end
+          end        
+        end
+        if user.turnCount<2
+          miniscore*=1.3
+        end
+        if target.pbHasAnyStatus?
           miniscore*=1.2
         end
-      end
-      roles = pbGetPokemonRole(user, target)
-      if roles.include?("Sweeper")
-        miniscore*=1.3
-      end
-      if user.burned?
-        miniscore*=0.5
-      end
-      if user.paralyzed?
-        miniscore*=0.5
-      end
-      miniscore*=0.3 if target.moves.any? { |j| j&.id == :FOULPLAY }
-      if user.hp==user.totalhp && ((user.hasActiveItem?(:FOCUSSASH) || user.hasActiveAbility?(:STURDY)) && 
-         !user.takesHailDamage? && !user.takesSandstormDamage?)
-        miniscore*=1.4
-      end
-      miniscore*=0.6 if target.moves.any? { |m| priorityAI(target,m,globalArray)>0 }
-      if target.hasActiveAbility?(:SPEEDBOOST)
-        miniscore*=0.6
-      end
-      if move.baseDamage==0
-        physmove=user.moves.any? { |m| m&.physicalMove?(m&.type) }
-        if physmove && user.pbCanRaiseStatBySource?(:ATTACK, move)
+        if target.asleep?
+          miniscore*=1.3
+        end
+        if encoredIntoStatus(target)
+          miniscore*=1.5
+        end
+        if user.effects[PBEffects::Confusion]>0
+          miniscore*=0.2
+        end
+        if user.effects[PBEffects::LeechSeed]>=0 || user.effects[PBEffects::Attract]>=0
+          miniscore*=0.6
+        end
+        if pbHasPhazingMove?(target)
+          miniscore*=0.5
+        end
+        if user.hasActiveAbility?(:SIMPLE)
+          miniscore*=2
+        end
+        hasAlly = !target.allAllies.empty?
+        if hasAlly
+          miniscore*=0.7
+        end
+        if user.stages[:SPEED]<0
+          ministat=user.stages[:SPEED]
+          minimini=5*ministat
+          minimini+=100      
+          minimini/=100.0      
+          miniscore*=minimini
+        end
+        ministat=0
+        ministat+=target.stages[:ATTACK]
+        ministat+=target.stages[:SPECIAL_ATTACK]
+        ministat+=target.stages[:SPEED]
+        if ministat>0
+          minimini=(-5)*ministat
+          minimini+=100
+          minimini/=100.0
+          miniscore*=minimini
+        end
+        miniscore*=1.3 if target.moves.any? { |m| m&.healingMove? }
+        if !userFasterThanTarget
+          miniscore*=1.5
+          if ospeed<(aspeed*(3.0/2.0)) && @battle.field.effects[PBEffects::TrickRoom] == 0
+            miniscore*=1.2
+          end
+        end
+        roles = pbGetPokemonRole(user, target)
+        if roles.include?("Sweeper")
+          miniscore*=1.3
+        end
+        if user.burned?
+          miniscore*=0.5
+        end
+        if user.paralyzed?
+          miniscore*=0.5
+        end
+        miniscore*=0.3 if target.moves.any? { |j| j&.id == :FOULPLAY }
+        if user.hp==user.totalhp && ((user.hasActiveItem?(:FOCUSSASH) || user.hasActiveAbility?(:STURDY)) && 
+          !user.takesHailDamage? && !user.takesSandstormDamage?)
+          miniscore*=1.4
+        end
+        miniscore*=0.6 if target.moves.any? { |m| priorityAI(target,m,globalArray)>0 }
+        if target.hasActiveAbility?(:SPEEDBOOST)
+          miniscore*=0.6
+        end
+        if move.baseDamage==0
+          physmove=user.moves.any? { |m| m&.physicalMove?(m&.type) }
+          if physmove
+            miniscore/=100.0
+            score*=miniscore
+          end
+        else
           miniscore/=100.0
           score*=miniscore
         end
-      else
-        if user.pbCanRaiseStatBySource?(:ATTACK, move)
-          miniscore/=100.0
-          score*=miniscore
-        end
       end
-      miniscore=100
-      if move.function == "RaiseUserAtk1Spd2"
-        miniscore*=1.25
-        spedraise = 2.0
-      else
-        spedraise = (3.0/2.0)
-      end
-      if ospeed<(aspeed*spedraise) && @battle.field.effects[PBEffects::TrickRoom] == 0
-        miniscore*=1.2
-      end
-      if user.stages[:SPEED]<0
-        ministat=user.stages[:SPEED]
-        minimini=5*ministat
-        minimini+=100
-        minimini/=100.0
-        miniscore*=minimini
-      end
-      roles = pbGetPokemonRole(user, target)
-      if roles.include?("Sweeper")
-        miniscore*=1.3
-      end
-      if @battle.field.effects[PBEffects::TrickRoom]!=0
-        miniscore*=0.1
-      else
-        miniscore*=0.1 if target.moves.any? { |j| j&.id == :TRICKROOM }
-      end
-      if user.hasActiveAbility?(:MOXIE)
-        miniscore*=1.3
-      end    
-      if target.hasActiveAbility?(:SPEEDBOOST)
-        miniscore*=0.6
-      end
-      miniscore*=0 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
-      if user.hasActiveAbility?(:CONTRARY)
-        miniscore*=0
-      end      
-      if target.hasActiveAbility?(:UNAWARE,false,mold_broken)
-        miniscore=1
-      end
+
       if user.pbCanRaiseStatBySource?(:SPEED, move)
+        miniscore=100
+        if move.function == "RaiseUserAtk1Spd2"
+          miniscore*=1.25
+          spedraise = 2.0
+        else
+          spedraise = (3.0/2.0)
+        end
+        if ospeed<(aspeed*spedraise) && @battle.field.effects[PBEffects::TrickRoom] == 0
+          miniscore*=1.2
+        end
+        if user.stages[:SPEED]<0
+          ministat=user.stages[:SPEED]
+          minimini=5*ministat
+          minimini+=100
+          minimini/=100.0
+          miniscore*=minimini
+        end
+        roles = pbGetPokemonRole(user, target)
+        if roles.include?("Sweeper")
+          miniscore*=1.3
+        end
+        if @battle.field.effects[PBEffects::TrickRoom]!=0
+          miniscore*=0.1
+        else
+          miniscore*=0.1 if target.moves.any? { |j| j&.id == :TRICKROOM }
+        end
+        if user.hasActiveAbility?(:MOXIE)
+          miniscore*=1.3
+        end    
+        if target.hasActiveAbility?(:SPEEDBOOST)
+          miniscore*=0.6
+        end
+        miniscore*=0 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
+        if user.hasActiveAbility?(:CONTRARY)
+          miniscore*=0
+        end      
+        if target.hasActiveAbility?(:UNAWARE,false,mold_broken)
+          miniscore=1
+        end
         miniscore/=100.0
         score*=miniscore
       end
       hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && score > oldscore
         score*=2
       end
       score=0 if user.pbCannotRaiseStatBySource?(:SPEED, move) && 
-                 user.pbCannotRaiseStatBySource?(:ATTACK, move)
+                user.pbCannotRaiseStatBySource?(:ATTACK, move)
     #---------------------------------------------------------------------------
     when "RaiseUserAtkAcc1" # Hone Claws
-      miniscore=100    
-      if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
-        miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
-      end
-      if (user.hp.to_f)/user.totalhp>0.75
-        miniscore*=1.2
-      end
-      if (user.hp.to_f)/user.totalhp<0.33
-        miniscore*=0.3
-      end
-      if (user.hp.to_f)/user.totalhp<0.75 && (user.hasActiveAbility?(:EMERGENCYEXIT) || user.hasActiveAbility?(:WIMPOUT) || user.hasActiveItem?(:EJECTBUTTON))
-        miniscore*=0.3
-      end
-      if target.effects[PBEffects::HyperBeam]>0
-        miniscore*=1.3
-      end
-      if target.effects[PBEffects::Yawn]>0
-        miniscore*=1.7
-      end
-      bestmove=bestMoveVsTarget(target,user,skill) # [maxdam,maxmove,maxprio,physorspec]
-      maxdam=bestmove[0]
-      if maxdam<(user.hp/4.0)
-        miniscore*=1.2
-      else
-        if move.baseDamage==0 
-          miniscore*=0.8
-          if maxdam>user.hp
-            miniscore*=0.1
+      oldscore = score
+      if user.pbCanRaiseStatBySource?(:ATTACK, move)
+        miniscore=100    
+        if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
+          miniscore*=1.3
+        end
+        if (user.hp.to_f)/user.totalhp>0.75
+          miniscore*=1.2
+        end
+        if (user.hp.to_f)/user.totalhp<0.33
+          miniscore*=0.3
+        end
+        if (user.hp.to_f)/user.totalhp<0.75 && (user.hasActiveAbility?(:EMERGENCYEXIT) || user.hasActiveAbility?(:WIMPOUT) || user.hasActiveItem?(:EJECTBUTTON))
+          miniscore*=0.3
+        end
+        if target.effects[PBEffects::HyperBeam]>0
+          miniscore*=1.3
+        end
+        if target.effects[PBEffects::Yawn]>0
+          miniscore*=1.7
+        end
+        bestmove=bestMoveVsTarget(target,user,skill) # [maxdam,maxmove,maxprio,physorspec]
+        maxdam=bestmove[0]
+        if maxdam<(user.hp/4.0)
+          miniscore*=1.2
+        else
+          if move.baseDamage==0 
+            miniscore*=0.8
+            if maxdam>user.hp
+              miniscore*=0.1
+            end
+          end        
+        end
+        if user.turnCount<2
+          miniscore*=1.2
+        end
+        if target.pbHasAnyStatus?
+          miniscore*=1.2
+        end
+        if target.asleep?
+          miniscore*=1.3
+        end
+        if encoredIntoStatus(target)
+          miniscore*=1.5
+        end
+        if user.effects[PBEffects::Confusion]>0
+          miniscore*=0.2
+        end
+        if user.effects[PBEffects::LeechSeed]>=0
+          miniscore*=0.6
+        end
+        if pbHasPhazingMove?(target)
+          miniscore*=0.5
+        end
+        if user.hasActiveAbility?(:SIMPLE)
+          miniscore*=2
+        end
+        hasAlly = !target.allAllies.empty?
+        if hasAlly
+          miniscore*=0.7
+        end
+        if user.stages[:SPEED]<0
+          ministat=user.stages[:SPEED]
+          minimini=5*ministat
+          minimini+=100      
+          minimini/=100.0      
+          miniscore*=minimini
+        end
+        ministat=0
+        ministat+=target.stages[:ATTACK]
+        ministat+=target.stages[:SPECIAL_ATTACK]
+        ministat+=target.stages[:SPEED]
+        if ministat>0
+          minimini=(-5)*ministat
+          minimini+=100
+          minimini/=100.0
+          miniscore*=minimini
+        end
+        miniscore*=1.3 if target.moves.any? { |m| m&.healingMove? }
+        if userFasterThanTarget
+          miniscore*=1.5
+        end
+        roles = pbGetPokemonRole(user, target)
+        if roles.include?("Sweeper")
+          miniscore*=1.3
+        end
+        if user.burned?
+          miniscore*=0.5
+        end
+        if user.paralyzed?
+          miniscore*=0.5
+        end
+        miniscore*=0.3 if target.moves.any? { |j| j&.id == :FOULPLAY }
+        if user.hp==user.totalhp && ((user.hasActiveItem?(:FOCUSSASH) || user.hasActiveAbility?(:STURDY)) && 
+          !user.takesHailDamage? && !user.takesSandstormDamage?)
+          miniscore*=1.4
+        end
+        miniscore*=0.6 if target.moves.any? { |m| priorityAI(target,m,globalArray)>0 }
+        if target.hasActiveAbility?(:SPEEDBOOST)
+          miniscore*=0.6
+        end
+        miniscore*=0 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
+        if user.hasActiveAbility?(:CONTRARY)
+          miniscore*=0
+        end      
+        if target.hasActiveAbility?(:UNAWARE,false,mold_broken)
+          miniscore=1
+        end  
+        if move.baseDamage==0
+          physmove=user.moves.any? { |m| m&.physicalMove?(m&.type) }
+          if physmove
+            miniscore/=100.0
+            score*=miniscore
           end
-        end        
-      end
-      if user.turnCount<2
-        miniscore*=1.2
-      end
-      if target.pbHasAnyStatus?
-        miniscore*=1.2
-      end
-      if target.asleep?
-        miniscore*=1.3
-      end
-      if encoredIntoStatus(target)
-        miniscore*=1.5
-      end
-      if user.effects[PBEffects::Confusion]>0
-        miniscore*=0.2
-      end
-      if user.effects[PBEffects::LeechSeed]>=0 || user.effects[PBEffects::Attract]>=0
-        miniscore*=0.6
-      end
-      if pbHasPhazingMove?(target)
-        miniscore*=0.5
-      end
-      if user.hasActiveAbility?(:SIMPLE)
-        miniscore*=2
-      end
-      hasAlly = !target.allAllies.empty?
-      if hasAlly
-        miniscore*=0.7
-      end
-      if user.stages[:SPEED]<0
-        ministat=user.stages[:SPEED]
-        minimini=5*ministat
-        minimini+=100      
-        minimini/=100.0      
-        miniscore*=minimini
-      end
-      ministat=0
-      ministat+=target.stages[:ATTACK]
-      ministat+=target.stages[:SPECIAL_ATTACK]
-      ministat+=target.stages[:SPEED]
-      if ministat>0
-        minimini=(-5)*ministat
-        minimini+=100
-        minimini/=100.0
-        miniscore*=minimini
-      end
-      miniscore*=1.3 if target.moves.any? { |m| m&.healingMove? }
-      if userFasterThanTarget
-        miniscore*=1.5
-      end
-      roles = pbGetPokemonRole(user, target)
-      if roles.include?("Sweeper")
-        miniscore*=1.3
-      end
-      if user.burned?
-        miniscore*=0.5
-      end
-      if user.paralyzed?
-        miniscore*=0.5
-      end
-      miniscore*=0.3 if target.moves.any? { |j| j&.id == :FOULPLAY }
-      if user.hp==user.totalhp && ((user.hasActiveItem?(:FOCUSSASH) || user.hasActiveAbility?(:STURDY)) && 
-         !user.takesHailDamage? && !user.takesSandstormDamage?)
-        miniscore*=1.4
-      end
-      miniscore*=0.6 if target.moves.any? { |m| priorityAI(target,m,globalArray)>0 }
-      if target.hasActiveAbility?(:SPEEDBOOST)
-        miniscore*=0.6
-      end
-      miniscore*=0 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
-      if user.hasActiveAbility?(:CONTRARY)
-        miniscore*=0
-      end      
-      if target.hasActiveAbility?(:UNAWARE,false,mold_broken)
-        miniscore=1
-      end  
-      if move.baseDamage==0
-        physmove=user.moves.any? { |m| m&.physicalMove?(m&.type) }
-        if physmove && user.pbCanRaiseStatBySource?(:ATTACK, move)
-          miniscore/=100.0
-          score*=miniscore
-        end
-      else
-        if user.pbCanRaiseStatBySource?(:ATTACK, move)
+        else
           miniscore/=100.0
           score*=miniscore
         end
       end
-      miniscore=100
-      miniscore*=1.1 if user.moves.any? { |m| m&.baseDamage <= 95 && m&.damagingMove? }
-      miniscore*=1.1 if user.moves.any? { |m| m&.accuracy <= 90 }
-      miniscore*=1.2 if user.moves.any? { |m| m&.accuracy <= 70 }
-      if target.stages[:EVASION]>0
-        ministat=target.stages[:EVASION]
-        minimini=5*ministat
-        minimini+=100
-        minimini/=100.0
-        miniscore*=minimini
-      end
-      miniscore*=0 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
-      if user.hasActiveAbility?(:CONTRARY)
-        miniscore*=0
-      end      
-      if target.hasActiveAbility?(:UNAWARE,false,mold_broken)
-        miniscore=1
-      end
+
       if user.pbCanRaiseStatBySource?(:ACCURACY, move)
+        miniscore=100
+        miniscore*=1.1 if user.moves.any? { |m| m&.baseDamage <= 95 && m&.damagingMove? }
+        miniscore*=1.1 if user.moves.any? { |m| m&.accuracy <= 90 }
+        miniscore*=1.2 if user.moves.any? { |m| m&.accuracy <= 70 }
+        if target.stages[:EVASION]>0
+          ministat=target.stages[:EVASION]
+          minimini=5*ministat
+          minimini+=100
+          minimini/=100.0
+          miniscore*=minimini
+        end
+        miniscore*=0 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
+        if user.hasActiveAbility?(:CONTRARY)
+          miniscore*=0
+        end      
+        if target.hasActiveAbility?(:UNAWARE,false,mold_broken)
+          miniscore=1
+        end
         miniscore/=100.0
         score*=miniscore
       end
+      
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && score > oldscore
+        score*=2
+      end
       score = 0 if user.pbCannotRaiseStatBySource?(:ACCURACY, move) && 
-                   user.pbCannotRaiseStatBySource?(:ATTACK, move)
+                  user.pbCannotRaiseStatBySource?(:ATTACK, move)
     #---------------------------------------------------------------------------
     when "RaiseUserDefSpDef1" # Cosmic Power
-      miniscore=100    
-      if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
-        miniscore*=1.3
-      end
-      hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
-        miniscore*=2
-      end
-      if (user.hp.to_f)/user.totalhp>0.75
-        miniscore*=1.2
-      end
-      if (user.hp.to_f)/user.totalhp<0.33
-        miniscore*=0.3
-      end
-      if (user.hp.to_f)/user.totalhp<0.75 && (user.hasActiveAbility?(:EMERGENCYEXIT) || user.hasActiveAbility?(:WIMPOUT) || user.hasActiveItem?(:EJECTBUTTON))
-        miniscore*=0.3
-      end
-      if target.effects[PBEffects::HyperBeam]>0
-        miniscore*=1.3
-      end
-      if target.effects[PBEffects::Yawn]>0
-        miniscore*=1.7
-      end
-      bestmove=bestMoveVsTarget(target,user,skill) # [maxdam,maxmove,maxprio,physorspec]
-      maxdam=bestmove[0]
-      if maxdam<(user.hp/4.0)
-        miniscore*=1.2
-      else
-        if move.baseDamage==0 
-          miniscore*=0.8
-          if maxdam>user.hp
-            miniscore*=0.1
-          end
-        end        
-      end
-      if user.turnCount<2
-        miniscore*=1.2
-      end
-      if target.pbHasAnyStatus?
-        miniscore*=1.2
-      end
-      if target.asleep?
-        miniscore*=1.3
-      end
-      if encoredIntoStatus(target)
-        miniscore*=1.5
-      end
-      if user.effects[PBEffects::Confusion]>0
-        miniscore*=0.2
-      end
-      if user.effects[PBEffects::LeechSeed]>=0 || user.effects[PBEffects::Attract]>=0
-        miniscore*=0.6
-      end
-      if pbHasPhazingMove?(target)
-        miniscore*=0.5
-      end
-      if user.hasActiveAbility?(:SIMPLE)
-        miniscore*=2
-      end
-      hasAlly = !target.allAllies.empty?
-      if hasAlly
-        miniscore*=0.7
-      end
-      if user.stages[:DEFENSE]>0 || user.stages[:SPECIAL_DEFENSE]>0
-        ministat=user.stages[:DEFENSE]
-        ministat+=user.stages[:SPECIAL_DEFENSE]
-        minimini=-15*ministat
-        minimini+=100      
-        minimini/=100.0      
-        miniscore*=minimini
-      end
-      bestmove=bestMoveVsTarget(target,user,skill) # [maxdam,maxmove,maxprio,physorspec]
-      maxdam=bestmove[0]
-      if (maxdam.to_f/user.hp)<0.12
-        miniscore*=0.3
-      end
-      if targetWillMove?(target, "phys")
-        if move.statusMove? && userFasterThanTarget && 
-          priorityAI(target,@battle.choices[target.index][2],globalArray)<1
+      oldscore = score
+      if user.pbCanRaiseStatBySource?(:DEFENSE, move)
+        miniscore=100    
+        if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
+          miniscore*=1.3
+        end
+        if (user.hp.to_f)/user.totalhp>0.75
           miniscore*=1.2
         end
-      end
-      if user.pbCanRaiseStatBySource?(:DEFENSE, move)
+        if (user.hp.to_f)/user.totalhp<0.33
+          miniscore*=0.3
+        end
+        if (user.hp.to_f)/user.totalhp<0.75 && (user.hasActiveAbility?(:EMERGENCYEXIT) || user.hasActiveAbility?(:WIMPOUT) || user.hasActiveItem?(:EJECTBUTTON))
+          miniscore*=0.3
+        end
+        if target.effects[PBEffects::HyperBeam]>0
+          miniscore*=1.3
+        end
+        if target.effects[PBEffects::Yawn]>0
+          miniscore*=1.7
+        end
+        bestmove=bestMoveVsTarget(target,user,skill) # [maxdam,maxmove,maxprio,physorspec]
+        maxdam=bestmove[0]
+        if maxdam<(user.hp/4.0)
+          miniscore*=1.2
+        else
+          if move.baseDamage==0 
+            miniscore*=0.8
+            if maxdam>user.hp
+              miniscore*=0.1
+            end
+          end        
+        end
+        if user.turnCount<2
+          miniscore*=1.2
+        end
+        if target.pbHasAnyStatus?
+          miniscore*=1.2
+        end
+        if target.asleep?
+          miniscore*=1.3
+        end
+        if encoredIntoStatus(target)
+          miniscore*=1.5
+        end
+        if user.effects[PBEffects::Confusion]>0
+          miniscore*=0.2
+        end
+        if user.effects[PBEffects::LeechSeed]>=0
+          miniscore*=0.6
+        end
+        if pbHasPhazingMove?(target)
+          miniscore*=0.5
+        end
+        if user.hasActiveAbility?(:SIMPLE)
+          miniscore*=2
+        end
+        hasAlly = !target.allAllies.empty?
+        if hasAlly
+          miniscore*=0.7
+        end
+        if user.stages[:DEFENSE]>0 || user.stages[:SPECIAL_DEFENSE]>0
+          ministat=user.stages[:DEFENSE]
+          ministat+=user.stages[:SPECIAL_DEFENSE]
+          minimini=-15*ministat
+          minimini+=100      
+          minimini/=100.0      
+          miniscore*=minimini
+        end
+        bestmove=bestMoveVsTarget(target,user,skill) # [maxdam,maxmove,maxprio,physorspec]
+        maxdam=bestmove[0]
+        if (maxdam.to_f/user.hp)<0.12
+          miniscore*=0.3
+        end
+        if targetWillMove?(target, "phys")
+          if move.statusMove? && userFasterThanTarget && 
+            priorityAI(target,@battle.choices[target.index][2],globalArray)<1
+            miniscore*=1.2
+          end
+        end
         miniscore/=100.0
         score*=miniscore
       end
 
-      miniscore=100
-      roles = pbGetPokemonRole(user, target)
-      if roles.include?("Physical Wall") || roles.include?("Special Wall")
-        miniscore*=1.3
-      end
-      if user.hasActiveItem?(:LEFTOVERS) || (user.hasActiveItem?(:BLACKSLUDGE) && user.pbHasType?(:POISON, true))
-        miniscore*=1.2
-      end
-      miniscore*=2 if user.moves.any? { |m| m&.healingMove? }
-      if user.pbHasMove?(:STOREDPOWER)
-        miniscore*=1.5
-      end
-      if user.pbHasMove?(:LEECHSEED)
-        miniscore*=1.3
-      end
-      if user.pbHasMove?(:PAINSPLIT)
-        miniscore*=1.2
-      end
-      miniscore*=0 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
-      if user.hasActiveAbility?(:CONTRARY)
-        miniscore*=0
-      end
-      if targetWillMove?(target, "spec")
-        if move.statusMove? && userFasterThanTarget && 
-          priorityAI(target,@battle.choices[target.index][2],globalArray)<1
+      if user.pbCanRaiseStatBySource?(:SPECIAL_DEFENSE, move)
+        miniscore=100
+        roles = pbGetPokemonRole(user, target)
+        if roles.include?("Physical Wall") || roles.include?("Special Wall")
+          miniscore*=1.3
+        end
+        if user.hasActiveItem?(:LEFTOVERS) || (user.hasActiveItem?(:BLACKSLUDGE) && user.pbHasType?(:POISON, true))
           miniscore*=1.2
         end
-      end
-      if user.pbCanRaiseStatBySource?(:SPECIAL_DEFENSE, move)
+        miniscore*=2 if user.moves.any? { |m| m&.healingMove? }
+        if user.pbHasMove?(:STOREDPOWER)
+          miniscore*=1.5
+        end
+        if user.pbHasMove?(:LEECHSEED)
+          miniscore*=1.3
+        end
+        if user.pbHasMove?(:PAINSPLIT)
+          miniscore*=1.2
+        end
+        miniscore*=0 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
+        if user.hasActiveAbility?(:CONTRARY)
+          miniscore*=0
+        end
+        if targetWillMove?(target, "spec")
+          if move.statusMove? && userFasterThanTarget && 
+            priorityAI(target,@battle.choices[target.index][2],globalArray)<1
+            miniscore*=1.2
+          end
+        end
         miniscore/=100.0
         score*=miniscore
+      end
+      
+      hasAlly = !target.allAllies.empty?
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && score > oldscore
+        score*=2
       end
       score=0 if user.pbCannotRaiseStatBySource?(:DEFENSE, move) && 
                  user.pbCannotRaiseStatBySource?(:SPECIAL_DEFENSE, move)
     #---------------------------------------------------------------------------
     when "RaiseUserSpAtkSpDef1" # calm mind
-      miniscore=100    
-      if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
-        miniscore*=1.3
-      end
-      if (user.hp.to_f)/user.totalhp>0.75
-        miniscore*=1.2
-      end
-      if (user.hp.to_f)/user.totalhp<0.33
-        miniscore*=0.3
-      end
-      if (user.hp.to_f)/user.totalhp<0.75 && (user.hasActiveAbility?(:EMERGENCYEXIT) || user.hasActiveAbility?(:WIMPOUT) || user.hasActiveItem?(:EJECTBUTTON))
-        miniscore*=0.3
-      end
-      if target.effects[PBEffects::HyperBeam]>0
-        miniscore*=1.3
-      end
-      if target.effects[PBEffects::Yawn]>0
-        miniscore*=1.7
-      end
-      bestmove=bestMoveVsTarget(target,user,skill) # [maxdam,maxmove,maxprio,physorspec]
-      maxdam=bestmove[0]
-      if maxdam<(user.hp/4.0)
-        miniscore*=1.2
-      else
-        miniscore*=0.8
-        if maxdam>user.hp
-          miniscore*=0.1
-        end     
-      end
-      if user.turnCount<2
-        miniscore*=1.2
-      end
-      if target.pbHasAnyStatus?
-        miniscore*=1.2
-      end
-      if target.asleep?
-        miniscore*=1.3
-      end
-      if encoredIntoStatus(target)
-        miniscore*=1.5
-      end
-      if user.effects[PBEffects::Confusion]>0
-        miniscore*=0.2
-      end
-      if user.effects[PBEffects::LeechSeed]>=0 || user.effects[PBEffects::Attract]>=0
-        miniscore*=0.6
-      end
-      if pbHasPhazingMove?(target)
-        miniscore*=0.5
-      end
-      if user.hasActiveAbility?(:SIMPLE)
-        miniscore*=2
-      end
-      hasAlly = !target.allAllies.empty?
-      if hasAlly
-        miniscore*=0.7
-      end
-      if user.stages[:SPEED]<0
-        ministat=user.stages[:SPEED]
-        minimini=5*ministat
-        minimini+=100      
-        minimini/=100.0      
-        miniscore*=minimini
-      end
-      ministat=0
-      ministat+=target.stages[:ATTACK]
-      ministat+=target.stages[:SPECIAL_ATTACK]
-      ministat+=target.stages[:SPEED]
-      if ministat>0
-        minimini=(-5)*ministat
-        minimini+=100
-        minimini/=100.0
-        miniscore*=minimini
-      end
-      miniscore*=1.3 if target.moves.any? { |m| m&.healingMove? }
-      if userFasterThanTarget
-        miniscore*=1.5
-      end
-      roles = pbGetPokemonRole(user, target)
-      if roles.include?("Sweeper")
-        miniscore*=1.3
-      end
-      if user.frozen?
-        miniscore*=0.5
-      end
-      if user.paralyzed?
-        miniscore*=0.5
-      end
-      if user.hp==user.totalhp && ((user.hasActiveItem?(:FOCUSSASH) || user.hasActiveAbility?(:STURDY)) && 
-        !user.takesHailDamage? && !user.takesSandstormDamage?)
-        miniscore*=1.4
-      end
-      miniscore*=0.6 if target.moves.any? { |m| priorityAI(target,m,globalArray)>0 }
-      if target.hasActiveAbility?(:SPEEDBOOST)
-        miniscore*=0.6
-      end
+      oldscore = score
       specmove=user.moves.any? { |m| m&.specialMove?(m&.type) }
       if specmove && user.pbCanRaiseStatBySource?(:SPECIAL_ATTACK, move)
+        miniscore=100    
+        if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
+          miniscore*=1.3
+        end
+        if (user.hp.to_f)/user.totalhp>0.75
+          miniscore*=1.2
+        end
+        if (user.hp.to_f)/user.totalhp<0.33
+          miniscore*=0.3
+        end
+        if (user.hp.to_f)/user.totalhp<0.75 && (user.hasActiveAbility?(:EMERGENCYEXIT) || user.hasActiveAbility?(:WIMPOUT) || user.hasActiveItem?(:EJECTBUTTON))
+          miniscore*=0.3
+        end
+        if target.effects[PBEffects::HyperBeam]>0
+          miniscore*=1.3
+        end
+        if target.effects[PBEffects::Yawn]>0
+          miniscore*=1.7
+        end
+        bestmove=bestMoveVsTarget(target,user,skill) # [maxdam,maxmove,maxprio,physorspec]
+        maxdam=bestmove[0]
+        if maxdam<(user.hp/4.0)
+          miniscore*=1.2
+        else
+          miniscore*=0.8
+          if maxdam>user.hp
+            miniscore*=0.1
+          end     
+        end
+        if user.turnCount<2
+          miniscore*=1.2
+        end
+        if target.pbHasAnyStatus?
+          miniscore*=1.2
+        end
+        if target.asleep?
+          miniscore*=1.3
+        end
+        if encoredIntoStatus(target)
+          miniscore*=1.5
+        end
+        if user.effects[PBEffects::Confusion]>0
+          miniscore*=0.2
+        end
+        if user.effects[PBEffects::LeechSeed]>=0
+          miniscore*=0.6
+        end
+        if pbHasPhazingMove?(target)
+          miniscore*=0.5
+        end
+        if user.hasActiveAbility?(:SIMPLE)
+          miniscore*=2
+        end
+        hasAlly = !target.allAllies.empty?
+        if hasAlly
+          miniscore*=0.7
+        end
+        if user.stages[:SPEED]<0
+          ministat=user.stages[:SPEED]
+          minimini=5*ministat
+          minimini+=100      
+          minimini/=100.0      
+          miniscore*=minimini
+        end
+        ministat=0
+        ministat+=target.stages[:ATTACK]
+        ministat+=target.stages[:SPECIAL_ATTACK]
+        ministat+=target.stages[:SPEED]
+        if ministat>0
+          minimini=(-5)*ministat
+          minimini+=100
+          minimini/=100.0
+          miniscore*=minimini
+        end
+        miniscore*=1.3 if target.moves.any? { |m| m&.healingMove? }
+        if userFasterThanTarget
+          miniscore*=1.5
+        end
+        roles = pbGetPokemonRole(user, target)
+        if roles.include?("Sweeper")
+          miniscore*=1.3
+        end
+        if user.frozen?
+          miniscore*=0.5
+        end
+        if user.paralyzed?
+          miniscore*=0.5
+        end
+        if user.hp==user.totalhp && ((user.hasActiveItem?(:FOCUSSASH) || user.hasActiveAbility?(:STURDY)) && 
+          !user.takesHailDamage? && !user.takesSandstormDamage?)
+          miniscore*=1.4
+        end
+        miniscore*=0.6 if target.moves.any? { |m| priorityAI(target,m,globalArray)>0 }
+        if target.hasActiveAbility?(:SPEEDBOOST)
+          miniscore*=0.6
+        end
         miniscore/=100.0
         score*=miniscore
       end
 
-      miniscore=100
-      roles = pbGetPokemonRole(user, target)
-      if pbRoughStat(target,:SPECIAL_ATTACK,skill)<pbRoughStat(target,:ATTACK,skill)
-        if !(roles.include?("Physical Wall") || roles.include?("Special Wall"))
-          if userFasterThanTarget && (user.hp.to_f)/user.totalhp>0.75
-            miniscore*=1.3
-          elsif !userFasterThanTarget
-            miniscore*=0.7
+      if user.pbCanRaiseStatBySource?(:SPECIAL_DEFENSE, move)
+        miniscore=100
+        roles = pbGetPokemonRole(user, target)
+        if pbRoughStat(target,:SPECIAL_ATTACK,skill)<pbRoughStat(target,:ATTACK,skill)
+          if !(roles.include?("Physical Wall") || roles.include?("Special Wall"))
+            if userFasterThanTarget && (user.hp.to_f)/user.totalhp>0.75
+              miniscore*=1.3
+            elsif !userFasterThanTarget
+              miniscore*=0.7
+            end
           end
+          miniscore*=1.3
         end
-        miniscore*=1.3
-      end
-      if roles.include?("Physical Wall") || roles.include?("Special Wall")
-        miniscore*=1.3
-      end
-      if user.hasActiveItem?(:LEFTOVERS) || (user.hasActiveItem?(:BLACKSLUDGE) && user.pbHasType?(:POISON, true))
-        miniscore*=1.2
-      end
-      miniscore*=1.3 if user.moves.any? { |m| m&.healingMove? }
-      if user.pbHasMove?(:LEECHSEED)
-        miniscore*=1.3
-      end
-      if user.pbHasMove?(:PAINSPLIT)
-        miniscore*=1.2
-      end
-      miniscore=0 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
-      if user.hasActiveAbility?(:CONTRARY)
-        miniscore=0
-      end      
-      if target.hasActiveAbility?(:UNAWARE,false,mold_broken)
-        miniscore=1
-      end
-      if targetWillMove?(target, "spec")
-        if move.statusMove? && userFasterThanTarget && 
-          priorityAI(target,@battle.choices[target.index][2],globalArray)<1
+        if roles.include?("Physical Wall") || roles.include?("Special Wall")
+          miniscore*=1.3
+        end
+        if user.hasActiveItem?(:LEFTOVERS) || (user.hasActiveItem?(:BLACKSLUDGE) && user.pbHasType?(:POISON, true))
           miniscore*=1.2
         end
-      end
-      if user.pbCanRaiseStatBySource?(:SPECIAL_DEFENSE, move)
+        miniscore*=1.3 if user.moves.any? { |m| m&.healingMove? }
+        if user.pbHasMove?(:LEECHSEED)
+          miniscore*=1.3
+        end
+        if user.pbHasMove?(:PAINSPLIT)
+          miniscore*=1.2
+        end
+        miniscore=0 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
+        if user.hasActiveAbility?(:CONTRARY)
+          miniscore=0
+        end      
+        if target.hasActiveAbility?(:UNAWARE,false,mold_broken)
+          miniscore=1
+        end
+        if targetWillMove?(target, "spec")
+          if move.statusMove? && userFasterThanTarget && 
+            priorityAI(target,@battle.choices[target.index][2],globalArray)<1
+            miniscore*=1.2
+          end
+        end
         miniscore/=100.0
         score*=miniscore
       end
+
       hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && score > oldscore
         score*=2
       end
     #---------------------------------------------------------------------------
     when "RaiseUserSpAtkSpDefSpd1" # Quiver Dance
+      oldscore = score
       #spatk
-      miniscore=100    
-      if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
-        miniscore*=1.4
-      end
-      if (user.hp.to_f)/user.totalhp>0.75
-        miniscore*=1.3
-      end
-      if (user.hp.to_f)/user.totalhp<0.33
-        miniscore*=0.3
-      end
-      if (user.hp.to_f)/user.totalhp<0.75 && (user.hasActiveAbility?(:EMERGENCYEXIT) || user.hasActiveAbility?(:WIMPOUT) || user.hasActiveItem?(:EJECTBUTTON))
-        miniscore*=0.3
-      end
-      if target.effects[PBEffects::HyperBeam]>0
-        miniscore*=1.3
-      end
-      if target.effects[PBEffects::Yawn]>0
-        miniscore*=1.7
-      end
-      bestmove=bestMoveVsTarget(target,user,skill) # [maxdam,maxmove,maxprio,physorspec]
-      maxdam=bestmove[0]
-      if maxdam<(user.hp/4.0)
-        miniscore*=1.3
-      else
-        miniscore*=0.8
-        if maxdam>user.hp
-          miniscore*=0.1
-        end
-      end
-      if user.turnCount<2
-        miniscore*=1.3
-      end
-      if target.pbHasAnyStatus?
-        miniscore*=1.2
-      end
-      if target.asleep?
-        miniscore*=1.3
-      end
-      if encoredIntoStatus(target)
-        miniscore*=1.5
-      end
-      if user.effects[PBEffects::Confusion]>0
-        miniscore*=0.2
-      end
-      if user.effects[PBEffects::LeechSeed]>=0 || user.effects[PBEffects::Attract]>=0
-        miniscore*=0.6
-      end
-      if pbHasPhazingMove?(target)
-        miniscore*=0.5
-      end
-      if user.hasActiveAbility?(:SIMPLE)
-        miniscore*=2
-      end
-      hasAlly = !target.allAllies.empty?
-      if hasAlly
-        miniscore*=0.7
-      end
-      if user.stages[:SPEED]<0
-        ministat=user.stages[:SPEED]
-        minimini=5*ministat
-        minimini+=100      
-        minimini/=100.0      
-        miniscore*=minimini
-      end
-      ministat=0
-      ministat+=target.stages[:ATTACK]
-      ministat+=target.stages[:SPECIAL_ATTACK]
-      ministat+=target.stages[:SPEED]
-      if ministat>0
-        minimini=(-5)*ministat
-        minimini+=100
-        minimini/=100.0
-        miniscore*=minimini
-      end
-      miniscore*=1.3 if target.moves.any? { |m| m&.healingMove? }
-      if userFasterThanTarget
-        miniscore*=1.5
-      end
-      roles = pbGetPokemonRole(user, target)
-      if roles.include?("Sweeper")
-        miniscore*=1.3
-      end
-      if user.frozen?
-        miniscore*=0.5
-      end
-      if user.paralyzed?
-        miniscore*=0.5
-      end
-      if user.hp==user.totalhp && ((user.hasActiveItem?(:FOCUSSASH) || user.hasActiveAbility?(:STURDY)) && 
-        !user.takesHailDamage? && !user.takesSandstormDamage?)
-        miniscore*=1.4
-      end
-      miniscore*=0.6 if target.moves.any? { |m| priorityAI(target,m,globalArray)>0 }
-      if target.hasActiveAbility?(:SPEEDBOOST)
-        miniscore*=0.6
-      end
       specmove=user.moves.any? { |m| m&.specialMove?(m&.type) }
       if specmove && user.pbCanRaiseStatBySource?(:SPECIAL_ATTACK, move)
+        miniscore=100    
+        if (user.hasActiveAbility?(:DISGUISE) && user.form == 0) || user.effects[PBEffects::Substitute]>0
+          miniscore*=1.4
+        end
+        if (user.hp.to_f)/user.totalhp>0.75
+          miniscore*=1.3
+        end
+        if (user.hp.to_f)/user.totalhp<0.33
+          miniscore*=0.3
+        end
+        if (user.hp.to_f)/user.totalhp<0.75 && (user.hasActiveAbility?(:EMERGENCYEXIT) || user.hasActiveAbility?(:WIMPOUT) || user.hasActiveItem?(:EJECTBUTTON))
+          miniscore*=0.3
+        end
+        if target.effects[PBEffects::HyperBeam]>0
+          miniscore*=1.3
+        end
+        if target.effects[PBEffects::Yawn]>0
+          miniscore*=1.7
+        end
+        bestmove=bestMoveVsTarget(target,user,skill) # [maxdam,maxmove,maxprio,physorspec]
+        maxdam=bestmove[0]
+        if maxdam<(user.hp/4.0)
+          miniscore*=1.3
+        else
+          miniscore*=0.8
+          if maxdam>user.hp
+            miniscore*=0.1
+          end
+        end
+        if user.turnCount<2
+          miniscore*=1.3
+        end
+        if target.pbHasAnyStatus?
+          miniscore*=1.2
+        end
+        if target.asleep?
+          miniscore*=1.3
+        end
+        if encoredIntoStatus(target)
+          miniscore*=1.5
+        end
+        if user.effects[PBEffects::Confusion]>0
+          miniscore*=0.2
+        end
+        if user.effects[PBEffects::LeechSeed]>=0
+          miniscore*=0.6
+        end
+        if pbHasPhazingMove?(target)
+          miniscore*=0.5
+        end
+        if user.hasActiveAbility?(:SIMPLE)
+          miniscore*=2
+        end
+        hasAlly = !target.allAllies.empty?
+        if hasAlly
+          miniscore*=0.7
+        end
+        if user.stages[:SPEED]<0
+          ministat=user.stages[:SPEED]
+          minimini=5*ministat
+          minimini+=100      
+          minimini/=100.0      
+          miniscore*=minimini
+        end
+        ministat=0
+        ministat+=target.stages[:ATTACK]
+        ministat+=target.stages[:SPECIAL_ATTACK]
+        ministat+=target.stages[:SPEED]
+        if ministat>0
+          minimini=(-5)*ministat
+          minimini+=100
+          minimini/=100.0
+          miniscore*=minimini
+        end
+        miniscore*=1.3 if target.moves.any? { |m| m&.healingMove? }
+        if userFasterThanTarget
+          miniscore*=1.5
+        end
+        roles = pbGetPokemonRole(user, target)
+        if roles.include?("Sweeper")
+          miniscore*=1.3
+        end
+        if user.frozen?
+          miniscore*=0.5
+        end
+        if user.paralyzed?
+          miniscore*=0.5
+        end
+        if user.hp==user.totalhp && ((user.hasActiveItem?(:FOCUSSASH) || user.hasActiveAbility?(:STURDY)) && 
+          !user.takesHailDamage? && !user.takesSandstormDamage?)
+          miniscore*=1.4
+        end
+        miniscore*=0.6 if target.moves.any? { |m| priorityAI(target,m,globalArray)>0 }
+        if target.hasActiveAbility?(:SPEEDBOOST)
+          miniscore*=0.6
+        end
         miniscore/=100.0
         score*=miniscore
       end
 
       #spdef
-      miniscore=100
-      roles = pbGetPokemonRole(user, target)
-      if pbRoughStat(target,:SPECIAL_ATTACK,skill)<pbRoughStat(target,:ATTACK,skill)
-        if !(roles.include?("Physical Wall") || roles.include?("Special Wall"))
-          if userFasterThanTarget && (user.hp.to_f)/user.totalhp>0.75
-            miniscore*=1.3
-          elsif !userFasterThanTarget
-            miniscore*=0.7
+      if user.pbCanRaiseStatBySource?(:SPECIAL_DEFENSE, move)
+        miniscore=100
+        roles = pbGetPokemonRole(user, target)
+        if pbRoughStat(target,:SPECIAL_ATTACK,skill)<pbRoughStat(target,:ATTACK,skill)
+          if !(roles.include?("Physical Wall") || roles.include?("Special Wall"))
+            if userFasterThanTarget && (user.hp.to_f)/user.totalhp>0.75
+              miniscore*=1.3
+            elsif !userFasterThanTarget
+              miniscore*=0.7
+            end
           end
+          miniscore*=1.3
         end
-        miniscore*=1.3
-      end
-      if roles.include?("Physical Wall") || roles.include?("Special Wall")
-        miniscore*=1.3
-      end
-      if user.hasActiveItem?(:LEFTOVERS) || (user.hasActiveItem?(:BLACKSLUDGE) && user.pbHasType?(:POISON, true))
-        miniscore*=1.2
-      end
-      miniscore*=1.3 if user.moves.any? { |m| m&.healingMove? }
-      if user.pbHasMove?(:LEECHSEED)
-        miniscore*=1.3
-      end
-      if user.pbHasMove?(:PAINSPLIT)
-        miniscore*=1.2
-      end
-      miniscore=0 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
-      if user.hasActiveAbility?(:CONTRARY)
-        miniscore=0
-      end      
-      if target.hasActiveAbility?(:UNAWARE,false,mold_broken)
-        miniscore=1
-      end
-      if targetWillMove?(target, "spec")
-        if move.statusMove? && userFasterThanTarget && 
-          priorityAI(target,@battle.choices[target.index][2],globalArray)<1
+        if roles.include?("Physical Wall") || roles.include?("Special Wall")
+          miniscore*=1.3
+        end
+        if user.hasActiveItem?(:LEFTOVERS) || (user.hasActiveItem?(:BLACKSLUDGE) && user.pbHasType?(:POISON, true))
           miniscore*=1.2
         end
-      end
-      if user.pbCanRaiseStatBySource?(:SPECIAL_DEFENSE, move)
+        miniscore*=1.3 if user.moves.any? { |m| m&.healingMove? }
+        if user.pbHasMove?(:LEECHSEED)
+          miniscore*=1.3
+        end
+        if user.pbHasMove?(:PAINSPLIT)
+          miniscore*=1.2
+        end
+        miniscore=0 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
+        if user.hasActiveAbility?(:CONTRARY)
+          miniscore=0
+        end      
+        if target.hasActiveAbility?(:UNAWARE,false,mold_broken)
+          miniscore=1
+        end
+        if targetWillMove?(target, "spec")
+          if move.statusMove? && userFasterThanTarget && 
+            priorityAI(target,@battle.choices[target.index][2],globalArray)<1
+            miniscore*=1.2
+          end
+        end
         miniscore/=100.0
         score*=miniscore
       end
 
       #speed
-      miniscore=100
-      if user.stages[:SPECIAL_ATTACK]<0
-        ministat=user.stages[:SPECIAL_ATTACK]
-        minimini=5*ministat
-        minimini+=100
-        minimini/=100.0
-        miniscore*=minimini
-      end
-      if userFasterThanTarget
-        miniscore*=0.8
-      else
-        miniscore*=1.2
-        if ospeed<(aspeed*(3.0/2.0)) && @battle.field.effects[PBEffects::TrickRoom] == 0
-          miniscore*=1.2
-        end
-      end
-      if @battle.field.effects[PBEffects::TrickRoom]!=0
-        miniscore*=0.1
-      else
-        miniscore*=0.1 if target.moves.any? { |j| j&.id == :TRICKROOM }
-      end
-      miniscore*=0.5 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
-      if user.hasActiveAbility?(:CONTRARY)
-        miniscore=0
-      end      
-      if target.hasActiveAbility?(:UNAWARE,false,mold_broken)
-        miniscore=1
-      end
       if user.pbCanRaiseStatBySource?(:SPEED, move)
+        miniscore=100
+        if user.stages[:SPECIAL_ATTACK]<0
+          ministat=user.stages[:SPECIAL_ATTACK]
+          minimini=5*ministat
+          minimini+=100
+          minimini/=100.0
+          miniscore*=minimini
+        end
+        if userFasterThanTarget
+          miniscore*=0.8
+        else
+          miniscore*=1.2
+          if ospeed<(aspeed*(3.0/2.0)) && @battle.field.effects[PBEffects::TrickRoom] == 0
+            miniscore*=1.2
+          end
+        end
+        if @battle.field.effects[PBEffects::TrickRoom]!=0
+          miniscore*=0.1
+        else
+          miniscore*=0.1 if target.moves.any? { |j| j&.id == :TRICKROOM }
+        end
+        miniscore*=0.5 if target.moves.any? { |j| [:CLEARSMOG, :HAZE].include?(j&.id) }
+        if user.hasActiveAbility?(:CONTRARY)
+          miniscore=0
+        end      
+        if target.hasActiveAbility?(:UNAWARE,false,mold_broken)
+          miniscore=1
+        end
         miniscore/=100.0
         score*=miniscore
       end
       hasAlly = !target.allAllies.empty?
-      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut
+      if !hasAlly && move.statusMove? && @battle.choices[target.index][0] == :SwitchOut && score > oldscore
         score*=3
       end
     #---------------------------------------------------------------------------
     when "RaiseUserMainStats1" # Ancient Power
-      miniscore=100
-      miniscore*=2 
-      miniscore*=2 if user.hasActiveAbility?(:SIMPLE)
-      miniscore-=100
-      if move.addlEffect.to_f != 100
-        miniscore*=(move.addlEffect.to_f/100.0)
-        miniscore*=2 if user.hasActiveAbility?(:SERENEGRACE) || user.pbOwnSide.effects[PBEffects::Rainbow]>0
+      if user.pbCanRaiseStatBySource?(:ATTACK, move)  || user.pbCanRaiseStatBySource?(:SPECIAL_ATTACK, move)  ||
+         user.pbCanRaiseStatBySource?(:DEFENSE, move) || user.pbCanRaiseStatBySource?(:SPECIAL_DEFENSE, move) ||
+         user.pbCanRaiseStatBySource?(:SPEED, move)
+        miniscore=100
+        miniscore*=2 
+        miniscore*=2 if user.hasActiveAbility?(:SIMPLE)
+        miniscore-=100
+        addEffect = move.pbAdditionalEffectChance(user, target)
+        miniscore*=(addEffect/100.0) if addEffect != 100
+        miniscore = 1 if user.hasActiveAbility?(:SHEERFORCE)
+        miniscore+=100
+        miniscore/=100.0   
+        miniscore = ( 1.0 / miniscore ) - 0.5 if user.hasActiveAbility?(:CONTRARY)
+        score*=miniscore
       end
-      miniscore = 1 if user.hasActiveAbility?(:SHEERFORCE)
-      miniscore+=100
-      miniscore/=100.0   
-      miniscore = ( 1.0 / miniscore ) - 0.5 if user.hasActiveAbility?(:CONTRARY)
-      score*=miniscore
     #---------------------------------------------------------------------------
     when "RaiseUserMainStats1LoseThirdOfTotalHP" # Clangorous Soul
       if (user.hp <= user.totalhp / 2)
@@ -6107,11 +6144,9 @@ class Battle::AI
           hasAlly = !b.allAllies.empty?
           count += 1
           miniscore=100
+          oldmini=100
           if b.effects[PBEffects::Substitute]>0
             miniscore*=1.3
-          end
-          if !hasAlly && move.statusMove? && @battle.choices[barget.index][0] == :SwitchOut
-            miniscore*=2
           end
           if (b.hp.to_f)/b.totalhp>0.75
             miniscore*=1.1
@@ -6154,6 +6189,9 @@ class Battle::AI
           end
           if maxdam<0.12*b.hp
             miniscore*=0.2
+          end
+          if !hasAlly && move.statusMove? && @battle.choices[barget.index][0] == :SwitchOut && miniscore > oldmini
+            miniscore*=2
           end
           score*=miniscore
           miniscore=100

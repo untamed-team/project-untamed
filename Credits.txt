@@ -642,6 +642,14 @@ BlueEye007
 Lucidious89
 Poq
 
+Essentials-Unpackd:
+Aaron Patterson
+Andrew Kesterson
+Howard "SiCrane" Jeng
+Maruno
+ra101
+Rachel Wall
+
 Evolve from Party:
 eriedaberrie
 IndianAnimator
@@ -721,6 +729,9 @@ SpaceWestern
 ThatWelshOne_
 Ulithium_Dragon
 Vendily
+
+Moved Event Expanded:
+wrigty12
 
 Multi Exp Panel:
 Swdfm
@@ -927,7 +938,7 @@ And lastly, our thanks to
 
 
 
-YOU
+YOU for your interest and keeping us going!
 ====================
 
 Link to Mazah Region Fangame Discord
@@ -1226,3 +1237,8 @@ Version    = 1.1.0
 Essentials = 21.1
 Website    = https://reliccastle.com/resources/667/
 Credits    = ThatWelshOne_
+
+Name       = Essentials-Unpackd:
+Essentials = 20.1
+Website    = https://eeveeexpo.com/resources/1130/
+Credits    = Aaron Patterson, Andrew Kesterson, Howard "SiCrane" Jeng, Maruno, ra101, Rachel Wall

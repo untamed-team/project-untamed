@@ -3195,6 +3195,7 @@ end
 TILE_DISTANCE_FROM_PLAYER_TOLERANCE = 20
 MAPS_THAT_NEED_CULLING = [
   96, #Calojarro Exterior
+  26, #Route 2
 ]
 
 #hijacked the update method that causes lag on maps with lots of events: 003_Sprite_Character
@@ -3240,5 +3241,49 @@ class Game_Event < Game_Character
       end
 
     culling_event_update
+  end
+end
+
+#===============================================================================
+# Unpackd Tilesets
+#===============================================================================
+module Compiler
+  module_function
+
+  def unpackdTilesets
+    #detect OS
+    os = detectOS
+    #print os
+    case os
+    when "windows"
+      Console.echo_warn "Unpacking Tilesets"
+      #use unpackd.exe to extract tilesets.rxdata into YAML files when running the game
+      root_folder = RTP.getPath('.', "Game.ini")
+      system("start #{root_folder}\\unpackd.exe --extract --files tilesets")
+    when "mac"
+        #run unpackd for Mac
+        Console.echo_warn "Unpacking Tilesets"
+        system("start wine #{root_folder}\\unpackd.exe --extract --files tilesets")
+    when "linux"
+      print "report to main developer: OS is Linux"
+    when "unknown"
+      print "report to main developer: OS is Linux"
+    end #case os
+  end #def unpackdTilesets
+end #module Compiler
+
+#===============================================================================
+# Detect OS
+#===============================================================================
+def detectOS
+  case RUBY_PLATFORM
+  when /cygwin|mswin|mingw|bccwin|wince|emx/
+    return "windows"
+  when /darwin/
+    return "mac"
+  when /linux/
+    return "linux"
+  else
+    return "unknown"
   end
 end
