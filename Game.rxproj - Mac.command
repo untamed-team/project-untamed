@@ -1,10 +1,15 @@
-#!/bin/zsh
+#!/bin/bash
 
-# Move into the folder where this script is located (crucial when double-clicking in Finder)
-cd "$(dirname "$0")"
+cd "$(dirname "$0")" || exit
 
-# Combine tileset YAML files into Tilesets.rxdata (Wine automatically waits until finished)
-wine unpackd.exe --combine --files tilesets
+export GEM_HOME="$PWD/Essentials-Unpackd/vendor"
+export GEM_PATH="$PWD/Essentials-Unpackd/vendor"
+
+ruby -I"./Essentials-Unpackd/lib" "./Essentials-Unpackd/bin/unpackd" --combine --project "." --files tilesets
+
+echo ""
+read -p "Done! Press Enter to close..."
+
 
 # Launch Game.rxproj using the Wine environment's default Windows program (RPG Maker XP)
-wine start Game.rxproj
+#wine start Game.rxproj
