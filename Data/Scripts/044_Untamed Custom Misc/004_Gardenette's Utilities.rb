@@ -3253,17 +3253,17 @@ module Compiler
   def unpackdTilesets
     #detect OS
     os = detectOS
+    root_folder = RTP.getPath('.', "Game.ini")
     #print os
+    #use unpackd.exe to extract tilesets.rxdata into YAML files when running the game
     case os
     when "windows"
       Console.echo_warn "Unpacking Tilesets"
-      #use unpackd.exe to extract tilesets.rxdata into YAML files when running the game
-      root_folder = RTP.getPath('.', "Game.ini")
       system("start #{root_folder}\\unpackd.exe --extract --files tilesets")
     when "mac"
         #run unpackd for Mac
         Console.echo_warn "Unpacking Tilesets"
-        system("start wine #{root_folder}\\unpackd.exe --extract --files tilesets")
+        system("start #{root_folder}\\unpackd.app --extract --files tilesets")
     when "linux"
       print "report to main developer: OS is Linux"
     when "unknown"

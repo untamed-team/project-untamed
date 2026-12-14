@@ -1,4 +1,4 @@
-# See the documentation on the wiki to learn how to edit this file.
+﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [MOLLUCOTTA]
 BackSprite = 0,30
@@ -212,7 +212,7 @@ ShadowSize = 1
 #-------------------------------
 [FLITJITTER]
 BackSprite = 0,11
-FrontSprite = 5,15
+FrontSprite = -2,15
 ShadowX = -4
 ShadowSize = 2
 #-------------------------------
@@ -511,8 +511,14 @@ ShadowX = 0
 ShadowSize = 2
 #-------------------------------
 [FRIZZARD]
-BackSprite = 0,20
-FrontSprite = 0,24
+BackSprite = 0,12
+FrontSprite = 0,17
+ShadowX = 0
+ShadowSize = 3
+#-------------------------------
+[FRIZZARD,1]
+BackSprite = 0,12
+FrontSprite = 0,17
 ShadowX = 0
 ShadowSize = 2
 #-------------------------------
@@ -571,26 +577,26 @@ ShadowX = 0
 ShadowSize = 2
 #-------------------------------
 [CROMEN]
-BackSprite = 0,20
-FrontSprite = 0,24
+BackSprite = 0,29
+FrontSprite = -2,29
 ShadowX = 0
 ShadowSize = 2
 #-------------------------------
 [CORVOYANT]
 BackSprite = 0,20
-FrontSprite = 0,24
+FrontSprite = -5,19
 ShadowX = 0
 ShadowSize = 2
 #-------------------------------
 [CAWMADAME]
 BackSprite = 0,20
-FrontSprite = 0,24
+FrontSprite = 0,17
 ShadowX = 0
-ShadowSize = 2
+ShadowSize = 3
 #-------------------------------
 [ELEGOOP]
-BackSprite = 0,20
-FrontSprite = 0,24
+BackSprite = 0,27
+FrontSprite = 0,28
 ShadowX = 0
 ShadowSize = 2
 #-------------------------------
@@ -643,16 +649,16 @@ ShadowX = 0
 ShadowSize = 2
 #-------------------------------
 [DUNSPARCE]
-BackSprite = 0,20
-FrontSprite = 0,24
+BackSprite = 0,34
+FrontSprite = 0,32
 ShadowX = 0
 ShadowSize = 2
 #-------------------------------
 [DUNSENDED]
-BackSprite = 0,20
-FrontSprite = 0,24
+BackSprite = 0,8
+FrontSprite = -6,6
 ShadowX = 0
-ShadowSize = 2
+ShadowSize = 3
 #-------------------------------
 [M_MUDBRAY]
 BackSprite = 0,20
@@ -703,16 +709,16 @@ ShadowX = 0
 ShadowSize = 2
 #-------------------------------
 [BOWLLO]
-BackSprite = 0,20
-FrontSprite = 0,24
+BackSprite = 0,17
+FrontSprite = -4,29
 ShadowX = 0
 ShadowSize = 2
 #-------------------------------
 [DUPEDILLO]
-BackSprite = 0,20
-FrontSprite = 0,24
+BackSprite = 0,15
+FrontSprite = -8,17
 ShadowX = 0
-ShadowSize = 2
+ShadowSize = 3
 #-------------------------------
 [MELUMUSE]
 BackSprite = 0,20
@@ -806,15 +812,15 @@ ShadowSize = 2
 #-------------------------------
 [M_CRABRAWLER]
 BackSprite = 0,20
-FrontSprite = 0,24
+FrontSprite = -4,22
 ShadowX = 0
-ShadowSize = 2
+ShadowSize = 3
 #-------------------------------
 [CRUSTANG]
-BackSprite = 0,20
-FrontSprite = 0,24
+BackSprite = 0,13
+FrontSprite = -1,13
 ShadowX = 0
-ShadowSize = 2
+ShadowSize = 3
 #-------------------------------
 [BUNNELBY]
 BackSprite = 0,24
@@ -829,8 +835,8 @@ ShadowX = 0
 ShadowSize = 1
 #-------------------------------
 [FEEBAS]
-BackSprite = 0,0
-FrontSprite = 0,0
+BackSprite = 0,26
+FrontSprite = 0,27
 ShadowX = 0
 ShadowSize = 1
 #-------------------------------
@@ -881,3 +887,231 @@ BackSprite = 0,0
 FrontSprite = 0,0
 ShadowX = 0
 ShadowSize = 1
+#-------------------------------
+[M_BURMY]
+BackSprite = 0,12
+FrontSprite = 0,26
+ShadowX = 0
+ShadowSize = 2
+#-------------------------------
+[CACNEA]
+BackSprite = 0,29
+FrontSprite = 0,33
+ShadowX = 0
+ShadowSize = 2
+#-------------------------------
+[CACTURNE]
+BackSprite = 0,13
+FrontSprite = 0,17
+ShadowX = 0
+ShadowSize = 2
+#-------------------------------
+[CAMERUPT]
+BackSprite = 0,8
+FrontSprite = 0,21
+ShadowX = 0
+ShadowSize = 2
+#-------------------------------
+[CAMERUPT,1]
+BackSprite = 0,7
+FrontSprite = 0,18
+ShadowX = 0
+ShadowSize = 2
+#-------------------------------
+[CARBINK]
+BackSprite = 0,43
+FrontSprite = 0,33
+ShadowX = 0
+ShadowSize = 2
+#-------------------------------
+[CASTFORM]
+BackSprite = 0,15
+FrontSprite = 3,31
+ShadowX = 0
+ShadowSize = 1
+#-------------------------------
+[CASTFORM,1]
+BackSprite = 0,15
+FrontSprite = 1,20
+ShadowX = 0
+ShadowSize = 1
+#-------------------------------
+[CASTFORM,2]
+BackSprite = 0,13
+FrontSprite = 1,21
+ShadowX = 0
+ShadowSize = 1
+#-------------------------------
+[CASTFORM,3]
+BackSprite = 0,12
+FrontSprite = 1,21
+ShadowX = 0
+ShadowSize = 1
+#-------------------------------
+[CENTISKORCH]
+BackSprite = 0,16
+FrontSprite = 0,16
+ShadowX = 0
+ShadowSize = 2
+#-------------------------------
+[CHIMECHO]
+BackSprite = 0,10
+FrontSprite = 0,18
+ShadowX = 0
+ShadowSize = 1
+#-------------------------------
+[CHINGLING]
+BackSprite = 0,16
+FrontSprite = 2,28
+ShadowX = 0
+ShadowSize = 1
+#-------------------------------
+[CLAYDOL]
+BackSprite = 0,24
+FrontSprite = 0,14
+ShadowX = 0
+ShadowSize = 2
+#-------------------------------
+[CLOBBOPUS]
+BackSprite = 0,15
+FrontSprite = 0,30
+ShadowX = 0
+ShadowSize = 1
+#-------------------------------
+[CONKELDURR]
+BackSprite = 0,11
+FrontSprite = 0,25
+ShadowX = 0
+ShadowSize = 2
+#-------------------------------
+[DELCATTY]
+BackSprite = 0,9
+FrontSprite = 0,24
+ShadowX = 0
+ShadowSize = 2
+#-------------------------------
+[M_DITTO]
+BackSprite = 0,29
+FrontSprite = 0,33
+ShadowX = 0
+ShadowSize = 2
+#-------------------------------
+[DRUDDIGON]
+BackSprite = 0,8
+FrontSprite = 0,18
+ShadowX = 0
+ShadowSize = 2
+#-------------------------------
+[EELEKTRIK]
+BackSprite = 0,21
+FrontSprite = -2,17
+ShadowX = 0
+ShadowSize = 2
+#-------------------------------
+[EELEKTROSS]
+BackSprite = 0,25
+FrontSprite = -6,19
+ShadowX = 0
+ShadowSize = 2
+#-------------------------------
+[EEVEE]
+BackSprite = 0,24
+FrontSprite = 1,30
+ShadowX = 0
+ShadowSize = 1
+#-------------------------------
+[EKANS]
+BackSprite = 0,26
+FrontSprite = 0,29
+ShadowX = 0
+ShadowSize = 2
+#-------------------------------
+[M_EKANS]
+BackSprite = 0,25
+FrontSprite = 0,27
+ShadowX = 0
+ShadowSize = 2
+#-------------------------------
+[ELECTABUZZ]
+BackSprite = 0,9
+FrontSprite = 0,23
+ShadowX = 0
+ShadowSize = 2
+#-------------------------------
+[ELECTIVIRE]
+BackSprite = 0,7
+FrontSprite = 0,16
+ShadowX = 0
+ShadowSize = 2
+#-------------------------------
+[ELEKID]
+BackSprite = 0,15
+FrontSprite = 4,30
+ShadowX = 0
+ShadowSize = 1
+#-------------------------------
+[ELGYEM]
+BackSprite = 0,12
+FrontSprite = 0,25
+ShadowX = 0
+ShadowSize = 1
+#-------------------------------
+[ELTTAR]
+BackSprite = 0,16
+FrontSprite = 0,18
+ShadowX = 0
+ShadowSize = 3
+#-------------------------------
+[ESPEON]
+BackSprite = 0,28
+FrontSprite = 0,25
+ShadowX = 0
+ShadowSize = 2
+#-------------------------------
+[AMAURA]
+BackSprite = 0,27
+FrontSprite = 0,22
+ShadowX = 0
+ShadowSize = 2
+#-------------------------------
+[AURORUS]
+BackSprite = 0,4
+FrontSprite = 0,9
+ShadowX = 0
+ShadowSize = 3
+#-------------------------------
+[FALINKS]
+BackSprite = 0,40
+FrontSprite = 0,26
+ShadowX = 0
+ShadowSize = 3
+#-------------------------------
+[FINNEON]
+BackSprite = 0,17
+FrontSprite = 0,28
+ShadowX = 0
+ShadowSize = 2
+#-------------------------------
+[FLAAFFY]
+BackSprite = 0,11
+FrontSprite = 0,25
+ShadowX = 0
+ShadowSize = 2
+#-------------------------------
+[FLAREON]
+BackSprite = 0,24
+FrontSprite = 0,23
+ShadowX = 0
+ShadowSize = 2
+#-------------------------------
+[FLYGON]
+BackSprite = 0,7
+FrontSprite = 0,17
+ShadowX = 0
+ShadowSize = 3
+#-------------------------------
+[FLYGON,1]
+BackSprite = 0,0
+FrontSprite = 0,0
+ShadowX = 0
+ShadowSize = 2
