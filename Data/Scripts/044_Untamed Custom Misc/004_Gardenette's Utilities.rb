@@ -3251,23 +3251,48 @@ module Compiler
   module_function
 
   def unpackdTilesets
-    #detect OS
     os = detectOS
     root_folder = RTP.getPath('.', "Game.ini")
-    #print os
-    #use unpackd.exe to extract tilesets.rxdata into YAML files when running the game
+
     case os
     when "windows"
       Console.echo_warn "Unpacking Tilesets"
-      system("start #{root_folder}\\unpackd.exe --extract --files tilesets")
+      if ENV['WINEPREFIX'] || File.exist?("Z:\\usr\\bin\\ruby")
+        # Running inside Porting Kit / Wine on macOS: escape to host macOS Ruby via Z:\
+        unix_root = root_folder.gsub("\\", "/").sub(/^Z:/i, "")
+        unpackd_dir = "#{unix_root}/Essentials-Unpackd"
+        cmd = "GEM_HOME=\"#{unpackd_dir}/vendor\" GEM_PATH=\"#{unpackd_dir}/vendor\" " \
+            "ruby -I\"#{unpackd_dir}/lib\" \"#{unpackd_dir}/bin/unpackd\" " \
+            "--extract --project \"#{unix_root}\" --files tilesets"
+
+        system("start /b Z:\\bin\\sh -c #{cmd.inspect}")
+      else
+        # Native Windows
+        system("start \"\" \"#{root_folder}\\unpackd.exe\" --extract --files tilesets")
+      end
+
     when "mac"
-        #run unpackd for Mac
-        Console.echo_warn "Unpacking Tilesets"
-        system("start #{root_folder}\\unpackd.app --extract --files tilesets")
+      # Native macOS (e.g., MKXP-Z)
+      Console.echo_warn "Unpacking Tilesets"
+      unpackd_dir = File.join(root_folder, "Essentials-Unpackd")
+      env = {
+        "GEM_HOME" => File.join(unpackd_dir, "vendor"),
+        "GEM_PATH" => File.join(unpackd_dir, "vendor")
+      }
+      system(
+        env,
+        "ruby",
+        "-I#{File.join(unpackd_dir, 'lib')}",
+        File.join(unpackd_dir, "bin", "unpackd"),
+        "--extract",
+        "--project", root_folder,
+        "--files", "tilesets"
+      )
+
     when "linux"
       print "report to main developer: OS is Linux"
     when "unknown"
-      print "report to main developer: OS is Linux"
+      print "report to main developer: OS is Unknown"
     end #case os
   end #def unpackdTilesets
 end #module Compiler
