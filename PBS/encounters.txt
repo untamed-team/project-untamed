@@ -36,6 +36,16 @@ Land,21
     10,WRENNER,7,9
     5,M_EKANS,9,11
 #-------------------------------
+[029] # Route 3
+Land,21
+    20,M_EKANS,15,17
+    15,AVEOR,15,16
+    25,MINGOT,14,15
+    15,SPOINK,14,16
+    10,BOWLLO,14,15
+    10,CAFECARACHA,14,16
+    5,AUDINO,15,16
+#-------------------------------
 [031] # Monarca
 Land,21
     30,MINIMELO,7,9
@@ -68,6 +78,11 @@ Cave,5
     20,WOOBAT,8,10
     10,CHICATTA,10,11
     10,M_ROSELIA,9,11
+#-------------------------------
+[039] # Melolado
+Land,5
+    90,M_VANILLITE,12,14
+    10,LICKITUNG,13,14
 #-------------------------------
 [048] # Route 1
 Land,21
