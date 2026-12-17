@@ -9,14 +9,14 @@
   - Use-SeaRework
   - Waterfall Rework
   - Waterfall Rework Bottom
-  battleback_name: Arid
+  battleback_name: ''
   fog_blend_type: 0
   fog_hue: 0
   fog_name: ''
-  fog_opacity: 64
+  fog_opacity: 0
   fog_sx: 0
   fog_sy: 0
-  fog_zoom: 200
+  fog_zoom: 0
   id: 1
   name: Outside
   panorama_hue: 0
@@ -637,18 +637,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 2
   name: Credits
-  panorama_hue: 0
-  panorama_name: credits1
   passages: !ruby/object:Table
     dim: 1
     x: 4400
@@ -1502,18 +1492,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 3
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -1614,18 +1594,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 4
   name: CenterMart
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 1576
@@ -1951,18 +1921,8 @@
   - UT-WaterfallOneWide2
   - UT-WaterfallDoubleWide
   - UT-WaterCliff Pond w 2rock
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 5
   name: Outdoor
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 4392
@@ -2816,18 +2776,8 @@
   - Flowers2
   - Flowers3
   - AutotilesWaves
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 6
   name: NIGHT-Outdoor
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 3384
@@ -3492,18 +3442,8 @@
   - Flowers3
   - grass and sand autotile - lightbulb
   - Flowers4
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 7
   name: Outdoors Gen 4
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 3384
@@ -4168,18 +4108,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 8
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -4280,18 +4210,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 9
   name: Ceiba Lab
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 784
@@ -4467,18 +4387,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 10
   name: NIGHT-Ceiba Lab
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 632
@@ -4627,18 +4537,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 11
   name: (WIP)IndoorTileset
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 4648
@@ -5540,18 +5440,8 @@
   - UT-WaterPondAni
   - water shine
   - Use-ShoreTiles
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 12
   name: Hacienda
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 4128
@@ -6354,18 +6244,8 @@
   - Flowers2
   - Flowers3
   - Waterfall
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 13
   name: SanCerigold
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 3808
@@ -7108,18 +6988,8 @@
   - Flowers2
   - Flowers3
   - Waterfall
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 14
   name: SanCerigold-Night
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 3808
@@ -7862,18 +7732,8 @@
   - Flowers2
   - Flowers3
   - Waterfall
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 15
   name: SanGraveyard
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 3192
@@ -8502,18 +8362,8 @@
   - Flowers2
   - Flowers3
   - Waterfall
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 16
   name: SanGraveyard-Night
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 3192
@@ -9142,18 +8992,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 17
   name: GymGhost Interior
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 1536
@@ -9470,18 +9310,8 @@
   - Flowers2
   - Flowers3
   - UT-WaterPondAni
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 18
   name: Sanctuary
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 3128
@@ -10098,18 +9928,8 @@
   - Use-SeaRework
   - Use-WalkableShallows
   - Waterfall
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 19
   name: Calojarro
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 4120
@@ -10912,18 +10732,8 @@
   - Waterfall Rework Bottom
   - Waterfall Rework Crest
   - Waterfall Rework
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 20
   name: Route2
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 3192
@@ -11552,18 +11362,8 @@
   - UT-WaterCliff Pond2-1 test
   - UT-WaterPondAni
   - UT-WaterfallDoubleWide
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 21
   name: Caliendoro Ranch
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 4464
@@ -12429,18 +12229,8 @@
   - Waterfall Rework Bottom
   - Waterfall Rework Crest
   - Waterfall Rework
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 22
   name: Forest
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 3192
@@ -13069,18 +12859,8 @@
   - Waterfall Rework Crest
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 23
   name: Butterfly Overlook
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 4024
@@ -13869,10 +13649,10 @@
   fog_blend_type: 0
   fog_hue: 0
   fog_name: ''
-  fog_opacity: 64
+  fog_opacity: 0
   fog_sx: 0
   fog_sy: 0
-  fog_zoom: 200
+  fog_zoom: 0
   id: 24
   name: Ice Cream Factory
   panorama_hue: 0
@@ -14508,18 +14288,8 @@
   - UT-WaterfallDoubleWide
   - UT-WaterPondAni
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 25
   name: Caves
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 2232
@@ -14968,18 +14738,8 @@
   - BikeSlope
   - Grass
   - UT-WaterPondAni
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 26
   name: Ferrera-Desert
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 2688
@@ -15512,18 +15272,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 27
   name: CalojarroInteriors
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 3216
@@ -16155,18 +15905,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 28
   name: RanchInteriors
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 4648
@@ -17068,18 +16808,8 @@
   - SandWithPath
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 29
   name: Route 6
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 2592
@@ -17594,18 +17324,8 @@
   - UT-SideWaterfall E2W
   - UT-WaterPondAni
   - UT-WaterfallDoubleWide
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: The Moving Underwater tile
-  fog_opacity: 60
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 100
   id: 30
   name: CavesDeep
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 3168
@@ -18228,18 +17948,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 31
   name: OLD indoor tileset
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 5632
@@ -19324,18 +19034,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 32
   name: CanyonTemple
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 1576
@@ -19661,18 +19361,8 @@
   - Use-SeaRework
   - Use-WalkableShallows
   - DirtIntoAsphalt
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 33
   name: Calojarro Rework
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 6880
@@ -20991,18 +20681,8 @@
   - UT-WaterfallDoubleWide
   - UT-WaterCliff Pond w 2rock
   - UT-WaterPondAni
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 34
   name: Route 4
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 4072
@@ -21796,18 +21476,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: Route3Cave
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 35
   name: Scrapyard Interiors
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 704
@@ -21968,18 +21638,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 36
   name: Ferrera Interiors
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 1000
@@ -22197,18 +21857,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 37
   name: ContestHall
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 888
@@ -22405,18 +22055,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 38
   name: Shady Shuckle
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 632
@@ -22565,18 +22205,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 39
   name: Greenhouse
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 1008
@@ -22794,18 +22424,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 40
   name: Ferrera Herb Shop
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 1008
@@ -23023,18 +22643,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 41
   name: Melolado Interior
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 520
@@ -23162,18 +22772,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 42
   name: CalojarroInteriors-Hotel
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 3216
@@ -23805,18 +23405,8 @@
   - Use-SeaRework
   - Use-WalkableShallows
   - DirtIntoAsphalt
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 43
   name: Calojarro Thalia Beach
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 6880
@@ -25135,18 +24725,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 360
-  fog_name: ''
-  fog_opacity: 35
-  fog_sx: 6
-  fog_sy: 6
-  fog_zoom: 100
   id: 44
   name: Dive Tile FreshWater
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 3168
@@ -25769,18 +25349,8 @@
   - Use-ShoreTiles
   - Use-WalkableShallows
   - water shine
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 45
   name: Beach
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 4392
@@ -26634,18 +26204,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 46
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -26746,18 +26306,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 47
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -26858,18 +26408,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 48
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -26970,18 +26510,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 49
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -27082,18 +26612,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 50
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -27194,18 +26714,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 51
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -27306,18 +26816,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 52
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -27418,18 +26918,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 53
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -27530,18 +27020,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 54
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -27642,18 +27122,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 55
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -27754,18 +27224,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 56
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -27866,18 +27326,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 57
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -27978,18 +27428,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 58
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -28090,18 +27530,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 59
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -28202,18 +27632,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 60
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -28314,18 +27734,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 61
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -28426,18 +27836,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 62
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -28538,18 +27938,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 63
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -28650,18 +28040,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 64
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -28762,18 +28142,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 65
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -28874,18 +28244,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 66
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -28986,18 +28346,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 67
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -29098,18 +28448,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 68
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -29210,18 +28550,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 69
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -29322,18 +28652,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 70
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -29434,18 +28754,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 71
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -29546,18 +28856,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 72
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -29658,18 +28958,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 73
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -29770,18 +29060,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 74
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -29882,18 +29162,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 75
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -29994,18 +29264,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 76
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -30106,18 +29366,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 77
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -30218,18 +29468,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 78
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -30330,18 +29570,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 79
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -30442,18 +29672,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 80
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -30554,18 +29774,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 81
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -30666,18 +29876,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 82
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -30778,18 +29978,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 83
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -30890,18 +30080,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 84
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -31002,18 +30182,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 85
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -31114,18 +30284,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 86
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -31226,18 +30386,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 87
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -31338,18 +30488,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 88
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -31450,18 +30590,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 89
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -31562,18 +30692,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 90
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -31674,18 +30794,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 91
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -31786,18 +30896,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 92
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -31898,18 +30998,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 93
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -32010,18 +31100,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 94
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -32122,18 +31202,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 95
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -32234,18 +31304,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 96
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -32346,18 +31406,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 97
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -32458,18 +31508,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 98
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -32570,18 +31610,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 99
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
@@ -32682,18 +31712,8 @@
   - ''
   - ''
   - ''
-  battleback_name: ''
-  fog_blend_type: 0
-  fog_hue: 0
-  fog_name: ''
-  fog_opacity: 64
-  fog_sx: 0
-  fog_sy: 0
-  fog_zoom: 200
   id: 100
   name: ''
-  panorama_hue: 0
-  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 384
