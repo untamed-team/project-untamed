@@ -1,10 +1,23 @@
 require 'fileutils'
 
-# Minimal RGSS stubs so standalone Ruby can unmarshal and re-marshal Tilesets.rxdata
 module RPG
   class Tileset
     attr_accessor :id, :name, :tileset_name, :autotile_names
     attr_accessor :passages, :priorities, :terrain_tags
+
+    # Return a fresh copy with instance variables initialized in a fixed order
+    # so Marshal.dump always outputs identical bytes for unchanged tilesets.
+    def canonical_copy
+      copy = self.class.new
+      copy.id             = @id
+      copy.name           = @name
+      copy.tileset_name   = @tileset_name
+      copy.autotile_names = @autotile_names
+      copy.passages       = @passages
+      copy.priorities     = @priorities
+      copy.terrain_tags   = @terrain_tags
+      copy
+    end
   end
 end
 
@@ -41,22 +54,20 @@ when '--split'
 
   tilesets = File.open(RXDATA_FILE, 'rb') { |f| Marshal.load(f) }
   tilesets.each_with_index do |tileset, index|
-    next if tileset.nil? # Index 0 is always nil in RMXP
+    next if tileset.nil?
 
     safe_name = tileset.name.gsub(/[^0-9A-Za-z.\-]/, '_')
     filename  = format('%03d_%s.rxdata', index, safe_name)
     filepath  = File.join(SPLIT_DIR, filename)
     expected_files << filepath
 
-    new_bytes = Marshal.dump(tileset)
-    # Only write if the file doesn't exist or its contents actually changed
+    new_bytes = Marshal.dump(tileset.canonical_copy)
     if !File.exist?(filepath) || File.binread(filepath) != new_bytes
       File.binwrite(filepath, new_bytes)
       puts "Updated #{filepath}"
     end
   end
 
-  # Remove leftover files if a tileset was deleted or renamed in RMXP
   Dir.glob(File.join(SPLIT_DIR, '*.rxdata')).each do |existing|
     unless expected_files.include?(existing)
       File.delete(existing)
@@ -74,7 +85,7 @@ when '--combine'
   tilesets = [nil]
   Dir.glob(File.join(SPLIT_DIR, '*.rxdata')).sort.each do |filepath|
     tileset = File.open(filepath, 'rb') { |f| Marshal.load(f) }
-    tilesets[tileset.id] = tileset
+    tilesets[tileset.id] = tileset.canonical_copy
   end
 
   new_bytes = Marshal.dump(tilesets)
