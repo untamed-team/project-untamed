@@ -234,8 +234,8 @@ class Game_Map
 			common_event.update
 		end
 		# Update fog
-		@fog_ox -= @fog_sx / 8.0
-		@fog_oy -= @fog_sy / 8.0
+		@fog_ox -= (@fog_sx || 0) / 8.0
+		@fog_oy -= (@fog_sy || 0) / 8.0
 		if @fog_tone_duration >= 1
 			d = @fog_tone_duration
 			target = @fog_tone_target

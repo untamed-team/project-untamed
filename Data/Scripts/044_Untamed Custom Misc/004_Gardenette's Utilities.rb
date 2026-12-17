@@ -3251,6 +3251,8 @@ module Compiler
   module_function
 
   def unpackdTilesets
+    Console.echo_warn "Skipping using Essentials-Unpackd"
+    return
     os = detectOS
     root_folder = RTP.getPath('.', "Game.ini")
 

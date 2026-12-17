@@ -3,23 +3,36 @@ require 'fileutils'
 module RPG
   class Tileset
     attr_accessor :id, :name, :tileset_name, :autotile_names
+    attr_accessor :panorama_name, :panorama_hue
+    attr_accessor :fog_name, :fog_hue, :fog_opacity, :fog_blend_type
+    attr_accessor :fog_zoom, :fog_sx, :fog_sy
+    attr_accessor :battleback_name
     attr_accessor :passages, :priorities, :terrain_tags
 
-    # Return a fresh copy with instance variables initialized in a fixed order
-    # so Marshal.dump always outputs identical bytes for unchanged tilesets.
     def canonical_copy
       copy = self.class.new
-      copy.id             = @id
-      copy.name           = @name
-      copy.tileset_name   = @tileset_name
-      copy.autotile_names = @autotile_names
-      copy.passages       = @passages
-      copy.priorities     = @priorities
-      copy.terrain_tags   = @terrain_tags
+      copy.id              = @id
+      copy.name            = @name
+      copy.tileset_name    = @tileset_name
+      copy.autotile_names  = @autotile_names
+      copy.panorama_name   = @panorama_name
+      copy.panorama_hue    = @panorama_hue
+      copy.fog_name        = @fog_name
+      copy.fog_hue         = @fog_hue
+      copy.fog_opacity     = @fog_opacity
+      copy.fog_blend_type  = @fog_blend_type
+      copy.fog_zoom        = @fog_zoom
+      copy.fog_sx          = @fog_sx
+      copy.fog_sy          = @fog_sy
+      copy.battleback_name = @battleback_name
+      copy.passages        = @passages
+      copy.priorities      = @priorities
+      copy.terrain_tags    = @terrain_tags
       copy
     end
   end
 end
+
 
 class Table
   def initialize(x, y = 1, z = 1)
