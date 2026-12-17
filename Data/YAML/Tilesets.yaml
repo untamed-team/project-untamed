@@ -13635,8 +13635,18 @@
   - SnowPath
   - DeepSnowOnSnow
   - Deep Snow Auto Tile
+  battleback_name: ''
+  fog_blend_type: 0
+  fog_hue: 0
+  fog_name: ''
+  fog_opacity: 0
+  fog_sx: 0
+  fog_sy: 0
+  fog_zoom: 0
   id: 24
   name: Ice Cream Factory
+  panorama_hue: 0
+  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 3208
@@ -13709,7 +13719,7 @@
       000f 000f 000f 000f 000f 0000 0000 000f 000f 000f 000f 000f 000f 000f 000f 000f
       000f 000f 000f 000f 000f 000f 000f 000f 000f 000f 000f 000f 0000 0000 0000 0000
       0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
-      000f 0000 000f 0000 0000 0000 0000 0000 0000 0000 0000 0000 000f 000f 000f 0000
+      000f 0000 000f 0000 0000 0000 0000 0000 0000 0000 0000 000f 000f 000f 000f 0000
       000f 000f 000f 000f 0000 000f 000f 0000 000f 000f 000f 000f 000f 0000 0000 0000
       000f 0000 000f 0000 0000 000f 0000 0000 000f 0000 000f 000f 000f 000f 000f 0000
       000f 000f 000f 000f 000f 000f 000f 000f 000f 000f 000f 000f 000f 000f 000f 000f
@@ -15252,8 +15262,18 @@
   - ''
   - ''
   - ''
+  battleback_name: ''
+  fog_blend_type: 0
+  fog_hue: 0
+  fog_name: ''
+  fog_opacity: 0
+  fog_sx: 0
+  fog_sy: 0
+  fog_zoom: 0
   id: 27
   name: CalojarroInteriors
+  panorama_hue: 0
+  panorama_name: ''
   passages: !ruby/object:Table
     dim: 1
     x: 3216
