@@ -1,0 +1,6 @@
+#!/bin/sh
+set -e
+
+if [ -d "Data/Tilesets_Split" ]; then
+  sh tools/run_tileset.sh --combine
+fi
