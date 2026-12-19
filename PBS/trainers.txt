@@ -299,8 +299,14 @@ Pokemon = FLABEBE,9
 #-------------------------------
 [LASS,Juju,100]
 LoseText = Aren't my Pokémon so cute?
-Pokemon = SKIDDO,8
-Pokemon = FLABEBE,9
+Pokemon = FLABEBE,8
+    Moves = FAIRYWIND,VINEWHIP,CALMMIND
+    Ability = FLOWERVEIL
+    Nature = BOLD
+Pokemon = M_EKANS,9
+    Moves = POISONSTING,LEER,BITE
+    Ability = RATTLED
+    Nature = IMPISH
 #Area=Route2_M
 #-------------------------------
 [LASS,Juju,200]
@@ -349,8 +355,17 @@ Pokemon = WRENNER,9
 [TOURIST_M,William,100]
 LoseText = She will come back. She always does.
 Pokemon = TECHUPPI,7
-Pokemon = BUNNELBY,8
+    Moves = BITE,TACKLE,LEER,HOWL
+    Ability = ANGERPOINT
+    Nature = JOLLY
+Pokemon = PUMPKABOO,8
+    Moves = ASTONISH,ABSORB,SCARYFACE,CURSE
+    Ability = FRISK
+    Nature = RELAXED
 Pokemon = WRENNER,9
+    Moves = PECK,QUICKATTACK,SANDTOMB
+    Ability = RUNAWAY
+    Nature = IMPISH
 #Area=Route2_M
 #-------------------------------
 [TOURIST_M,William,200]
@@ -369,14 +384,19 @@ Pokemon = GOHILA,10
 LoseText = Wait, I lost?
 Pokemon = LEDYBA,9
 Pokemon = BUDEW,10
-    Moves = SPIKES,SLEEPPOWDER,SYNTHESIS,SWORDSDANCE
+    Moves = SPIKES,STUNSPORE,SYNTHESIS,SWORDSDANCE
 #Area=Route2_M
 #-------------------------------
 [LAD,Rainer,100]
 LoseText = Wait, I lost?
-Pokemon = LEDYBA,9
-Pokemon = BUDEW,10
-    Moves = SPIKES,SLEEPPOWDER,SYNTHESIS,SWORDSDANCE
+Pokemon = BUDEW,9
+    Moves = SPIKES,STUNSPORE,ABSORB,WATERSPORT
+    Ability = POISONPOINT
+    Nature = CALM
+Pokemon = LOTAD,10
+    Moves = ABSORB,BUBBLE,RAINDANCE,ICYWIND
+    Ability = RAINDISH
+    Nature = TIMID
 #Area=Route2_M
 #-------------------------------
 [LAD,Rainer,200]
@@ -411,15 +431,14 @@ Pokemon = FEEBAS,10
 LoseText = Hold on, I don't think that was the catchphrase.
 Pokemon = MAGIKARP,1
     Form = 2
-Pokemon = MAGIKARP,3
-    Form = 2
-Pokemon = MAGIKARP,5
-    Form = 2
-Pokemon = MAGIKARP,7
-    Form = 2
-Pokemon = MAGIKARP,9
-    Form = 2
-Pokemon = FEEBAS,10
+Pokemon = BARBOACH,9
+    Moves = WATERGUN,MUDSHOT,WHIRLPOOL
+    Ability = ANTICIPATION
+    Nature = NAIVE
+Pokemon = FINNEON,10
+    Moves = WATERGUN,CALMMIND,ICYWIND
+    Ability = STORMDRAIN
+    Nature = TIMID
 #Area=Route2_M
 #-------------------------------
 [FISHER_M,Ted,200]
@@ -444,7 +463,13 @@ Pokemon = M_VANILLITE,9
 [TOURIST_F,Kaitlyn,100]
 LoseText = The sun was in my eyes!
 Pokemon = PACUNA,9
+    Moves = BABYDOLLEYES,TACKLE,BITE
+    Ability = DAZZLING
+    Nature = JOLLY
 Pokemon = M_VANILLITE,9
+    Moves = SWEETTOOTH,EXCITE,POWDERSNOW
+    Ability = HEALER
+    Nature = RELAXED
 #Area=Route2_M
 #-------------------------------
 [TOURIST_F,Kaitlyn,200]
@@ -468,8 +493,18 @@ Pokemon = M_EKANS,9
 [TOURIST_M,Samuel,100]
 LoseText = Cowabummer!
 Pokemon = LITWICK,8
+    Moves = FIRESPIN,TAUNT,DRAININGKISS,SMOG
+    Ability = FLASHFIRE
+    Nature = MODEST
+Pokemon = BARBOACH,9
+    Moves = WATERGUN,MUDSLAP,STEALTHROCK
+    Ability = OBLIVIOUS
+    Nature = HARDY
 Pokemon = ZEAZAYA,9
-Pokemon = M_EKANS,9
+    Moves = HELPINGHAND,POUND,ABSORB,COTTONSPORE
+    Ability = HARVEST
+    Item = SITRUSBERRY
+    Nature = SASSY
 #Area=Route2_M
 #-------------------------------
 [TOURIST_M,Samuel,200]
@@ -495,9 +530,18 @@ Pokemon = WRENNER,10
 #-------------------------------
 [CAMPER_F,Lola,100]
 LoseText = If only my battling skills were are sharp as my survival skills...
-Pokemon = HOOTHOOT,8
+Pokemon = Drilbur,8
+    Moves = SCRATCH,MUDSLAP,SANDSTORM,RAPIDSPIN
+    Ability = SANDRUSH
+    Nature = ADAMANT
 Pokemon = SKIDDO,9
+    Moves = TAILWHIP,VINEWHIP,GROWTH,GRASSYTERRAIN
+    Ability = GRASSPELT
+    Nature = JOLLY
 Pokemon = WRENNER,10
+    Moves = SANDTOMB,PECK,QUICKATTACK,DOUBLETEAM
+    Ability = SANDFORCE
+    Nature = ADAMANT
 #Area=Route2_M
 #-------------------------------
 [CAMPER_F,Lola,200]
@@ -518,8 +562,14 @@ Pokemon = LEDYBA,10
 #-------------------------------
 [BUGCATCHER_F,Alisa,100]
 LoseText = Bug types are still the best!
-Pokemon = MINIMELO,9
+Pokemon = FINNEON,9
+    Moves = WATERGUN,DRAININGKISS,CHARM,BITINGCOLD
+    Ability = STORMDRAIN
+    Nature = MODEST
 Pokemon = LEDYBA,10
+    Moves = STRUGGLEBUG,SWIFT,COUNTER,SEISMICTOSS
+    Ability = RATTLED
+    Nature = RELAXED
 #Area=Route2_M
 #-------------------------------
 [BUGCATCHER_F,Alisa,200]
@@ -542,7 +592,13 @@ Pokemon = CHICATTA,10
 [BUGCATCHER_M,Mannie,100]
 LoseText = Maybe I should have studied type matchups?
 Pokemon = SCATTERBUG,10
+    Moves = TACKLE,STRUGGLEBUG,STUNSPORE,POISONPOWDER
+    Ability = COMPOUNDEYES
+    Nature = HARDY
 Pokemon = CHICATTA,10
+    Moves = FURYCUTTER,STOCKPILE,SPITUP
+    Ability = HYPERCUTTER
+    Nature = ADAMANT
 #Area=Route2_M
 #-------------------------------
 [BUGCATCHER_M,Mannie,200]
@@ -568,8 +624,17 @@ Pokemon = TECHUPPI,10
 [YOUNGSTER_F,Milly,100]
 LoseText = No way, let me try again!
 Pokemon = PURRLOIN,9
+    Moves = SCRATCH,TAUNT,SUNNYDAY
+    Ability = PRANKSTER
+    Nature = JOLLY
 Pokemon = SUNKERN,10
+    Moves = MEGADRAIN,GROWTH,INGRAIN,SUBSTITUTE
+    Ability = CHLOROPHYLL
+    Nature = MODEST
 Pokemon = TECHUPPI,10
+    Moves = BITE,ROAR,HOWL
+    Ability = FRISK
+    Nature = ADAMANT
 #Area=Route2_M
 #-------------------------------
 [YOUNGSTER_F,Milly,200]
