@@ -25,6 +25,22 @@ GoodRod
 Land,21
     20,MOLLUCOTTA,5
 #-------------------------------
+[025] # Route 4 - South Face
+Land,21
+    25,Mingot,20,22
+    25,M_Ekans,20,21
+    25,Helioptile,20,21
+    20,Cromen,20,22
+    5,Wrrazal,18,19
+#-------------------------------
+[027] # Route 4 - Bottom Vertical
+Land,21
+    25,Mingot,20,22
+    25,M_Ekans,20,21
+    25,Helioptile,20,21
+    20,Cromen,20,22
+    5,Wrrazal,18,19
+#-------------------------------
 [026] # Route 2
 Land,21
     20,SKIDDO,7,10
@@ -84,6 +100,14 @@ Land,5
     90,M_VANILLITE,12,14
     10,LICKITUNG,13,14
 #-------------------------------
+[047] # Route 4 - Top East
+Land,21
+    25,Mingot,20,22
+    25,M_Ekans,20,21
+    25,Helioptile,20,21
+    20,Cromen,20,22
+    5,Wrrazal,18,19
+#-------------------------------
 [048] # Route 1
 Land,21
     25,MINIMELO,2,4
@@ -92,6 +116,54 @@ Land,21
     10,BUDEW,2,3
     10,FLABEBE,2,3
     10,LEDYBA,2,3
+#-------------------------------
+[050] # Dorado Mine F1
+Land,21
+    25,Mingot,18,20
+    35,Woobat,18,20
+    25,K'Noggin,18,20
+    10,Lumipop,18,20
+    5,Drilbur,18,19
+#-------------------------------
+[052] # Dorado Mine F2 Main
+Land,21
+    25,Mingot,18,20
+    35,Woobat,18,20
+    25,K'Noggin,18,20
+    10,Lumipop,18,20
+    5,Drilbur,18,19
+#-------------------------------
+[053] # Dorado Mine F3 Main
+Land,21
+    25,Mingot,18,20
+    35,Woobat,18,20
+    25,K'Noggin,18,20
+    10,Lumipop,18,20
+    5,Drilbur,18,19
+#-------------------------------
+[054] # Dorado Mine F2 Main
+Land,21
+    25,Mingot,18,20
+    35,Woobat,18,20
+    25,K'Noggin,18,20
+    10,Lumipop,18,20
+    5,Drilbur,18,19
+#-------------------------------
+[055] # Dorado Mine F2 South
+Land,21
+    25,Mingot,18,20
+    35,Woobat,18,20
+    25,K'Noggin,18,20
+    10,Lumipop,18,20
+    5,Drilbur,18,19
+#-------------------------------
+[056] # Dorado Mine F4
+Land,21
+    25,Mingot,18,20
+    35,Woobat,18,20
+    25,K'Noggin,18,20
+    10,Lumipop,18,20
+    5,Drilbur,18,19
 #-------------------------------
 [078] # Hacienda Fields
 Corn,5
@@ -128,12 +200,44 @@ Corn,5
 Land,21
     20,MOLLUCOTTA,5
 #-------------------------------
+[098] # Dorado Mine Level 2 Right
+Land,21
+    25,Mingot,18,20
+    35,Woobat,18,20
+    25,K'Noggin,18,20
+    10,Lumipop,18,20
+    5,Drilbur,18,19
+#-------------------------------
 [106] # Butterfly Sanctuary Entrance
 Land,21
     35,M_BURMY,9,12
     30,SPEWPA,8,11
     25,BURBRAWL,8,11
     10,VIVILLON,12
+#-------------------------------
+[116] # Dorado Mine F3 Right
+Land,21
+    25,Mingot,18,20
+    35,Woobat,18,20
+    25,K'Noggin,18,20
+    10,Lumipop,18,20
+    5,Drilbur,18,19
+#-------------------------------
+[117] # Route 4 - Temple Entrance
+Land,21
+    25,Mingot,20,22
+    25,M_Ekans,20,21
+    25,Helioptile,20,21
+    20,Cromen,20,22
+    5,Wrrazal,18,19
+#-------------------------------
+[118] # Dorado Mine F3 Item
+Land,21
+    25,Mingot,18,20
+    35,Woobat,18,20
+    25,K'Noggin,18,20
+    10,Lumipop,18,20
+    5,Drilbur,18,19
 #-------------------------------
 [130] # Dust Cloud Encounters
 PhenomenonCave,25
