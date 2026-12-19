@@ -27,19 +27,19 @@ Land,21
 #-------------------------------
 [025] # Route 4 - South Face
 Land,21
-    25,Mingot,20,22
-    25,M_Ekans,20,21
-    25,Helioptile,20,21
-    20,Cromen,20,22
-    5,Wrrazal,18,19
+    25,MINGOT,20,22
+    25,M_EKANS,20,21
+    25,HELIOPTILE,20,21
+    20,CROMEN,20,22
+    5,WRRAZAL,18,19
 #-------------------------------
 [027] # Route 4 - Bottom Vertical
 Land,21
-    25,Mingot,20,22
-    25,M_Ekans,20,21
-    25,Helioptile,20,21
-    20,Cromen,20,22
-    5,Wrrazal,18,19
+    25,MINGOT,20,22
+    25,M_EKANS,20,21
+    25,HELIOPTILE,20,21
+    20,CROMEN,20,22
+    5,WRRAZAL,18,19
 #-------------------------------
 [026] # Route 2
 Land,21
@@ -102,11 +102,11 @@ Land,5
 #-------------------------------
 [047] # Route 4 - Top East
 Land,21
-    25,Mingot,20,22
-    25,M_Ekans,20,21
-    25,Helioptile,20,21
-    20,Cromen,20,22
-    5,Wrrazal,18,19
+    25,MINGOT,20,22
+    25,M_EKANS,20,21
+    25,HELIOPTILE,20,21
+    20,CROMEN,20,22
+    5,WRRAZAL,18,19
 #-------------------------------
 [048] # Route 1
 Land,21
@@ -118,52 +118,52 @@ Land,21
     10,LEDYBA,2,3
 #-------------------------------
 [050] # Dorado Mine F1
-Land,21
-    25,Mingot,18,20
-    35,Woobat,18,20
-    25,K'Noggin,18,20
-    10,Lumipop,18,20
-    5,Drilbur,18,19
+Cave,5
+    25,MINGOT,18,20
+    35,WOOBAT,18,20
+    25,KNOGGIN,18,20
+    10,LUMIPOP,18,20
+    5,DRILBUR,18,19
 #-------------------------------
 [052] # Dorado Mine F2 Main
-Land,21
-    25,Mingot,18,20
-    35,Woobat,18,20
-    25,K'Noggin,18,20
-    10,Lumipop,18,20
-    5,Drilbur,18,19
+Cave,5
+    25,MINGOT,18,20
+    35,WOOBAT,18,20
+    25,KNOGGIN,18,20
+    10,LUMIPOP,18,20
+    5,DRILBUR,18,19
 #-------------------------------
 [053] # Dorado Mine F3 Main
-Land,21
-    25,Mingot,18,20
-    35,Woobat,18,20
-    25,K'Noggin,18,20
-    10,Lumipop,18,20
-    5,Drilbur,18,19
+Cave,5
+    25,MINGOT,18,20
+    35,WOOBAT,18,20
+    25,KNOGGIN,18,20
+    10,LUMIPOP,18,20
+    5,DRILBUR,18,19
 #-------------------------------
 [054] # Dorado Mine F2 Main
-Land,21
-    25,Mingot,18,20
-    35,Woobat,18,20
-    25,K'Noggin,18,20
-    10,Lumipop,18,20
-    5,Drilbur,18,19
+Cave,5
+    25,MINGOT,18,20
+    35,WOOBAT,18,20
+    25,KNOGGIN,18,20
+    10,LUMIPOP,18,20
+    5,DRILBUR,18,19
 #-------------------------------
 [055] # Dorado Mine F2 South
-Land,21
-    25,Mingot,18,20
-    35,Woobat,18,20
-    25,K'Noggin,18,20
-    10,Lumipop,18,20
-    5,Drilbur,18,19
+Cave,5
+    25,MINGOT,18,20
+    35,WOOBAT,18,20
+    25,KNOGGIN,18,20
+    10,LUMIPOP,18,20
+    5,DRILBUR,18,19
 #-------------------------------
 [056] # Dorado Mine F4
-Land,21
-    25,Mingot,18,20
-    35,Woobat,18,20
-    25,K'Noggin,18,20
-    10,Lumipop,18,20
-    5,Drilbur,18,19
+Cave,5
+    25,MINGOT,18,20
+    35,WOOBAT,18,20
+    25,KNOGGIN,18,20
+    10,LUMIPOP,18,20
+    5,DRILBUR,18,19
 #-------------------------------
 [078] # Hacienda Fields
 Corn,5
@@ -201,12 +201,12 @@ Land,21
     20,MOLLUCOTTA,5
 #-------------------------------
 [098] # Dorado Mine Level 2 Right
-Land,21
-    25,Mingot,18,20
-    35,Woobat,18,20
-    25,K'Noggin,18,20
-    10,Lumipop,18,20
-    5,Drilbur,18,19
+Cave,5
+    25,MINGOT,18,20
+    35,WOOBAT,18,20
+    25,KNOGGIN,18,20
+    10,LUMIPOP,18,20
+    5,DRILBUR,18,19
 #-------------------------------
 [106] # Butterfly Sanctuary Entrance
 Land,21
@@ -216,28 +216,28 @@ Land,21
     10,VIVILLON,12
 #-------------------------------
 [116] # Dorado Mine F3 Right
-Land,21
-    25,Mingot,18,20
-    35,Woobat,18,20
-    25,K'Noggin,18,20
-    10,Lumipop,18,20
-    5,Drilbur,18,19
+Cave,5
+    25,MINGOT,18,20
+    35,WOOBAT,18,20
+    25,KNOGGIN,18,20
+    10,LUMIPOP,18,20
+    5,DRILBUR,18,19
 #-------------------------------
 [117] # Route 4 - Temple Entrance
 Land,21
-    25,Mingot,20,22
-    25,M_Ekans,20,21
-    25,Helioptile,20,21
-    20,Cromen,20,22
-    5,Wrrazal,18,19
+    25,MINGOT,20,22
+    25,M_EKANS,20,21
+    25,HELIOPTILE,20,21
+    20,CROMEN,20,22
+    5,WRRAZAL,18,19
 #-------------------------------
 [118] # Dorado Mine F3 Item
-Land,21
-    25,Mingot,18,20
-    35,Woobat,18,20
-    25,K'Noggin,18,20
-    10,Lumipop,18,20
-    5,Drilbur,18,19
+Cave,5
+    25,MINGOT,18,20
+    35,WOOBAT,18,20
+    25,KNOGGIN,18,20
+    10,LUMIPOP,18,20
+    5,DRILBUR,18,19
 #-------------------------------
 [130] # Dust Cloud Encounters
 PhenomenonCave,25
