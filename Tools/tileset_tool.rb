@@ -9,27 +9,32 @@ module RPG
     attr_accessor :battleback_name
     attr_accessor :passages, :priorities, :terrain_tags
 
+    def normalize_str(val)
+      val.is_a?(String) ? val.b : val
+    end
+
     def canonical_copy
       copy = self.class.new
       copy.id              = @id
-      copy.name            = @name
-      copy.tileset_name    = @tileset_name
-      copy.autotile_names  = @autotile_names
-      copy.panorama_name   = @panorama_name
+      copy.name            = normalize_str(@name)
+      copy.tileset_name    = normalize_str(@tileset_name)
+      copy.autotile_names  = @autotile_names.is_a?(Array) ? @autotile_names.map { |s| normalize_str(s) } : @autotile_names
+      copy.panorama_name   = normalize_str(@panorama_name)
       copy.panorama_hue    = @panorama_hue
-      copy.fog_name        = @fog_name
+      copy.fog_name        = normalize_str(@fog_name)
       copy.fog_hue         = @fog_hue
       copy.fog_opacity     = @fog_opacity
       copy.fog_blend_type  = @fog_blend_type
       copy.fog_zoom        = @fog_zoom
       copy.fog_sx          = @fog_sx
       copy.fog_sy          = @fog_sy
-      copy.battleback_name = @battleback_name
+      copy.battleback_name = normalize_str(@battleback_name)
       copy.passages        = @passages
       copy.priorities      = @priorities
       copy.terrain_tags    = @terrain_tags
       copy
     end
+
   end
 end
 
