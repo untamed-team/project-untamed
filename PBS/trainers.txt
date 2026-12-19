@@ -530,7 +530,7 @@ Pokemon = WRENNER,10
 #-------------------------------
 [CAMPER_F,Lola,100]
 LoseText = If only my battling skills were are sharp as my survival skills...
-Pokemon = Drilbur,8
+Pokemon = DRILBUR,8
     Moves = SCRATCH,MUDSLAP,SANDSTORM,RAPIDSPIN
     Ability = SANDRUSH
     Nature = ADAMANT
