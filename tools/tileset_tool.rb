@@ -181,7 +181,17 @@ when '--merge'
   base_path, ours_path, theirs_path = ARGV[1], ARGV[2], ARGV[3]
   abort 'Usage: ruby tools/tileset_tool.rb --merge BASE OURS THEIRS' unless base_path && ours_path && theirs_path
 
-  pick = ->(b, o, t) { o == b ? t : o }
+  conflicts = []
+  pick = lambda do |label, b, o, t|
+    if o == b
+      t
+    elsif t == b || o == t
+      o
+    else
+      conflicts << "#{label}: base=#{b.inspect}, ours=#{o.inspect}, theirs=#{t.inspect}"
+      o
+    end
+  end
 
   base   = load_split_tileset(base_path)
   ours   = load_split_tileset(ours_path)
@@ -193,11 +203,14 @@ when '--merge'
     fog_name fog_hue fog_opacity fog_blend_type
     fog_zoom fog_sx fog_sy battleback_name
   ].each do |attr|
-    merged.public_send("#{attr}=", pick.call(base.public_send(attr), ours.public_send(attr), theirs.public_send(attr)))
+    merged.public_send(
+      "#{attr}=",
+      pick.call(attr, base.public_send(attr), ours.public_send(attr), theirs.public_send(attr))
+    )
   end
 
   merged.autotile_names = Array.new(7) do |i|
-    pick.call(base.autotile_names[i], ours.autotile_names[i], theirs.autotile_names[i])
+    pick.call("autotile_names[#{i}]", base.autotile_names[i], ours.autotile_names[i], theirs.autotile_names[i])
   end
 
   %i[passages priorities terrain_tags].each do |tbl_attr|
@@ -211,7 +224,7 @@ when '--merge'
 
     max_len = [b_vals.length, o_vals.length, t_vals.length].max
     m_vals = Array.new(max_len) do |i|
-      pick.call(b_vals[i] || 0, o_vals[i] || 0, t_vals[i] || 0)
+      pick.call("#{tbl_attr}[tile #{i}]", b_vals[i] || 0, o_vals[i] || 0, t_vals[i] || 0)
     end
 
     dim, x, y, z, _size = o_raw.byteslice(0, 20).unpack('LLLLL')
@@ -220,6 +233,10 @@ when '--merge'
   end
 
   File.binwrite(ours_path, merged.to_deterministic_bytes)
+  unless conflicts.empty?
+    warn "Tileset merge conflicts detected:\n  " + conflicts.join("\n  ")
+    exit 1
+  end
   exit 0
 
 else
