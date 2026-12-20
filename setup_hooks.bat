@@ -3,16 +3,23 @@ setlocal enabledelayedexpansion
 cd /d "%~dp0"
 
 set "REPO_DIR=%CD%"
+if "%REPO_DIR:~-1%"=="\" set "REPO_DIR=%REPO_DIR:~0,-1%"
 set "RUBY_EXE=%REPO_DIR%\tools\ruby-win\bin\ruby.exe"
 set "GIT_EXE=%ProgramFiles%\Git\cmd\git.exe"
 set "SH_EXE=%ProgramFiles%\Git\usr\bin\sh.exe"
+
+if not exist ".git\config" (
+  echo Error: Could not find .git\config in %REPO_DIR%. Run setup_hooks.bat from inside the repo folder.
+  pause
+  exit /b 1
+)
 
 rem Install standalone Git for Windows if not already present in Program Files
 if not exist "%GIT_EXE%" (
   echo Standalone Git for Windows was not found. Installing via winget...
   where winget >nul 2>&1
   if errorlevel 1 (
-    echo Error: winget is not available on this PC. Install Git for Windows manually from https://git-scm.com/install/windows and re-run setup_hooks.bat.
+    echo Error: winget is not available on this PC. Install Git for Windows manually from https://git-scm.com and re-run setup_hooks.bat.
     pause
     exit /b 1
   )
@@ -24,12 +31,16 @@ if not exist "%GIT_EXE%" (
   )
 )
 
-rem If Controlled folder access is enabled (1), allowlist git.exe, sh.exe, and ruby.exe once
+rem If Controlled folder access is enabled (1), write a temp .ps1 script so quotes and spaces never break
 for /f %%M in ('powershell -NoProfile -Command "(Get-MpPreference).EnableControlledFolderAccess" 2^>nul') do set "CFA_MODE=%%M"
 if "%CFA_MODE%"=="1" (
   echo Windows Controlled folder access is enabled.
   echo Approve the next prompt to allow git.exe, sh.exe, and ruby.exe to update this repo inside Documents.
-  powershell -NoProfile -Command "Start-Process powershell -Verb RunAs -Wait -ArgumentList '-NoProfile -Command \"Add-MpPreference -ControlledFolderAccessAllowedApplications ''%GIT_EXE%'',''%SH_EXE%'',''%RUBY_EXE%''\"'"
+  set "ALLOW_PS1=%TEMP%\allow_rmxp_hooks.ps1"
+  > "%ALLOW_PS1%" echo $apps = @('%GIT_EXE%', '%SH_EXE%', '%RUBY_EXE%')
+  >> "%ALLOW_PS1%" echo Add-MpPreference -ControlledFolderAccessAllowedApplications $apps
+  powershell -NoProfile -Command "Start-Process powershell -Verb RunAs -Wait -ArgumentList '-NoProfile','-ExecutionPolicy','Bypass','-File','%ALLOW_PS1%'"
+  del "%ALLOW_PS1%" >nul 2>&1
 )
 
 if not exist "Data" mkdir "Data"
