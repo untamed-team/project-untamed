@@ -8,3 +8,5 @@
 
 # Keep split tilesets binary and merge per-tile via custom 3-way driver
 Data/Tilesets_Split/*.rxdata binary merge=rmxp-tileset
+
+.gitignore text eol=lf
