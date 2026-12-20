@@ -1,33 +1,17 @@
 @echo off
-setlocal enabledelayedexpansion
 cd /d "%~dp0"
 
-set "GIT_EXE="
-where git >nul 2>&1 && set "GIT_EXE=git"
-
-if not defined GIT_EXE if exist "%ProgramFiles%\Git\cmd\git.exe" (
-  set "GIT_EXE=%ProgramFiles%\Git\cmd\git.exe"
-)
-
-if not defined GIT_EXE (
-  for /d %%D in ("%LOCALAPPDATA%\GitHubDesktop\app-*") do (
-    if exist "%%D\resources\app\git\cmd\git.exe" (
-      set "GIT_EXE=%%D\resources\app\git\cmd\git.exe"
-    )
-  )
-)
-
-if not defined GIT_EXE (
-  echo Error: Could not find git.exe. Open GitHub Desktop once or install Git for Windows.
+if not exist ".git\config" (
+  echo Error: Run this from the root of your cloned repository.
   pause
   exit /b 1
 )
 
 if not exist "Data" mkdir "Data"
 
-"%GIT_EXE%" config core.hooksPath .githooks
+tools\ruby-win\bin\ruby.exe --disable-gems -e "p='.git/config'; c=File.read(p); c=c.include?('[core]') ? c.sub(/(\[core\][^\[]*)/m) { |m| m.match?(/^\s*hooksPath\s*=/) ? m.sub(/^\s*hooksPath\s*=.*$/, \"\thooksPath = .githooks\") : m + \"\thooksPath = .githooks\n\" } : c + \"\n[core]\n\thooksPath = .githooks\n\"; File.write(p, c)"
 if errorlevel 1 (
-  echo Error: Failed to enable Git hooks.
+  echo Error: Failed to update .git\config.
   pause
   exit /b 1
 )
