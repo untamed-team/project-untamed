@@ -223,5 +223,5 @@ when '--merge'
   exit 0
 
 else
-  puts 'Usage: ruby tools/tileset_tool.rb [--split | --combine | --merge BASE OURS THEIRS]'
+  abort 'Usage: ruby tools/tileset_tool.rb [--split | --combine | --merge BASE OURS THEIRS]'
 end
