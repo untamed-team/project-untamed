@@ -31,16 +31,17 @@ if not exist "%GIT_EXE%" (
   )
 )
 
-rem If Controlled folder access is enabled (1), write a temp .ps1 script so quotes and spaces never break
+rem If Controlled folder access is enabled (1), allowlist git.exe, sh.exe, and ruby.exe via temp .ps1
+set "ALLOW_PS1=%TEMP%\allow_rmxp_hooks.ps1"
+set "CFA_MODE="
 for /f %%M in ('powershell -NoProfile -Command "(Get-MpPreference).EnableControlledFolderAccess" 2^>nul') do set "CFA_MODE=%%M"
 if "%CFA_MODE%"=="1" (
   echo Windows Controlled folder access is enabled.
   echo Approve the next prompt to allow git.exe, sh.exe, and ruby.exe to update this repo inside Documents.
-  set "ALLOW_PS1=%TEMP%\allow_rmxp_hooks.ps1"
   > "%ALLOW_PS1%" echo $apps = @('%GIT_EXE%', '%SH_EXE%', '%RUBY_EXE%')
   >> "%ALLOW_PS1%" echo Add-MpPreference -ControlledFolderAccessAllowedApplications $apps
   powershell -NoProfile -Command "Start-Process powershell -Verb RunAs -Wait -ArgumentList '-NoProfile','-ExecutionPolicy','Bypass','-File','%ALLOW_PS1%'"
-  del "%ALLOW_PS1%" >nul 2>&1
+  if exist "%ALLOW_PS1%" del /f /q "%ALLOW_PS1%" >nul 2>&1
 )
 
 if not exist "Data" mkdir "Data"
@@ -52,6 +53,9 @@ if errorlevel 1 (
   exit /b 1
 )
 
+"%GIT_EXE%" config merge.rmxp-tileset.name "RMXP per-tile 3-way tileset merge"
+"%GIT_EXE%" config merge.rmxp-tileset.driver "sh tools/run_tileset.sh --merge %%O %%A %%B"
+
 "%RUBY_EXE%" --disable-gems tools\tileset_tool.rb --combine
 if errorlevel 1 (
   echo Error: Failed to rebuild Data\Tilesets.rxdata.
@@ -59,5 +63,5 @@ if errorlevel 1 (
   exit /b 1
 )
 
-echo Standalone Git, hooks, and Data\Tilesets.rxdata are ready!
+echo Standalone Git, hooks, merge driver, and Data\Tilesets.rxdata are ready!
 pause

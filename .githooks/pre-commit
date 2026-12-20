@@ -1,6 +1,11 @@
 #!/bin/sh
 set -e
 
+MERGE_HEAD_PATH="$(git rev-parse --git-path MERGE_HEAD)"
+if [ -f "$MERGE_HEAD_PATH" ]; then
+  exit 0
+fi
+
 if [ -f "Data/Tilesets.rxdata" ]; then
   sh tools/run_tileset.sh --split
   git add Data/Tilesets_Split/
