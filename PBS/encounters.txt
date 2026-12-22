@@ -119,19 +119,19 @@ Land,21
 #-------------------------------
 [050] # Dorado Mine F1
 Cave,5
-    25,MINGOT,18,20
-    35,WOOBAT,18,20
-    25,KNOGGIN,18,20
-    10,LUMIPOP,18,20
-    5,DRILBUR,18,19
+    25,MINGOT,16,18
+    35,WOOBAT,16,17
+    25,KNOGGIN,16,18
+    10,LUMIPOP,16,18
+    5,DRILBUR,16,17
 #-------------------------------
 [052] # Dorado Mine F2 Main
 Cave,5
-    25,MINGOT,18,20
-    35,WOOBAT,18,20
-    25,KNOGGIN,18,20
-    10,LUMIPOP,18,20
-    5,DRILBUR,18,19
+    25,MINGOT,16,18
+    35,WOOBAT,16,17
+    25,KNOGGIN,16,18
+    10,LUMIPOP,16,18
+    5,DRILBUR,16,17
 #-------------------------------
 [053] # Dorado Mine F3 Main
 Cave,5
@@ -143,11 +143,11 @@ Cave,5
 #-------------------------------
 [054] # Dorado Mine F2 Main
 Cave,5
-    25,MINGOT,18,20
-    35,WOOBAT,18,20
-    25,KNOGGIN,18,20
-    10,LUMIPOP,18,20
-    5,DRILBUR,18,19
+    25,MINGOT,16,18
+    35,WOOBAT,16,17
+    25,KNOGGIN,16,18
+    10,LUMIPOP,16,18
+    5,DRILBUR,16,17
 #-------------------------------
 [055] # Dorado Mine F2 South
 Cave,5

@@ -1737,7 +1737,7 @@ Pokemon = KNOGGIN,18
     Moves = BRUTALSWING,HARDEN,ROCKTHROW,ROAR
 Pokemon = PHANTUMP,19
     Moves = FEINTATTACK,ASTONISH,INGRAIN,GRASSYGLIDE
-#Area=Route3_M
+#Area=Route3Cave_M
 #-------------------------------
 [HIKER_M,Brian,100]
 LoseText = Man, I really walked into that one!
@@ -1745,7 +1745,7 @@ Pokemon = KNOGGIN,18
     Moves = BRUTALSWING,HARDEN,ROCKTHROW,ROAR
 Pokemon = PHANTUMP,19
     Moves = FEINTATTACK,ASTONISH,INGRAIN,GRASSYGLIDE
-#Area=Route3_M
+#Area=Route3Cave_M
 #-------------------------------
 [HIKER_M,Brian,200]
 LoseText = Man, I really walked into that one!
@@ -1755,7 +1755,7 @@ Pokemon = KNOGGIN,18
 Pokemon = SKIDDO,19
     Moves = RAZORLEAF,GROWTH,BRICKBREAK,ROCKTOMB
     Ability = SAPSIPPER
-#Area=Route3_M
+#Area=Route3Cave_M
 #-------------------------------
 [PSYCHIC_M,Simon]
 LoseText = How could I have not foreseen this outcome?
