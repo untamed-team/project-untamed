@@ -1,7 +1,0 @@
-# Force LF line endings for shell scripts, Git hooks, and Ruby scripts
-*.sh text eol=lf
-*.rb text eol=lf
-.githooks/* text eol=lf
-
-# Keep Windows batch files as CRLF
-*.bat text eol=crlf

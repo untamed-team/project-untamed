@@ -119,6 +119,15 @@ end
 RXDATA_FILE = 'Data/Tilesets.rxdata'
 SPLIT_DIR   = 'Data/Tilesets_Split'
 
+def load_split_tileset(path)
+  raw = File.binread(path)
+  if raw.start_with?('RMXP_TS1')
+    RPG::Tileset.from_deterministic_bytes(raw)
+  else
+    Marshal.load(raw).canonical_copy
+  end
+end
+
 case ARGV[0]
 when '--split'
   abort "Error: #{RXDATA_FILE} not found." unless File.exist?(RXDATA_FILE)
@@ -156,12 +165,7 @@ when '--combine'
 
   tilesets = [nil]
   Dir.glob(File.join(SPLIT_DIR, '*.rxdata')).sort.each do |filepath|
-    raw = File.binread(filepath)
-    tileset = if raw.start_with?('RMXP_TS1')
-                RPG::Tileset.from_deterministic_bytes(raw)
-              else
-                Marshal.load(raw).canonical_copy
-              end
+    tileset = load_split_tileset(filepath)
     tilesets[tileset.id] = tileset
   end
 
@@ -173,6 +177,68 @@ when '--combine'
     puts "#{RXDATA_FILE} is already up to date."
   end
 
+when '--merge'
+  base_path, ours_path, theirs_path = ARGV[1], ARGV[2], ARGV[3]
+  abort 'Usage: ruby tools/tileset_tool.rb --merge BASE OURS THEIRS' unless base_path && ours_path && theirs_path
+
+  conflicts = []
+  pick = lambda do |label, b, o, t|
+    if o == b
+      t
+    elsif t == b || o == t
+      o
+    else
+      conflicts << "#{label}: base=#{b.inspect}, ours=#{o.inspect}, theirs=#{t.inspect}"
+      o
+    end
+  end
+
+  base   = load_split_tileset(base_path)
+  ours   = load_split_tileset(ours_path)
+  theirs = load_split_tileset(theirs_path)
+
+  merged = RPG::Tileset.new
+  %i[
+    id name tileset_name panorama_name panorama_hue
+    fog_name fog_hue fog_opacity fog_blend_type
+    fog_zoom fog_sx fog_sy battleback_name
+  ].each do |attr|
+    merged.public_send(
+      "#{attr}=",
+      pick.call(attr, base.public_send(attr), ours.public_send(attr), theirs.public_send(attr))
+    )
+  end
+
+  merged.autotile_names = Array.new(7) do |i|
+    pick.call("autotile_names[#{i}]", base.autotile_names[i], ours.autotile_names[i], theirs.autotile_names[i])
+  end
+
+  %i[passages priorities terrain_tags].each do |tbl_attr|
+    b_raw = base.public_send(tbl_attr)._dump(0)
+    o_raw = ours.public_send(tbl_attr)._dump(0)
+    t_raw = theirs.public_send(tbl_attr)._dump(0)
+
+    b_vals = b_raw.byteslice(20, b_raw.bytesize - 20).unpack('S*')
+    o_vals = o_raw.byteslice(20, o_raw.bytesize - 20).unpack('S*')
+    t_vals = t_raw.byteslice(20, t_raw.bytesize - 20).unpack('S*')
+
+    max_len = [b_vals.length, o_vals.length, t_vals.length].max
+    m_vals = Array.new(max_len) do |i|
+      pick.call("#{tbl_attr}[tile #{i}]", b_vals[i] || 0, o_vals[i] || 0, t_vals[i] || 0)
+    end
+
+    dim, x, y, z, _size = o_raw.byteslice(0, 20).unpack('LLLLL')
+    header = [dim, [x, m_vals.length].max, y, z, m_vals.length].pack('LLLLL')
+    merged.public_send("#{tbl_attr}=", Table._load(header + m_vals.pack('S*')))
+  end
+
+  File.binwrite(ours_path, merged.to_deterministic_bytes)
+  unless conflicts.empty?
+    warn "Tileset merge conflicts detected:\n  " + conflicts.join("\n  ")
+    exit 1
+  end
+  exit 0
+
 else
-  puts 'Usage: ruby tools/tileset_tool.rb [--split | --combine]'
+  abort 'Usage: ruby tools/tileset_tool.rb [--split | --combine | --merge BASE OURS THEIRS]'
 end
