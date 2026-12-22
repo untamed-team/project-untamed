@@ -212,7 +212,7 @@ class Battle::AI
     when "DoublePowerIfTargetStatusProblem" # Hex (not the sexy hexy)
     #---------------------------------------------------------------------------
     when "DoublePowerIfUserHasNoItem" # Acrobatics
-      if move.pbCalcType(user) == :FLYING && user.hasActiveItem?(:FLYING) && 
+      if move.pbCalcType(user) == :FLYING && user.hasActiveItem?(:FLYINGGEM) && 
          user.hasActiveAbility?(:UNBURDEN)
         score *= 1.3
         score *= 1.3 if !userFasterThanTarget
@@ -316,7 +316,7 @@ class Battle::AI
           end
         else # !user.opposes?(target) # is ally
           if target.hasActiveAbility?(:ANGERPOINT)
-            if !targetSurvivesMove(move,user,target) || target.pbCanRaiseStatBySource?(:ATTACK, :ANGERPOINT)
+            if !targetSurvivesMove(move,user,target) || target.pbCannotRaiseStatBySource?(:ATTACK, :ANGERPOINT)
               score=0
             else
               score = -100.0

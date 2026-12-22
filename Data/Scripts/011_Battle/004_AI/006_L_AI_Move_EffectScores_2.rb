@@ -379,15 +379,15 @@ class Battle::AI
       
       if user.pbCanParalyze?(target, false)
         minimini = pbTargetBenefitsFromStatus?(user, target, :PARALYSIS, 100, move, globalArray, skill)
-        miniscore += ((minimini / 100.0) * (chance / 3.0 / 100.0))
+        miniscore += (((minimini - 50) / 100.0) * (chance / 3.0 / 100.0))
       end
       if user.pbCanBurn?(target, false)
         minimini = pbTargetBenefitsFromStatus?(user, target, :BURN, 100, move, globalArray, skill)
-        miniscore += ((minimini / 100.0) * (chance / 3.0 / 100.0))
+        miniscore += (((minimini - 50) / 100.0) * (chance / 3.0 / 100.0))
       end
       if user.pbCanFreeze?(target, false)
         minimini = pbTargetBenefitsFromStatus?(user, target, :FREEZE, 100, move, globalArray, skill)
-        miniscore += ((minimini / 100.0) * (chance / 3.0 / 100.0))
+        miniscore += (((minimini - 50) / 100.0) * (chance / 3.0 / 100.0))
       end
 
       miniscore = 0 if user.hasActiveAbility?(:SHEERFORCE)
@@ -471,7 +471,7 @@ class Battle::AI
           score=0 if user.hasActiveItem?([:TOXICORB, :FLAMEORB])
         end   
         score*=1.3 if target.pbHasMoveFunction?("DoublePowerIfTargetStatusProblem")
-        score=0 if user.statusCount == 1
+        score=0 if user.statusCount == 1 && !user.poisoned?
       else
         score=0
       end
