@@ -16,16 +16,26 @@ if not exist ".git\config" (
 
 rem Install standalone Git for Windows if not already present in Program Files
 if not exist "%GIT_EXE%" (
-  echo Standalone Git for Windows was not found. Installing via winget...
+  echo Standalone Git for Windows was not found. Installing...
   where winget >nul 2>&1
-  if errorlevel 1 (
-    echo Error: winget is not available on this PC. Install Git for Windows manually from https://git-scm.com and re-run setup_hooks.bat.
-    pause
-    exit /b 1
+  if not errorlevel 1 (
+    winget install --id Git.Git -e --source winget --scope machine --silent --accept-package-agreements --accept-source-agreements
   )
-  winget install --id Git.Git -e --source winget --scope machine --silent --accept-package-agreements --accept-source-agreements
-  if errorlevel 1 (
-    echo Error: Failed to install Git for Windows.
+  if not exist "%GIT_EXE%" (
+    echo Downloading official Git for Windows installer...
+    "%RUBY_EXE%" --disable-gems -rnet/http -rjson -e "fetch = ->(u, lim=5) { raise 'Too many redirects' if lim == 0; uri = URI(u); res = Net::HTTP.start(uri.host, uri.port, use_ssl: uri.scheme == 'https') { |h| req = Net::HTTP::Get.new(uri); req['User-Agent'] = 'Ruby'; h.request(req) }; res.is_a?(Net::HTTPRedirection) ? fetch.call(res['location'], lim - 1) : res.body }; rel = JSON.parse(fetch.call('https://' + ['api','github','com'].join('.') + '/repos/git-for-windows/git/releases/latest')); asset = rel['assets'].find { |a| a['name'] =~ /\AGit-.*-64-bit\.exe\z/ } or abort 'Could not locate 64-bit Git installer.'; out = File.join(ENV['TEMP'], asset['name']); File.binwrite(out, fetch.call(asset['browser_download_url'])); puts out" > "%TEMP%\git_installer_path.txt"
+    if exist "%TEMP%\git_installer_path.txt" (
+      set /p GIT_INST=<"%TEMP%\git_installer_path.txt"
+      del /f /q "%TEMP%\git_installer_path.txt" >nul 2>&1
+      if exist "!GIT_INST!" (
+        echo Running !GIT_INST!...
+        powershell -NoProfile -Command "Start-Process -FilePath '!GIT_INST!' -ArgumentList '/VERYSILENT','/NORESTART' -Verb RunAs -Wait"
+        del /f /q "!GIT_INST!" >nul 2>&1
+      )
+    )
+  )
+  if not exist "%GIT_EXE%" (
+    echo Error: Failed to install Git for Windows. Install manually from https://git-scm.com and re-run setup_hooks.bat.
     pause
     exit /b 1
   )

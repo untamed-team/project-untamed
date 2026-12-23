@@ -8,13 +8,12 @@ module Battle::AbilityEffects
 
   #=============================================================================
 
-  def self.triggerSpeedCalc(ability, battler, mult)
-	mult=1.0
+  def self.triggerSpeedCalc(ability, battler, mult = 1.0)
     for i in battler.abilityMutationList
       $aamName=GameData::Ability.get(i).name
-      ret =  trigger(SpeedCalc, i, battler, mult, ret: mult)
+      ret =  trigger(SpeedCalc, i, battler, 1.0, ret: 1.0)
       mult *= ret
-    end	
+    end
     return mult
   end
 

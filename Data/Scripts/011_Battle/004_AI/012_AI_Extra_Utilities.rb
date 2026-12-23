@@ -1219,7 +1219,7 @@ class Battle::Battler
     
     # Needing AI to account for mold breaker.
   def airborneAI(moldbreaker=false)
-    return true if hasActiveAbility?(:LEVITATE) && !moldbreaker
+    return false if hasActiveAbility?(:LEVITATE) && moldbreaker
     return airborne?
   end
 

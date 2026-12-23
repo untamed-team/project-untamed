@@ -1022,20 +1022,32 @@ Pokemon = CHICATTA,12
 LoseText = L-let's get out of here!
 Pokemon = PACUNA,13
     Moves = BITE,BABYDOLLEYES,DISARMINGVOICE,TACKLE
+    Ability = CHEEKPOUCH
+    Nature = HARDY
 Pokemon = MAGNEMITE,14
-    Moves = THUNDERWAVE,THUNDERSHOCK,TACKLE,ELECTROBALL
-Pokemon = CHICATTA,13
-    Moves = STRUGGLEBUG,FURYCUTTER,STRINGSHOT,RAZORLEAF
+    Moves = THUNDERWAVE,THUNDERSHOCK,TACKLE,SUPERSONIC
+    Ability = MAGNETPULL
+    Nature = HASTY
+Pokemon = CHICATTA,12
+    Moves = STRUGGLEBUG,FURYCUTTER,STRINGSHOT,STOCKPILE
+    Ability = STRONGJAW
+    Nature = IMPISH
 #Area=MonarcaSanctuary1_M
 #-------------------------------
 [NEOGRUNT_F,Priscilla,100]
 LoseText = L-let's get out of here!
 Pokemon = PACUNA,13
     Moves = BITE,BABYDOLLEYES,DISARMINGVOICE,TACKLE
+    Ability = DAZZLING
+    Nature = HARDY
 Pokemon = MAGNEMITE,14
-    Moves = THUNDERWAVE,THUNDERSHOCK,TACKLE,ELECTROBALL
-Pokemon = CHICATTA,13
-    Moves = STRUGGLEBUG,FURYCUTTER,STRINGSHOT,RAZORLEAF
+    Moves = THUNDERWAVE,THUNDERSHOCK,TACKLE,EXCITE
+    Ability = STURDY
+    Nature = HASTY
+Pokemon = CHICATTA,12
+    Moves = STRUGGLEBUG,FURYCUTTER,STRINGSHOT,AROMATHERAPY
+    Ability = HYPERCUTTER
+    Nature = IMPISH
 #Area=MonarcaSanctuary1_M
 #-------------------------------
 [NEOGRUNT_F,Priscilla,200]
@@ -1063,21 +1075,23 @@ Pokemon = PORYGON,14
 [NEOGRUNT_M,Lucas]
 LoseText = Nothing but a minor setback!
 Pokemon = WIMPOD,13
-    Moves = MUDSHOT,AQUAJET,TAUNT,STRUGGLEBUG
-Pokemon = SUNFLORA,12
-    Moves = GRASSYTERRAIN,MEGADRAIN,GROWTH,FIREPUNCH
+    Moves = DEFENSECURL,AQUAJET,TAUNT,STRUGGLEBUG
+    Nature = DOCILE
+Pokemon = SUNKERN,14
+    Moves = GRASSYTERRAIN,MEGADRAIN,GROWTH,LEECHSEED
     Ability = EARLYBIRD
-    Nature = IMPISH
+    Nature = MODEST
 #Area=MonarcaSanctuary1_M
 #-------------------------------
 [NEOGRUNT_M,Lucas,100]
 LoseText = Nothing but a minor setback!
 Pokemon = WIMPOD,13
     Moves = MUDSHOT,AQUAJET,TAUNT,STRUGGLEBUG
-Pokemon = SUNFLORA,12
-    Moves = GRASSYTERRAIN,MEGADRAIN,GROWTH,FIREPUNCH
+    Nature = DOCILE
+Pokemon = SUNFLORA,11
+    Moves = GRASSYTERRAIN,ABSORB,GROWTH,FIREPUNCH
     Ability = EARLYBIRD
-    Nature = IMPISH
+    Nature = CAREFUL
 #Area=MonarcaSanctuary1_M
 #-------------------------------
 [NEOGRUNT_M,Lucas,200]
@@ -1737,7 +1751,7 @@ Pokemon = KNOGGIN,18
     Moves = BRUTALSWING,HARDEN,ROCKTHROW,ROAR
 Pokemon = PHANTUMP,19
     Moves = FEINTATTACK,ASTONISH,INGRAIN,GRASSYGLIDE
-#Area=Route3_M
+#Area=Route3Cave_M
 #-------------------------------
 [HIKER_M,Brian,100]
 LoseText = Man, I really walked into that one!
@@ -1745,7 +1759,7 @@ Pokemon = KNOGGIN,18
     Moves = BRUTALSWING,HARDEN,ROCKTHROW,ROAR
 Pokemon = PHANTUMP,19
     Moves = FEINTATTACK,ASTONISH,INGRAIN,GRASSYGLIDE
-#Area=Route3_M
+#Area=Route3Cave_M
 #-------------------------------
 [HIKER_M,Brian,200]
 LoseText = Man, I really walked into that one!
@@ -1755,7 +1769,7 @@ Pokemon = KNOGGIN,18
 Pokemon = SKIDDO,19
     Moves = RAZORLEAF,GROWTH,BRICKBREAK,ROCKTOMB
     Ability = SAPSIPPER
-#Area=Route3_M
+#Area=Route3Cave_M
 #-------------------------------
 [PSYCHIC_M,Simon]
 LoseText = How could I have not foreseen this outcome?

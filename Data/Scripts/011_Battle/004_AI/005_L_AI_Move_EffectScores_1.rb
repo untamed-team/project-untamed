@@ -4103,7 +4103,7 @@ class Battle::AI
         miniscore*=2 if user.hasActiveAbility?(:SIMPLE)
         miniscore-=100
         addEffect = move.pbAdditionalEffectChance(user, target)
-        miniscore*=(addEffect/100.0) if addEffect != 100
+        miniscore*=(addEffect/100.0) if addEffect < 100
         miniscore = 1 if user.hasActiveAbility?(:SHEERFORCE)
         miniscore+=100
         miniscore/=100.0   
