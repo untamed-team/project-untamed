@@ -3824,21 +3824,30 @@ Pokemon = PAPELLAUDE,36
 #Area=Demo2Boss_O
 #-------------------------------
 [LEADER_Mateo, Mateo]
-LoseText = ...
+LoseText = I expected better, Mercedes.
+Pokemon = CRUSTANG,1
+    Moves = DISARMINGVOICE,WILLOWISP,HEX,BUBBLE
+    AbilityIndex = 2
 Pokemon = LILORINA,8
     Moves = DISARMINGVOICE,WILLOWISP,HEX,BUBBLE
     AbilityIndex = 2
     Ace = yes
 #-------------------------------
 [LEADER_Mateo, Mateo,100]
-LoseText = ...
+LoseText = I expected better, Mercedes.
+Pokemon = CRUSTANG,1
+    Moves = DISARMINGVOICE,WILLOWISP,HEX,BUBBLE
+    AbilityIndex = 2
 Pokemon = LILORINA,8
     Moves = DISARMINGVOICE,WILLOWISP,HEX,BUBBLE
     AbilityIndex = 2
     Ace = yes
 #-------------------------------
 [LEADER_Mateo, Mateo,200]
-LoseText = ...
+LoseText = I expected better, Mercedes.
+Pokemon = CRUSTANG,1
+    Moves = DISARMINGVOICE,WILLOWISP,HEX,BUBBLE
+    AbilityIndex = 2
 Pokemon = PACUNA,8
     Moves = UTURN,REFLECT,SAFEGUARD,LIGHTSCREEN
     AbilityIndex = 1
@@ -3846,26 +3855,34 @@ Pokemon = PACUNA,8
     Nature = JOLLY
 #-------------------------------
 [LEADER_Mercedes, Mercedes]
-LoseText = Hot dang, you really are a menace, hahahaha!
-Pokemon = LILORINA,8
+LoseText = W-what happens now?
+Pokemon = CRUSTANG,1
+    Moves = DISARMINGVOICE,WILLOWISP,HEX,BUBBLE
+    AbilityIndex = 2
+Pokemon = CRUSTANG,10
     Moves = DISARMINGVOICE,WILLOWISP,HEX,BUBBLE
     AbilityIndex = 2
     Ace = yes
 #-------------------------------
 [LEADER_Mercedes, Mercedes,100]
-LoseText = Hot dang, you really are a menace, hahahaha!
-Pokemon = LILORINA,8
+LoseText = W-what happens now?
+Pokemon = CRUSTANG,1
+    Moves = DISARMINGVOICE,WILLOWISP,HEX,BUBBLE
+    AbilityIndex = 2
+Pokemon = CRUSTANG,10
     Moves = DISARMINGVOICE,WILLOWISP,HEX,BUBBLE
     AbilityIndex = 2
     Ace = yes
 #-------------------------------
 [LEADER_Mercedes, Mercedes,200]
-LoseText = Hot dang, you really are a menace, hahahaha!
-Pokemon = PACUNA,8
-    Moves = UTURN,REFLECT,SAFEGUARD,LIGHTSCREEN
-    AbilityIndex = 1
-    Item = LIGHTCLAY
-    Nature = JOLLY
+LoseText = W-what happens now?
+Pokemon = CRUSTANG,1
+    Moves = DISARMINGVOICE,WILLOWISP,HEX,BUBBLE
+    AbilityIndex = 2
+Pokemon = CRUSTANG,10
+    Moves = DISARMINGVOICE,WILLOWISP,HEX,BUBBLE
+    AbilityIndex = 2
+    Ace = yes
 #-------------------------------
 [RIVAL2,Val]
 LoseText = Pant, pant-. Wait, I lost?
