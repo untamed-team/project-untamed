@@ -23,7 +23,7 @@ if not exist "%GIT_EXE%" (
   )
   if not exist "%GIT_EXE%" (
     echo Downloading official Git for Windows installer via PowerShell...
-    powershell -NoProfile -ExecutionPolicy Bypass -Command "[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; $rel = Invoke-RestMethod -Headers @{'User-Agent'='PowerShell'} 'https://github.com'; $asset = $rel.assets | Where-Object { $_.name -match '^Git-.*-64-bit\.exe$' } | Select-Object -First 1; if (-not $asset) { throw 'Could not locate 64-bit Git installer.' }; $out = Join-Path $env:TEMP $asset.name; Invoke-WebRequest -Uri $asset.browser_download_url -OutFile $out; Start-Process -FilePath $out -ArgumentList '/VERYSILENT','/NORESTART' -Verb RunAs -Wait; Remove-Item $out -Force -ErrorAction SilentlyContinue"
+    powershell -NoProfile -ExecutionPolicy Bypass -Command "[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; $uri = 'https://api.' + 'https://github.com'; $rel = Invoke-RestMethod -Headers @{'User-Agent'='PowerShell'} $uri; $asset = $rel.assets | Where-Object { $_.name -match '^Git-.*-64-bit\.exe$' } | Select-Object -First 1; if (-not $asset) { throw 'Could not locate 64-bit Git installer.' }; $out = Join-Path $env:TEMP $asset.name; Invoke-WebRequest -Uri $asset.browser_download_url -OutFile $out; Start-Process -FilePath $out -ArgumentList '/VERYSILENT','/NORESTART' -Verb RunAs -Wait; Remove-Item $out -Force -ErrorAction SilentlyContinue"
   )
   if not exist "%GIT_EXE%" (
     echo Error: Failed to install Git for Windows. Install manually from https://git-scm.com and re-run setup_hooks.bat.
