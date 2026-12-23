@@ -16,16 +16,17 @@ if not exist ".git\config" (
 
 rem Install standalone Git for Windows if not already present in Program Files
 if not exist "%GIT_EXE%" (
-  echo Standalone Git for Windows was not found. Installing via winget...
+  echo Standalone Git for Windows was not found. Installing...
   where winget >nul 2>&1
-  if errorlevel 1 (
-    echo Error: winget is not available on this PC. Install Git for Windows manually from https://git-scm.com and re-run setup_hooks.bat.
-    pause
-    exit /b 1
+  if not errorlevel 1 (
+    winget install --id Git.Git -e --source winget --scope machine --silent --accept-package-agreements --accept-source-agreements
   )
-  winget install --id Git.Git -e --source winget --scope machine --silent --accept-package-agreements --accept-source-agreements
-  if errorlevel 1 (
-    echo Error: Failed to install Git for Windows.
+  if not exist "%GIT_EXE%" (
+    echo Downloading official Git for Windows installer via PowerShell...
+    powershell -NoProfile -ExecutionPolicy Bypass -Command "[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; $rel = Invoke-RestMethod 'https://github.com'; $asset = $rel.assets | Where-Object { $_.name -match '^Git-.*-64-bit\.exe$' } | Select-Object -First 1; if (-not $asset) { throw 'Could not locate 64-bit Git installer.' }; $out = Join-Path $env:TEMP $asset.name; Invoke-WebRequest -Uri $asset.browser_download_url -OutFile $out; Start-Process -FilePath $out -ArgumentList '/VERYSILENT','/NORESTART' -Verb RunAs -Wait; Remove-Item $out -Force -ErrorAction SilentlyContinue"
+  )
+  if not exist "%GIT_EXE%" (
+    echo Error: Failed to install Git for Windows. Install manually from https://git-scm.com and re-run setup_hooks.bat.
     pause
     exit /b 1
   )
