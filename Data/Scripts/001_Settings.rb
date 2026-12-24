@@ -160,9 +160,9 @@ module Settings
   #        To require at least 2 badges, put true and 2.
   BADGE_FOR_CUT       = 1
   BADGE_FOR_FLASH     = 2
-  BADGE_FOR_ROCKSMASH = 3
+  BADGE_FOR_ROCKSMASH = 2
   BADGE_FOR_SURF      = 4
-  BADGE_FOR_FLY       = 5
+  BADGE_FOR_FLY       = 3
   BADGE_FOR_STRENGTH  = 6
   BADGE_FOR_DIVE      = 7
   BADGE_FOR_WATERFALL = 8

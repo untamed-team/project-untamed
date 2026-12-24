@@ -3259,3 +3259,35 @@ def detectOS
     return "unknown"
   end
 end
+
+#===============================================================================
+# Shell Horn (Crustang Horn)
+#===============================================================================
+ItemHandlers::UseFromBag.add(:SHELLHORN, proc { |item|
+  next (pbCanCallCrustang?) ? 2 : 0
+})
+
+ItemHandlers::UseInField.add(:SHELLHORN, proc { |item|
+  if pbCanCallCrustang?
+    #select fly location
+    pkmn = Pokemon.new(:CRUSTANG, 5)
+    pbFlyToNewLocation(pkmn = nil, move = :FLY)
+    #show crustang using field move?
+    next true
+  end
+  next false
+})
+
+def pbCanCallCrustang?(pkmn = nil, show_messages = false) #maybe change show_messages to true?
+  return false if !pbCheckHiddenMoveBadge(Settings::BADGE_FOR_FLY, show_messages)
+  #return false if !$DEBUG && !pkmn #&& !$player.get_pokemon_with_move(:FLY)
+  if !$game_player.can_map_transfer_with_follower?
+    pbMessage(_INTL("It can't be used when you have someone with you.")) if show_messages
+    return false
+  end
+  if !$game_map.metadata&.outdoor_map
+    pbMessage(_INTL("You can't use that here.")) if show_messages
+    return false
+  end
+  return true
+end
