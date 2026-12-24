@@ -3269,16 +3269,25 @@ ItemHandlers::UseFromBag.add(:SHELLHORN, proc { |item|
 
 ItemHandlers::UseInField.add(:SHELLHORN, proc { |item|
   if pbCanCallCrustang?
+    $game_switches[158] = true
+    pbSEPlay("Cries/CRUSTANG",100)
     #select fly location
     pkmn = Pokemon.new(:CRUSTANG, 5)
-    pbFlyToNewLocation(pkmn = nil, move = :FLY)
-    #show crustang using field move?
+    move = GameData::Move.get(:FLY)
+    scene = PokemonRegionMap_Scene.new(-1, false)
+    screen = PokemonRegionMapScreen.new(scene)
+    ret = screen.pbStartFlyScreen
+    if ret
+      $game_temp.fly_destination = ret
+    end
+    $game_switches[158] = false
+    pbFastTravel(pkmn = pkmn, move = :FLY)
     next true
   end
   next false
 })
 
-def pbCanCallCrustang?(pkmn = nil, show_messages = false) #maybe change show_messages to true?
+def pbCanCallCrustang?(pkmn = nil, show_messages = true)
   return false if !pbCheckHiddenMoveBadge(Settings::BADGE_FOR_FLY, show_messages)
   #return false if !$DEBUG && !pkmn #&& !$player.get_pokemon_with_move(:FLY)
   if !$game_player.can_map_transfer_with_follower?
@@ -3289,5 +3298,35 @@ def pbCanCallCrustang?(pkmn = nil, show_messages = false) #maybe change show_mes
     pbMessage(_INTL("You can't use that here.")) if show_messages
     return false
   end
+  return true
+end
+
+def pbFastTravel(pkmn = nil, move = :FLY)
+  return false if $game_temp.fly_destination.nil?
+  pkmn = $player.get_pokemon_with_move(move) if !pkmn
+  if !$DEBUG && !pkmn
+    $game_temp.fly_destination = nil
+    yield if block_given?
+    return false
+  end
+  if !pkmn || !pbHiddenMoveAnimation(pkmn)
+    name = pkmn&.name || $player.name
+    pbMessage(_INTL("{1} used {2}!", name, GameData::Move.get(move).name))
+  end
+  $stats.fly_count += 1
+  pbFadeOutIn {
+    pbSEPlay("FastTravel")
+    $game_temp.player_new_map_id    = $game_temp.fly_destination[0]
+    $game_temp.player_new_x         = $game_temp.fly_destination[1]
+    $game_temp.player_new_y         = $game_temp.fly_destination[2]
+    $game_temp.player_new_direction = 2
+    $game_temp.fly_destination = nil
+    $scene.transfer_player
+    $game_map.autoplay
+    $game_map.refresh
+    yield if block_given?
+    pbWait(Graphics.frame_rate / 4)
+  }
+  pbEraseEscapePoint
   return true
 end
