@@ -93,9 +93,11 @@ module QuestModule
     :Stage1 => "Defeat the gym in San Cerigold Town.",
     :Stage2 => "Defeat the gym in Calojarro.",
     :Stage3 => "Defeat the gym in Ferrera Town.",
+    :Stage4 => "Demo 3 content!",
     :Location1 => "San Cerigold Town",
     :Location2 => "Calojarro",
     :Location3 => "Ferrera Town",
+    :Location4 => "???",
     :QuestDescription => "Defeat all gyms in the Mazah Region.",
     :RewardString => "Adventure!",
     }

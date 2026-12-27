@@ -7414,3 +7414,12 @@ Price = 0
 Flags = KeyItem
 Description = An old key that you found in the temple on route 4.
 #-------------------------------
+[SHELLHORN]
+Name = Shell Horn
+NamePlural = Shell Horns
+Pocket = 8
+Price = 0
+FieldUse = Direct
+Flags = KeyItem
+Description = A horn Mateo fashioned from Crustang parts.
+#-------------------------------

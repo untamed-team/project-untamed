@@ -888,7 +888,12 @@ class PokemonRegionMap_Scene
     @healspot = pbGetHealingSpot(@mapX, @mapY)
     if @healspot && ($PokemonGlobal.visitedMaps[@healspot[0]] || ($DEBUG && Input.press?(Input::CTRL)))
       name = pbGetMapNameFromId(@healspot[0])
-      return pbConfirmMessageMap(_INTL("Would you like to use Fly to go to {1}?", name)) 
+      #edited by Gardenette for Crustang Horn fast travel
+	  if $game_switches[158]
+		return pbConfirmMessageMap(_INTL("Would you like to fast travel to {1}?", name)) 
+	  else
+		return pbConfirmMessageMap(_INTL("Would you like to use Fly to go to {1}?", name)) 
+	  end
     end
   end 
 
