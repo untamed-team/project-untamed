@@ -54,64 +54,71 @@ end
 #===============================================================================
 class Battle::Move::RandomlyDamageOrHealTarget < Battle::Move
   def pbOnStartUse(user, targets)
-    baseDmg = [0, 20, 40, 60, 80, 100, 120]
+    baseDmg = [0, 30, 50, 70, 90, 110, 130]
     prTrait = ["kind", "miniscule", "small", "medium", "big", "sizable", "gigantic"]
     r = case user.level
       when 0..16
         [
-          0,
-          0,0,
-          0,1,1,1,
-          1,1,1,1,1,2,
-          2,2,2,2,
-          2,2,
-          2
+          4,
+          5,5,
+          5,5,5,5,
+          5,5,5,6,6,6,
+          6,6,6,6,
+          6,6,
+          6
         ]
       when 17..24
         [
-          0,
-          0,1,
-          2,2,2,2,
-          2,2,2,2,2,2,
-          2,2,2,2,
-          3,3,
-          3
+          5,
+          5,5,
+          6,6,6,6,
+          6,6,6,6,6,6,
+          6,6,6,6,
+          7,7,
+          7
         ]
       when 25..33
         [
-          0,
-          1,2,
-          3,3,3,3,
-          3,3,3,3,3,3,
-          3,3,3,3,
-          3,3,
-          4
+          5,
+          6,6,
+          7,7,7,7,
+          7,7,7,7,7,7,
+          7,7,7,7,
+          7,7,
+          8
         ]
       when 34..44
         [
-          0,
-          2,3,
-          3,3,3,3,
-          3,3,3,3,3,3,
-          4,4,4,4,
-          4,4,
-          5
+          6,
+          7,7,
+          7,7,7,7,
+          7,7,7,7,7,7,
+          8,8,8,8,
+          8,8,
+          9
         ]
       else
         [
-          0,
-          2,3,
-          4,4,4,4,
-          4,4,4,4,4,4,
-          4,4,4,4,
-          5,5,
-          6
+          7,
+          7,7,
+          8,8,8,8,
+          8,8,8,8,8,8,
+          8,8,8,8,
+          9,9,
+          10
         ]
     end
-    rando = r[@battle.pbRandom(r.length)]
-    rando = r.max if !user.pbOwnedByPlayer?
-    @presentDmg = baseDmg[rando]
-    @battle.pbDisplay(_INTL("{1} threw a #{prTrait[rando]} present!", user.pbThis))
+    if !user.opposes?(targets[0])
+      @presentDmg = baseDmg[0]
+      flavour = prTrait[0]
+    else
+      rando = r[@battle.pbRandom(r.length)]
+      rando = r.max if !user.pbOwnedByPlayer?
+      rando -= 4
+      @presentDmg = baseDmg[rando]
+      flavour = prTrait[rando]
+    end
+    @battle.pbDisplay(_INTL("{1} threw a {2} present!", user.pbThis, flavour))
   end
 
   def pbFailsAgainstTarget?(user, target, show_message)

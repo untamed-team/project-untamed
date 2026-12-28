@@ -4670,7 +4670,7 @@ class Battle::AI
       score *= 1.5 if redirection && skill >= PBTrainerAI.mediumSkill
     #---------------------------------------------------------------------------
     when "RandomlyDamageOrHealTarget" # Present
-      score *= 0.6 if user.pbOwnedByPlayer?
+      #score *= 0.6 if user.pbOwnedByPlayer?
     #---------------------------------------------------------------------------
     when "HealAllyOrDamageFoe" # pollen puff
       if user.opposes?(target) # is enemy
