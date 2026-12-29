@@ -362,8 +362,8 @@ class Battle::AI
       userSpeed = pbRoughStat(user, :SPEED, skill)
       baseDmg = [[(25 * targetSpeed / userSpeed).floor, 150].min, 1].max
     when "RandomlyDamageOrHealTarget"   # Present
-      averagegift = [23, 37, 54, 64, 76]
-      maxgift = [40, 60, 80, 100, 120]
+      averagegift = [25, 65, 82, 94, 108]
+      maxgift = [50, 70, 90, 110, 130]
       lvl = case user.level
         when 0..16 then 0
         when 17..24 then 1

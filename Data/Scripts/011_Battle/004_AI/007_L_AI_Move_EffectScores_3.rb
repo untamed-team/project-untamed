@@ -4669,10 +4669,7 @@ class Battle::AI
       end
       score *= 1.5 if redirection && skill >= PBTrainerAI.mediumSkill
     #---------------------------------------------------------------------------
-    when "RandomlyDamageOrHealTarget" # Present
-      score *= 0.6 if user.pbOwnedByPlayer?
-    #---------------------------------------------------------------------------
-    when "HealAllyOrDamageFoe" # pollen puff
+    when "HealAllyOrDamageFoe", "RandomlyDamageOrHealTarget" # Present # pollen puff
       if user.opposes?(target) # is enemy
       else           # is ally
         miniscore = -90.75 # heal pulse's score

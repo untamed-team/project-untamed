@@ -28,7 +28,7 @@ class Battle::AI
                           "UserTargetSwapAbilities", #"NegateTargetAbility", # gastro acid can sometimes make kiriya skip turns?
                           "RedirectAllMovesToTarget", "HitOncePerUserTeamMember", 
                           "HealTargetDependingOnGrassyTerrain", "CureTargetStatusHealUserHalfOfTotalHP",
-                          "HealTargetHalfOfTotalHP", "HealAllyOrDamageFoe", "Rebalancing", "RaiseTargetSpDef1"] 
+                          "HealTargetHalfOfTotalHP", "HealAllyOrDamageFoe", "RandomlyDamageOrHealTarget", "Rebalancing", "RaiseTargetSpDef1"] 
 
   #@battle.choices[index][0] = :UseMove   # Action
   #@battle.choices[index][1] = idxMove    # Index of move to be used
@@ -661,7 +661,7 @@ class Battle::AI
     skill = 100
     initScore = 80
     # Main score calcuations
-    if move.damagingMove? && !(move.function == "HealAllyOrDamageFoe" && !user.opposes?(target))
+    if move.damagingMove? && !(["HealAllyOrDamageFoe", "RandomlyDamageOrHealTarget"].include?(move.function) && !user.opposes?(target))
       score = pbGetMoveScoreFunctionCode(initScore, move, user, target, skill)
       # Adjust score if this move has priority, whether that is negative or positive
       score = pbAIPrioSpeedCheck(score, move, user, target)
